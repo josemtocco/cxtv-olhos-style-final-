@@ -201,7 +201,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/mg",
       "status": 200,
-      "bytes": 117978,
+      "bytes": 117985,
       "fonte": "http",
       "descobertos": 24,
       "esperados_no_site": 63
@@ -475,6 +475,7 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-adorando-jesus",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-alagonet",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-alerj",
+    "https://www.cxtv.com.br/tv-ao-vivo/tv-alfenas",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-alternativa-gazeta-ma",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-alterosa-sbt-bh",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-amplitude-juara",
@@ -721,8 +722,7 @@
     "https://www.cxtv.com.br/tv-ao-vivo/web-tv-olho-dagua",
     "https://www.cxtv.com.br/tv-ao-vivo/web-tv-vale-do-uruara",
     "https://www.cxtv.com.br/tv-ao-vivo/web-tv-xtreme",
-    "https://www.cxtv.com.br/tv-ao-vivo/wsn-tv-do-carro",
-    "https://www.cxtv.com.br/tv-ao-vivo/ype-tv"
+    "https://www.cxtv.com.br/tv-ao-vivo/wsn-tv-do-carro"
   ],
   "buscas": [
     {
@@ -3582,5 +3582,5 @@
       "total_estado": 16
     }
   ],
-  "atualizado_em": "2026-11-29T23:56:26Z"
+  "atualizado_em": "2026-11-30T06:33:16Z"
 }
