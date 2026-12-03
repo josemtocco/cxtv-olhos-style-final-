@@ -169,7 +169,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/rj",
       "status": 200,
-      "bytes": 118537,
+      "bytes": 118545,
       "fonte": "http",
       "descobertos": 25,
       "esperados_no_site": 58
@@ -458,7 +458,6 @@
     "https://www.cxtv.com.br/tv-ao-vivo/sbt-ms",
     "https://www.cxtv.com.br/tv-ao-vivo/sbt-nova-mutum",
     "https://www.cxtv.com.br/tv-ao-vivo/sbt-para",
-    "https://www.cxtv.com.br/tv-ao-vivo/sbt-rio",
     "https://www.cxtv.com.br/tv-ao-vivo/sbt-rs",
     "https://www.cxtv.com.br/tv-ao-vivo/scc-sbt",
     "https://www.cxtv.com.br/tv-ao-vivo/semear-tv",
@@ -718,6 +717,7 @@
     "https://www.cxtv.com.br/tv-ao-vivo/web-tv-boanova",
     "https://www.cxtv.com.br/tv-ao-vivo/web-tv-cine",
     "https://www.cxtv.com.br/tv-ao-vivo/web-tv-classicos-do-cinema",
+    "https://www.cxtv.com.br/tv-ao-vivo/web-tv-escriba-do-amapa",
     "https://www.cxtv.com.br/tv-ao-vivo/web-tv-juventude",
     "https://www.cxtv.com.br/tv-ao-vivo/web-tv-olho-dagua",
     "https://www.cxtv.com.br/tv-ao-vivo/web-tv-vale-do-uruara",
@@ -3582,5 +3582,5 @@
       "total_estado": 16
     }
   ],
-  "atualizado_em": "2026-12-02T01:33:57Z"
+  "atualizado_em": "2026-12-03T06:31:42Z"
 }
