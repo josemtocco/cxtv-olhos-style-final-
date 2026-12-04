@@ -185,7 +185,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/sc",
       "status": 200,
-      "bytes": 117847,
+      "bytes": 117868,
       "fonte": "http",
       "descobertos": 24,
       "esperados_no_site": 39
@@ -209,7 +209,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/ce",
       "status": 200,
-      "bytes": 117586,
+      "bytes": 117607,
       "fonte": "http",
       "descobertos": 24,
       "esperados_no_site": 32
@@ -273,7 +273,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/ms",
       "status": 200,
-      "bytes": 107446,
+      "bytes": 107467,
       "fonte": "http",
       "descobertos": 14,
       "esperados_no_site": 14
@@ -3582,5 +3582,5 @@
       "total_estado": 16
     }
   ],
-  "atualizado_em": "2026-12-04T07:47:20Z"
+  "atualizado_em": "2026-12-04T20:34:44Z"
 }
