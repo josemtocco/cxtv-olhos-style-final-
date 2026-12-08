@@ -161,7 +161,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/rs",
       "status": 200,
-      "bytes": 118082,
+      "bytes": 118103,
       "fonte": "http",
       "descobertos": 24,
       "esperados_no_site": 54
@@ -225,7 +225,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/pa",
       "status": 200,
-      "bytes": 112274,
+      "bytes": 112295,
       "fonte": "http",
       "descobertos": 19,
       "esperados_no_site": 21
@@ -233,7 +233,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/pb",
       "status": 200,
-      "bytes": 115764,
+      "bytes": 115785,
       "fonte": "http",
       "descobertos": 22,
       "esperados_no_site": 24
@@ -257,7 +257,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/df",
       "status": 200,
-      "bytes": 114068,
+      "bytes": 114091,
       "fonte": "http",
       "descobertos": 21,
       "esperados_no_site": 22
@@ -281,7 +281,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/go",
       "status": 200,
-      "bytes": 112523,
+      "bytes": 112560,
       "fonte": "http",
       "descobertos": 19,
       "esperados_no_site": 20
@@ -3582,5 +3582,5 @@
       "total_estado": 16
     }
   ],
-  "atualizado_em": "2026-12-08T01:33:38Z"
+  "atualizado_em": "2026-12-08T17:56:15Z"
 }
