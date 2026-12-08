@@ -233,7 +233,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/pb",
       "status": 200,
-      "bytes": 115743,
+      "bytes": 115764,
       "fonte": "http",
       "descobertos": 22,
       "esperados_no_site": 24
@@ -3582,5 +3582,5 @@
       "total_estado": 16
     }
   ],
-  "atualizado_em": "2026-12-07T07:06:30Z"
+  "atualizado_em": "2026-12-08T01:33:38Z"
 }
