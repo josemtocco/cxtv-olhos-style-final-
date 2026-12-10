@@ -257,7 +257,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/df",
       "status": 200,
-      "bytes": 114091,
+      "bytes": 114114,
       "fonte": "http",
       "descobertos": 21,
       "esperados_no_site": 22
@@ -3582,5 +3582,5 @@
       "total_estado": 16
     }
   ],
-  "atualizado_em": "2026-12-09T20:14:30Z"
+  "atualizado_em": "2026-12-10T13:20:29Z"
 }
