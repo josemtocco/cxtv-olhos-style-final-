@@ -265,7 +265,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/mt",
       "status": 200,
-      "bytes": 113063,
+      "bytes": 113084,
       "fonte": "http",
       "descobertos": 19,
       "esperados_no_site": 21
@@ -3582,5 +3582,5 @@
       "total_estado": 16
     }
   ],
-  "atualizado_em": "2026-12-12T05:23:34Z"
+  "atualizado_em": "2026-12-12T21:49:47Z"
 }
