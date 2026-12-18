@@ -1,7 +1,7 @@
 {
-  "canais_descobertos": 402,
-  "canais_com_stream": 105,
-  "entradas_m3u": 1317,
+  "canais_descobertos": 350,
+  "canais_com_stream": 103,
+  "entradas_m3u": 1283,
   "fontes_estaduais": 20,
   "validacao_hls_segmentos": true,
   "ss_iptv_compatibilidade": true

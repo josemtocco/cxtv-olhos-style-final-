@@ -39,9 +39,9 @@
     "https://www.cxtv.com.br/tv/estados/rn": 20,
     "https://www.cxtv.com.br/tv/estados/pi": 14,
     "https://www.cxtv.com.br/tv/estados/df": 21,
-    "https://www.cxtv.com.br/tv/estados/mt": 19,
-    "https://www.cxtv.com.br/tv/estados/ms": 14,
-    "https://www.cxtv.com.br/tv/estados/go": 19,
+    "https://www.cxtv.com.br/tv/estados/mt": 0,
+    "https://www.cxtv.com.br/tv/estados/ms": 0,
+    "https://www.cxtv.com.br/tv/estados/go": 0,
     "https://www.cxtv.com.br/tv/estados/es": 16,
     "https://www.cxtv.com.br/tv/estados/am": 10,
     "https://www.cxtv.com.br/tv/estados/al": 11,
@@ -114,17 +114,17 @@
       "nome": "Distrito Federal"
     },
     "mt": {
-      "descobertos": 19,
+      "descobertos": 0,
       "esperados_no_site": 21,
       "nome": "Mato Grosso"
     },
     "ms": {
-      "descobertos": 14,
+      "descobertos": 0,
       "esperados_no_site": 14,
       "nome": "Mato Grosso do Sul"
     },
     "go": {
-      "descobertos": 19,
+      "descobertos": 0,
       "esperados_no_site": 20,
       "nome": "Goiás"
     },
@@ -264,26 +264,26 @@
     },
     {
       "url": "https://www.cxtv.com.br/tv/estados/mt",
-      "status": 200,
-      "bytes": 113085,
-      "fonte": "http",
-      "descobertos": 19,
+      "status": 522,
+      "bytes": 0,
+      "fonte": "http-403",
+      "descobertos": 0,
       "esperados_no_site": 21
     },
     {
       "url": "https://www.cxtv.com.br/tv/estados/ms",
-      "status": 200,
-      "bytes": 107489,
-      "fonte": "http",
-      "descobertos": 14,
+      "status": 522,
+      "bytes": 0,
+      "fonte": "http-403",
+      "descobertos": 0,
       "esperados_no_site": 14
     },
     {
       "url": "https://www.cxtv.com.br/tv/estados/go",
-      "status": 200,
-      "bytes": 112561,
-      "fonte": "http",
-      "descobertos": 19,
+      "status": 522,
+      "bytes": 0,
+      "fonte": "http-403",
+      "descobertos": 0,
       "esperados_no_site": 20
     },
     {
@@ -319,12 +319,10 @@
       "esperados_no_site": 17
     }
   ],
-  "canais_unicos": 402,
+  "canais_unicos": 350,
   "canais": [
     "https://www.cxtv.com.br/tv-ao-vivo/1001-noites",
-    "https://www.cxtv.com.br/tv-ao-vivo/agro-canal",
     "https://www.cxtv.com.br/tv-ao-vivo/agro-mais",
-    "https://www.cxtv.com.br/tv-ao-vivo/agrobrasil",
     "https://www.cxtv.com.br/tv-ao-vivo/all-sports-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/alternativa-web-tv-ivai",
     "https://www.cxtv.com.br/tv-ao-vivo/amazon-sat-amazonas",
@@ -339,19 +337,14 @@
     "https://www.cxtv.com.br/tv-ao-vivo/band-rs",
     "https://www.cxtv.com.br/tv-ao-vivo/bdc-tv-tv-a-critica",
     "https://www.cxtv.com.br/tv-ao-vivo/bem-mais-tv",
-    "https://www.cxtv.com.br/tv-ao-vivo/bem-tv-sbt-mt",
     "https://www.cxtv.com.br/tv-ao-vivo/betelhost-sertanejo",
-    "https://www.cxtv.com.br/tv-ao-vivo/blink-102-fm",
     "https://www.cxtv.com.br/tv-ao-vivo/canal-2-tv-nova-juarez",
-    "https://www.cxtv.com.br/tv-ao-vivo/canal-agroplus",
     "https://www.cxtv.com.br/tv-ao-vivo/canal-bem-melhor",
-    "https://www.cxtv.com.br/tv-ao-vivo/canal-do-boi",
     "https://www.cxtv.com.br/tv-ao-vivo/canal-educa-bahia-10",
     "https://www.cxtv.com.br/tv-ao-vivo/canal-fdr",
     "https://www.cxtv.com.br/tv-ao-vivo/canal-futura",
     "https://www.cxtv.com.br/tv-ao-vivo/canal-gov",
     "https://www.cxtv.com.br/tv-ao-vivo/canal-ponto-jus",
-    "https://www.cxtv.com.br/tv-ao-vivo/canal-promessas",
     "https://www.cxtv.com.br/tv-ao-vivo/canal-saude",
     "https://www.cxtv.com.br/tv-ao-vivo/caravelas-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/cariri-tv",
@@ -361,13 +354,11 @@
     "https://www.cxtv.com.br/tv-ao-vivo/cinepix-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/creative-tv-brasil",
     "https://www.cxtv.com.br/tv-ao-vivo/despertar-tv",
-    "https://www.cxtv.com.br/tv-ao-vivo/dmtv",
     "https://www.cxtv.com.br/tv-ao-vivo/drive-channel-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/entorno-sul-web-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/esporte-interativo-nordeste-hd",
     "https://www.cxtv.com.br/tv-ao-vivo/fala-litoral-web-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/filmes-online",
-    "https://www.cxtv.com.br/tv-ao-vivo/fonte-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/futebol-rio-largo",
     "https://www.cxtv.com.br/tv-ao-vivo/ge-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/gen-tv",
@@ -397,30 +388,23 @@
     "https://www.cxtv.com.br/tv-ao-vivo/nossa-tv-mossoro",
     "https://www.cxtv.com.br/tv-ao-vivo/nova-era-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/o-dia-tv",
-    "https://www.cxtv.com.br/tv-ao-vivo/ortv-filmes-e-variedades",
-    "https://www.cxtv.com.br/tv-ao-vivo/ortvweb",
     "https://www.cxtv.com.br/tv-ao-vivo/pbn-tv-web",
     "https://www.cxtv.com.br/tv-ao-vivo/pixtv",
     "https://www.cxtv.com.br/tv-ao-vivo/poa-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/pop-tv-porto-alegre-24-horas-tv",
-    "https://www.cxtv.com.br/tv-ao-vivo/positiva-fm-goiania",
     "https://www.cxtv.com.br/tv-ao-vivo/premier-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/primer-tv",
-    "https://www.cxtv.com.br/tv-ao-vivo/puc-tv-goias",
     "https://www.cxtv.com.br/tv-ao-vivo/radio-esportes-brasilia",
     "https://www.cxtv.com.br/tv-ao-vivo/radio-redentor-df",
     "https://www.cxtv.com.br/tv-ao-vivo/rbatv",
-    "https://www.cxtv.com.br/tv-ao-vivo/rbtv",
     "https://www.cxtv.com.br/tv-ao-vivo/rctv-brasil",
     "https://www.cxtv.com.br/tv-ao-vivo/record-news",
     "https://www.cxtv.com.br/tv-ao-vivo/rede-boas-novas",
     "https://www.cxtv.com.br/tv-ao-vivo/rede-brasil-de-televisao-rbtv",
-    "https://www.cxtv.com.br/tv-ao-vivo/rede-cerrado",
     "https://www.cxtv.com.br/tv-ao-vivo/rede-clone",
     "https://www.cxtv.com.br/tv-ao-vivo/rede-cnt",
     "https://www.cxtv.com.br/tv-ao-vivo/rede-cnt-belem",
     "https://www.cxtv.com.br/tv-ao-vivo/rede-cnt-belo-horizonte",
-    "https://www.cxtv.com.br/tv-ao-vivo/rede-cnt-cuiaba",
     "https://www.cxtv.com.br/tv-ao-vivo/rede-cnt-manaus",
     "https://www.cxtv.com.br/tv-ao-vivo/rede-cnt-rio",
     "https://www.cxtv.com.br/tv-ao-vivo/rede-cnt-rs",
@@ -455,9 +439,6 @@
     "https://www.cxtv.com.br/tv-ao-vivo/runtime-acao",
     "https://www.cxtv.com.br/tv-ao-vivo/sbt",
     "https://www.cxtv.com.br/tv-ao-vivo/sbt-brasilia",
-    "https://www.cxtv.com.br/tv-ao-vivo/sbt-cuiaba",
-    "https://www.cxtv.com.br/tv-ao-vivo/sbt-ms",
-    "https://www.cxtv.com.br/tv-ao-vivo/sbt-nova-mutum",
     "https://www.cxtv.com.br/tv-ao-vivo/sbt-para",
     "https://www.cxtv.com.br/tv-ao-vivo/sbt-rs",
     "https://www.cxtv.com.br/tv-ao-vivo/scc-sbt",
@@ -469,7 +450,6 @@
     "https://www.cxtv.com.br/tv-ao-vivo/sony-one-cinema",
     "https://www.cxtv.com.br/tv-ao-vivo/super-marajoara",
     "https://www.cxtv.com.br/tv-ao-vivo/super-tv-hd",
-    "https://www.cxtv.com.br/tv-ao-vivo/tbo-cuiaba",
     "https://www.cxtv.com.br/tv-ao-vivo/tcm-tv-cabo-mossoro",
     "https://www.cxtv.com.br/tv-ao-vivo/tribuna",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-a-critica",
@@ -479,8 +459,6 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-alagonet",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-alerj",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-alternativa-gazeta-ma",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-amplitude-juara",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-amplitude-juina",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-andradas",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-antena-10",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-aparecida",
@@ -490,9 +468,6 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-assembleia-alagoas",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-assembleia-bahia",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-assembleia-ceara",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-assembleia-goias",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-assembleia-ms-tv-alms",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-assembleia-mt",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-assembleia-paraiba",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-assembleia-piaui",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-assembleia-porto-alegre",
@@ -509,10 +484,8 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-boqueirao",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-borborema-sbt-pb",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-brasil",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-brasil-central",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-brasil-internacional",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-brusque",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-cafe",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-camara",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-camara-caxias-do-sul",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-camara-de-joao-pessoa",
@@ -525,7 +498,6 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-carioca-net",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-catve",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-central-do-brasil",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-centro-oeste-sbt-mt",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-centro-sul",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-channel-network",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-cidada-al",
@@ -534,7 +506,6 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-cidade-oeste",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-cidade-record",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-cidade-rio",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-cidade-verde",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-cidade-verde-sbt-pi",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-classicos",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-clube-rn",
@@ -543,7 +514,6 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-com-brasil",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-com-maceio",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-comunitaria-de-brasilia-df",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-conquista-rede-record",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-coop",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-correio-rede-record",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-cultura",
@@ -554,7 +524,6 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-difusora-leste",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-difusora-sbt-ma",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-difusora-sul",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-ecovale",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-educativa-es",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-el-shadai-salvador",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-encontro-das-aguas",
@@ -575,8 +544,6 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-gallo",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-gaucha",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-gazeta",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-gazeta-go",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-gazeta-mt-rede-record",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-gazeta-norte-de-minas",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-gazeta-rn",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-gideoes",
@@ -589,9 +556,7 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-guaraja-sbt",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-guarapari",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-horizonte",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-imaculada-conceicao",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-inforbahia",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-interativa-band-ms",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-itarare-cultura-pb",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-j-sid",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-jampa-jovens",
@@ -606,8 +571,6 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-loading",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-luzilandia",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-maceio",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-mais-ms",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-mais-news",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-manchete",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-mar",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-marajoara",
@@ -623,7 +586,6 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-montanhesa",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-na-ativa",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-natal",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-nativa-alta-floresta",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-nazare",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-nbn",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-nbr",
@@ -632,7 +594,6 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-norte-manaus-amazonas",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-norte-paraiba-tv-manaira",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-nova-juarez",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-nova-mt",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-novo-milenio",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-o-povo",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-ondas-de-marica",
@@ -640,11 +601,8 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-osorio-news",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-ouro-negro",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-padre-cicero",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-pai-eterno",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-pajucara-record-maceio",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-pampa",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-pantanal",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-pantanal-cuiaba",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-paraense-sbt-castanhal",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-parana-turismo",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-paranaiba-record-mg",
@@ -671,13 +629,11 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-sdb",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-senado",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-sepiol",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-serra-dourada-sbt-go",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-serra-es",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-show-de-bola",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-sim-sbt-es",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-sol",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-sonora",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-sucesso-band-goias",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-sudoeste-rede-tv-pr",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-sul",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-tambau-sbt-pb",
@@ -694,26 +650,18 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-web-maanaim",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-web-sul-bahia",
     "https://www.cxtv.com.br/tv-ao-vivo/tvc-16",
-    "https://www.cxtv.com.br/tv-ao-vivo/tvc-brasil-de-noticias",
     "https://www.cxtv.com.br/tv-ao-vivo/tvc-para",
     "https://www.cxtv.com.br/tv-ao-vivo/tvc-tv-ceara",
-    "https://www.cxtv.com.br/tv-ao-vivo/tvc-tv-concordia",
-    "https://www.cxtv.com.br/tv-ao-vivo/tvcb-digital",
     "https://www.cxtv.com.br/tv-ao-vivo/tvci",
     "https://www.cxtv.com.br/tv-ao-vivo/tve",
-    "https://www.cxtv.com.br/tv-ao-vivo/tve-ms",
     "https://www.cxtv.com.br/tv-ao-vivo/tve-rs",
-    "https://www.cxtv.com.br/tv-ao-vivo/tvg-tv-varzea-grande",
     "https://www.cxtv.com.br/tv-ao-vivo/tvi-bahia",
     "https://www.cxtv.com.br/tv-ao-vivo/tvl-tv-legislativa-blumenau",
     "https://www.cxtv.com.br/tv-ao-vivo/tvm-para",
-    "https://www.cxtv.com.br/tv-ao-vivo/ufg-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/unbtv",
     "https://www.cxtv.com.br/tv-ao-vivo/unisc-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/unisul-tv",
-    "https://www.cxtv.com.br/tv-ao-vivo/via-morena",
     "https://www.cxtv.com.br/tv-ao-vivo/virtual-tv",
-    "https://www.cxtv.com.br/tv-ao-vivo/vivam-web-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/web-tv-boanova",
     "https://www.cxtv.com.br/tv-ao-vivo/web-tv-cine",
     "https://www.cxtv.com.br/tv-ao-vivo/web-tv-classicos-do-cinema",
@@ -2914,336 +2862,504 @@
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Variedades\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "mt",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Variedades\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "mt",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Notícias\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "mt",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Notícias\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "mt",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Cultura\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "mt",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Cultura\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "mt",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Esportes\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "mt",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Esportes\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "mt",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Filmes\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "mt",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Filmes\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "mt",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Desenhos\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "mt",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Desenhos\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "mt",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Seriados\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "mt",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Seriados\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "mt",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Publicos\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "mt",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Publicos\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "mt",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Música\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "mt",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Música\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "mt",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Educativos\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "mt",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Educativos\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "mt",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Futebol\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "mt",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Futebol\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "mt",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Alta Definição\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "mt",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MT\" \"Alta Definição\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Variedades\"",
+      "pagina": 1,
+      "encontrados": 0,
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Variedades\"",
+      "pagina": 2,
+      "encontrados": 0,
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Notícias\"",
+      "pagina": 1,
+      "encontrados": 0,
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Notícias\"",
+      "pagina": 2,
+      "encontrados": 0,
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Cultura\"",
+      "pagina": 1,
+      "encontrados": 0,
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Cultura\"",
+      "pagina": 2,
+      "encontrados": 0,
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Esportes\"",
+      "pagina": 1,
+      "encontrados": 0,
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Esportes\"",
+      "pagina": 2,
+      "encontrados": 0,
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Filmes\"",
+      "pagina": 1,
+      "encontrados": 0,
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Filmes\"",
+      "pagina": 2,
+      "encontrados": 0,
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Desenhos\"",
+      "pagina": 1,
+      "encontrados": 0,
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Desenhos\"",
+      "pagina": 2,
+      "encontrados": 0,
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Seriados\"",
+      "pagina": 1,
+      "encontrados": 0,
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Seriados\"",
+      "pagina": 2,
+      "encontrados": 0,
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Publicos\"",
+      "pagina": 1,
+      "encontrados": 0,
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Publicos\"",
+      "pagina": 2,
+      "encontrados": 0,
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Música\"",
+      "pagina": 1,
+      "encontrados": 0,
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Música\"",
+      "pagina": 2,
+      "encontrados": 0,
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Educativos\"",
+      "pagina": 1,
+      "encontrados": 0,
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Educativos\"",
+      "pagina": 2,
+      "encontrados": 0,
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Futebol\"",
+      "pagina": 1,
+      "encontrados": 0,
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Futebol\"",
+      "pagina": 2,
+      "encontrados": 0,
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Alta Definição\"",
+      "pagina": 1,
+      "encontrados": 0,
+      "total_estado": 0
+    },
+    {
+      "uf": "ms",
+      "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - MS\" \"Alta Definição\"",
+      "pagina": 2,
+      "encontrados": 0,
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Variedades\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Variedades\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Notícias\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Notícias\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Cultura\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Cultura\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Esportes\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Esportes\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Filmes\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Filmes\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Desenhos\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Desenhos\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Seriados\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Seriados\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Publicos\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Publicos\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Música\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Música\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Educativos\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Educativos\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Futebol\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Futebol\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Alta Definição\"",
       "pagina": 1,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "go",
       "consulta": "site:cxtv.com.br/tv-ao-vivo \"Brasil - GO\" \"Alta Definição\"",
       "pagina": 2,
       "encontrados": 0,
-      "total_estado": 19
+      "total_estado": 0
     },
     {
       "uf": "es",
@@ -3582,5 +3698,5 @@
       "total_estado": 16
     }
   ],
-  "atualizado_em": "2026-12-17T22:04:10Z"
+  "atualizado_em": "2026-12-18T04:17:06Z"
 }
