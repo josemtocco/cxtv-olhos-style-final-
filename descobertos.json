@@ -153,7 +153,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/paises/tvs-brasil",
       "status": 200,
-      "bytes": 123779,
+      "bytes": 123653,
       "fonte": "http",
       "descobertos": 25,
       "esperados_no_site": 20
@@ -161,7 +161,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/rs",
       "status": 200,
-      "bytes": 118080,
+      "bytes": 118005,
       "fonte": "http",
       "descobertos": 24,
       "esperados_no_site": 54
@@ -169,7 +169,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/rj",
       "status": 200,
-      "bytes": 118541,
+      "bytes": 118402,
       "fonte": "http",
       "descobertos": 25,
       "esperados_no_site": 58
@@ -177,7 +177,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/sp",
       "status": 200,
-      "bytes": 118474,
+      "bytes": 118526,
       "fonte": "http",
       "descobertos": 25,
       "esperados_no_site": 212
@@ -185,7 +185,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/sc",
       "status": 200,
-      "bytes": 117887,
+      "bytes": 117748,
       "fonte": "http",
       "descobertos": 24,
       "esperados_no_site": 39
@@ -193,7 +193,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/pr",
       "status": 200,
-      "bytes": 117904,
+      "bytes": 117878,
       "fonte": "http",
       "descobertos": 24,
       "esperados_no_site": 44
@@ -201,7 +201,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/mg",
       "status": 200,
-      "bytes": 118019,
+      "bytes": 118026,
       "fonte": "http",
       "descobertos": 24,
       "esperados_no_site": 63
@@ -209,7 +209,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/ce",
       "status": 200,
-      "bytes": 117584,
+      "bytes": 117605,
       "fonte": "http",
       "descobertos": 24,
       "esperados_no_site": 32
@@ -217,7 +217,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/ba",
       "status": 200,
-      "bytes": 118227,
+      "bytes": 118276,
       "fonte": "http",
       "descobertos": 24,
       "esperados_no_site": 34
@@ -225,7 +225,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/pa",
       "status": 200,
-      "bytes": 112330,
+      "bytes": 112321,
       "fonte": "http",
       "descobertos": 19,
       "esperados_no_site": 21
@@ -233,7 +233,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/pb",
       "status": 200,
-      "bytes": 115762,
+      "bytes": 115770,
       "fonte": "http",
       "descobertos": 22,
       "esperados_no_site": 24
@@ -241,7 +241,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/rn",
       "status": 200,
-      "bytes": 113220,
+      "bytes": 113204,
       "fonte": "http",
       "descobertos": 20,
       "esperados_no_site": 22
@@ -281,7 +281,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/go",
       "status": 200,
-      "bytes": 112537,
+      "bytes": 112531,
       "fonte": "http",
       "descobertos": 19,
       "esperados_no_site": 20
@@ -297,7 +297,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/am",
       "status": 200,
-      "bytes": 103812,
+      "bytes": 103833,
       "fonte": "http",
       "descobertos": 10,
       "esperados_no_site": 10
@@ -313,15 +313,16 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/ma",
       "status": 200,
-      "bytes": 109891,
+      "bytes": 109896,
       "fonte": "http",
       "descobertos": 16,
       "esperados_no_site": 17
     }
   ],
-  "canais_unicos": 402,
+  "canais_unicos": 401,
   "canais": [
     "https://www.cxtv.com.br/tv-ao-vivo/1001-noites",
+    "https://www.cxtv.com.br/tv-ao-vivo/adesso-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/agro-canal",
     "https://www.cxtv.com.br/tv-ao-vivo/agro-mais",
     "https://www.cxtv.com.br/tv-ao-vivo/agrobrasil",
@@ -333,7 +334,6 @@
     "https://www.cxtv.com.br/tv-ao-vivo/awcchannel",
     "https://www.cxtv.com.br/tv-ao-vivo/baiana-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/band-bahia",
-    "https://www.cxtv.com.br/tv-ao-vivo/band-news",
     "https://www.cxtv.com.br/tv-ao-vivo/band-parana",
     "https://www.cxtv.com.br/tv-ao-vivo/band-rio",
     "https://www.cxtv.com.br/tv-ao-vivo/band-rs",
@@ -377,7 +377,6 @@
     "https://www.cxtv.com.br/tv-ao-vivo/hip-hop-vai-alem-na-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/imperial-tv-redetv",
     "https://www.cxtv.com.br/tv-ao-vivo/istv",
-    "https://www.cxtv.com.br/tv-ao-vivo/iurd-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/ja-viu-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/joias-vip",
     "https://www.cxtv.com.br/tv-ao-vivo/ktv-brasil",
@@ -393,16 +392,19 @@
     "https://www.cxtv.com.br/tv-ao-vivo/multi-canais-aovivo",
     "https://www.cxtv.com.br/tv-ao-vivo/mundo-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/nativa-tv-br",
+    "https://www.cxtv.com.br/tv-ao-vivo/natureza-fm",
     "https://www.cxtv.com.br/tv-ao-vivo/nordestv-band-ce",
     "https://www.cxtv.com.br/tv-ao-vivo/nossa-tv-mossoro",
     "https://www.cxtv.com.br/tv-ao-vivo/nova-era-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/o-dia-tv",
+    "https://www.cxtv.com.br/tv-ao-vivo/oriundi-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/ortv-filmes-e-variedades",
     "https://www.cxtv.com.br/tv-ao-vivo/ortvweb",
     "https://www.cxtv.com.br/tv-ao-vivo/pbn-tv-web",
     "https://www.cxtv.com.br/tv-ao-vivo/pixtv",
     "https://www.cxtv.com.br/tv-ao-vivo/poa-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/pop-tv-porto-alegre-24-horas-tv",
+    "https://www.cxtv.com.br/tv-ao-vivo/portal-jaguaruna",
     "https://www.cxtv.com.br/tv-ao-vivo/positiva-fm-goiania",
     "https://www.cxtv.com.br/tv-ao-vivo/premier-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/primer-tv",
@@ -425,6 +427,7 @@
     "https://www.cxtv.com.br/tv-ao-vivo/rede-cnt-rio",
     "https://www.cxtv.com.br/tv-ao-vivo/rede-cnt-rs",
     "https://www.cxtv.com.br/tv-ao-vivo/rede-cnt-salvador",
+    "https://www.cxtv.com.br/tv-ao-vivo/rede-mais-familia",
     "https://www.cxtv.com.br/tv-ao-vivo/rede-manchete",
     "https://www.cxtv.com.br/tv-ao-vivo/rede-massa-sbt",
     "https://www.cxtv.com.br/tv-ao-vivo/rede-meio-norte",
@@ -436,6 +439,7 @@
     "https://www.cxtv.com.br/tv-ao-vivo/rede-super",
     "https://www.cxtv.com.br/tv-ao-vivo/rede-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/rede-tv-es",
+    "https://www.cxtv.com.br/tv-ao-vivo/rede-tv-mais",
     "https://www.cxtv.com.br/tv-ao-vivo/rede-universo-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/rede-web-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/rede-web-tv-rwtv",
@@ -467,6 +471,7 @@
     "https://www.cxtv.com.br/tv-ao-vivo/show-da-fe",
     "https://www.cxtv.com.br/tv-ao-vivo/sim-tv-record-news-es",
     "https://www.cxtv.com.br/tv-ao-vivo/sony-one-cinema",
+    "https://www.cxtv.com.br/tv-ao-vivo/studio-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/super-marajoara",
     "https://www.cxtv.com.br/tv-ao-vivo/super-tv-hd",
     "https://www.cxtv.com.br/tv-ao-vivo/tbo-cuiaba",
@@ -481,7 +486,6 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-alternativa-gazeta-ma",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-amplitude-juara",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-amplitude-juina",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-andradas",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-antena-10",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-aparecida",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-aracati-hd",
@@ -497,7 +501,6 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-assembleia-piaui",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-assembleia-porto-alegre",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-assembleia-rn",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-assembleia-sc",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-assembleia-sp-tv-alesp",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-assu",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-atividade",
@@ -514,9 +517,7 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-brusque",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-cafe",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-camara",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-camara-caxias-do-sul",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-camara-de-joao-pessoa",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-camara-florianopolis",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-candides",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-capital",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-capital-teresina",
@@ -579,6 +580,7 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-gazeta-mt-rede-record",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-gazeta-norte-de-minas",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-gazeta-rn",
+    "https://www.cxtv.com.br/tv-ao-vivo/tv-geral-salvador",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-gideoes",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-goitaca",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-gramado-net",
@@ -592,6 +594,7 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-imaculada-conceicao",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-inforbahia",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-interativa-band-ms",
+    "https://www.cxtv.com.br/tv-ao-vivo/tv-itaipuacu-web",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-itarare-cultura-pb",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-j-sid",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-jampa-jovens",
@@ -606,6 +609,7 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-loading",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-luzilandia",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-maceio",
+    "https://www.cxtv.com.br/tv-ao-vivo/tv-mais-marica",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-mais-ms",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-mais-news",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-manchete",
@@ -613,8 +617,8 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-marajoara",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-master",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-max",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-mega-brasil",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-meio-norte-imperatriz",
+    "https://www.cxtv.com.br/tv-ao-vivo/tv-metro-rede-metropolitana",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-metropole",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-metropolitana-rio",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-mix-belem-100-9-fm",
@@ -637,6 +641,7 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-o-povo",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-ondas-de-marica",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-one",
+    "https://www.cxtv.com.br/tv-ao-vivo/tv-opcao",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-osorio-news",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-ouro-negro",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-padre-cicero",
@@ -656,10 +661,10 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-ponta-verde",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-ponta-verde-sbt",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-portal-ativo",
+    "https://www.cxtv.com.br/tv-ao-vivo/tv-portalweb",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-potengi",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-precabura",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-rabelo",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-radio-litoral",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-rba",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-reconcavo",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-recordacoes-web-ce",
@@ -668,7 +673,6 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-sao-joao-net",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-sao-luis-redetv",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-sao-raimundo",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-sdb",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-senado",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-sepiol",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-serra-dourada-sbt-go",
@@ -690,10 +694,8 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-verde-vale",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-verdes-campos-sat",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-vitoria-record-es",
-    "https://www.cxtv.com.br/tv-ao-vivo/tv-web-agrotour",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-web-maanaim",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-web-sul-bahia",
-    "https://www.cxtv.com.br/tv-ao-vivo/tvc-16",
     "https://www.cxtv.com.br/tv-ao-vivo/tvc-brasil-de-noticias",
     "https://www.cxtv.com.br/tv-ao-vivo/tvc-para",
     "https://www.cxtv.com.br/tv-ao-vivo/tvc-tv-ceara",
@@ -705,11 +707,9 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tve-rs",
     "https://www.cxtv.com.br/tv-ao-vivo/tvg-tv-varzea-grande",
     "https://www.cxtv.com.br/tv-ao-vivo/tvi-bahia",
-    "https://www.cxtv.com.br/tv-ao-vivo/tvl-tv-legislativa-blumenau",
     "https://www.cxtv.com.br/tv-ao-vivo/tvm-para",
     "https://www.cxtv.com.br/tv-ao-vivo/ufg-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/unbtv",
-    "https://www.cxtv.com.br/tv-ao-vivo/unisc-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/unisul-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/via-morena",
     "https://www.cxtv.com.br/tv-ao-vivo/virtual-tv",
@@ -717,7 +717,6 @@
     "https://www.cxtv.com.br/tv-ao-vivo/web-tv-boanova",
     "https://www.cxtv.com.br/tv-ao-vivo/web-tv-cine",
     "https://www.cxtv.com.br/tv-ao-vivo/web-tv-classicos-do-cinema",
-    "https://www.cxtv.com.br/tv-ao-vivo/web-tv-escriba-do-amapa",
     "https://www.cxtv.com.br/tv-ao-vivo/web-tv-juventude",
     "https://www.cxtv.com.br/tv-ao-vivo/web-tv-olho-dagua",
     "https://www.cxtv.com.br/tv-ao-vivo/web-tv-vale-do-uruara",
@@ -3582,5 +3581,5 @@
       "total_estado": 16
     }
   ],
-  "atualizado_em": "2027-01-01T05:42:51Z"
+  "atualizado_em": "2027-01-01T14:45:46Z"
 }
