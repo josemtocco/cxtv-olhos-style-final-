@@ -17,8 +17,12 @@ https://stmv1.samcast.com.br/paulohenrique5216/paulohenrique5216/playlist.m3u8
 https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="a9f2858cc27f" tvg-name="Ministério Infantil TV" tvg-country="BR" tvg-language="Português" group-title="Agronegócio",Ministério Infantil TV
 https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
+#EXTINF:-1 tvg-id="3fd9bb40143e" tvg-name="Natureza Fm" tvg-country="BR" tvg-language="Português" group-title="Agronegócio",Natureza Fm
+https://tv02.zas.media:1936/natureza/natureza/playlist.m3u8
 #EXTINF:-1 tvg-id="566733bafc33" tvg-name="Nova Era TV" tvg-country="BR" tvg-language="Português" group-title="Agronegócio",Nova Era TV
 https://5a2b083e9f360.streamlock.net/novaeratv/novaeratv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="6e4fef8d668e" tvg-name="Oriundi Tv" tvg-country="BR" tvg-language="Português" group-title="Agronegócio",Oriundi Tv
+https://stmv5.samcast.com.br/oriunditv/oriunditv/playlist.m3u8
 #EXTINF:-1 tvg-id="d05dccc6fc02" tvg-name="Premier TV" tvg-country="BR" tvg-language="Português" group-title="Agronegócio",Premier TV
 https://www.cxtv.com.br/proxy.php?url=http://177.74.174.57:8080/hls/primertv.m3u8
 #EXTINF:-1 tvg-id="f124254fa957" tvg-name="Primer Tv" tvg-country="BR" tvg-language="Português" group-title="Agronegócio",Primer Tv
@@ -57,12 +61,18 @@ https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
 https://video01.brascast.com/gen3348/gen3348/playlist.m3u8
 #EXTINF:-1 tvg-id="034047969916" tvg-name="Mega TV" tvg-country="BR" tvg-language="Português" group-title="Carros",Mega TV
 https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="3fd9bb40143e" tvg-name="Natureza Fm" tvg-country="BR" tvg-language="Português" group-title="Carros",Natureza Fm
+https://tv02.zas.media:1936/natureza/natureza/playlist.m3u8
 #EXTINF:-1 tvg-id="566733bafc33" tvg-name="Nova Era TV" tvg-country="BR" tvg-language="Português" group-title="Carros",Nova Era TV
 https://5a2b083e9f360.streamlock.net/novaeratv/novaeratv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="6e4fef8d668e" tvg-name="Oriundi Tv" tvg-country="BR" tvg-language="Português" group-title="Carros",Oriundi Tv
+https://stmv5.samcast.com.br/oriunditv/oriunditv/playlist.m3u8
 #EXTINF:-1 tvg-id="d05dccc6fc02" tvg-name="Premier TV" tvg-country="BR" tvg-language="Português" group-title="Carros",Premier TV
 https://www.cxtv.com.br/proxy.php?url=http://177.74.174.57:8080/hls/primertv.m3u8
 #EXTINF:-1 tvg-id="f124254fa957" tvg-name="Primer Tv" tvg-country="BR" tvg-language="Português" group-title="Carros",Primer Tv
 https://www.cxtv.com.br/proxy.php?url=http://177.74.174.57:8080/hls/primertv.m3u8
+#EXTINF:-1 tvg-id="0d4d76b6f8ff" tvg-name="RBATV (Band PA)" tvg-country="BR" tvg-language="Português" group-title="Carros",RBATV (Band PA)
+https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
 #EXTINF:-1 tvg-id="a40519d2cf90" tvg-name="Rede Web Tv" tvg-country="BR" tvg-language="Português" group-title="Carros",Rede Web Tv
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15086/playlist/playlist.m3u8
 #EXTINF:-1 tvg-id="5d0d963619b1" tvg-name="Rede Web TV - RWTV" tvg-country="BR" tvg-language="Português" group-title="Carros",Rede Web TV - RWTV
@@ -71,10 +81,10 @@ https://cdn.live.br1.jmvstream.com/webtv/AVJ-15086/playlist/chunklist.m3u8
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
 #EXTINF:-1 tvg-id="452cd39b0f27" tvg-name="Alternativa Web Tv Ivaí" tvg-country="BR" tvg-language="Português" group-title="Católica",Alternativa Web Tv Ivaí
 https://stmv2.samcast.com.br/alternativatvivainova/alternativatvivainova/playlist.m3u8
-#EXTINF:-1 tvg-id="a21df3710884" tvg-name="Baiana TV" tvg-country="BR" tvg-language="Português" group-title="Católica",Baiana TV
-https://stmv1.srvstm.com/radio9815/radio9815/playlist.m3u8
 #EXTINF:-1 tvg-id="8a1c9862f363" tvg-name="Band Bahia" tvg-country="BR" tvg-language="Português" group-title="Católica",Band Bahia
-https://hqf6tcxuhk.singularcdn.net.br/live/0196ff1e-8bbc-76d9-bcda-cfe58c2b0be6/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIwMywibmJmIjoxNzk4NzgyMjAzLCJleHAiOjE4MDEzNzQyMDMsInVyaV9zdWIiOiIvMDE5NmZmMWUtOGJiYy03NmQ5LWJjZGEtY2ZlNThjMmIwYmU2LyIsInVpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.RGlZZloags0eVJsjXnwLjECTxn1t_i0mq6nlwhhQb78&uid=74715367-7b9f-4aa5-a7c2-3fe1f0c60917
+https://hqf6tcxuhk.singularcdn.net.br/live/0196ff1e-8bbc-76d9-bcda-cfe58c2b0be6/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjRiODM0NDVjLTIwNjQtNDZjNi1iZWRmLTE4MDhiYmQ2Mjg3MiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODgxNDc5OCwibmJmIjoxNzk4ODE0Nzk4LCJleHAiOjE4MDE0MDY3OTgsInVyaV9zdWIiOiIvMDE5NmZmMWUtOGJiYy03NmQ5LWJjZGEtY2ZlNThjMmIwYmU2LyIsInVpZCI6IjRiODM0NDVjLTIwNjQtNDZjNi1iZWRmLTE4MDhiYmQ2Mjg3MiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.fOXfwBXDP25wbUqA6ZyeftHQtuRfOApzepCC6DyGH5M&uid=4b83445c-2064-46c6-bedf-1808bbd62872
+#EXTINF:-1 tvg-id="4171d3216ca2" tvg-name="Betelhost Sertanejo" tvg-country="BR" tvg-language="Português" group-title="Católica",Betelhost Sertanejo
+https://srv3.zcast.com.br/betelhostbr/betelhostbr/playlist.m3u8
 #EXTINF:-1 tvg-id="fd8865778a81" tvg-name="Blink 102 FM" tvg-country="BR" tvg-language="Português" group-title="Católica",Blink 102 FM
 https://5ad482a77183d.streamlock.net/blinkblink.com.br/blinkblink.com.br/playlist.m3u8
 #EXTINF:-1 tvg-id="aa26c9eb8d7e" tvg-name="Caravelas Tv" tvg-country="BR" tvg-language="Português" group-title="Católica",Caravelas Tv
@@ -99,8 +109,6 @@ https://video04.logicahost.com.br/radiopositivafm/radiopositivafm/playlist.m3u8
 https://stmv5.samcast.com.br/puctvgoias/puctvgoias/playlist.m3u8
 #EXTINF:-1 tvg-id="cef537f80817" tvg-name="RBTV" tvg-country="BR" tvg-language="Português" group-title="Católica",RBTV
 https://redebrasileira.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="651eab3fff1f" tvg-name="Rede CNT Salvador" tvg-country="BR" tvg-language="Português" group-title="Católica",Rede CNT Salvador
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(FaYIHr4HQ7AdT8MEw532UTAL6CyUKmYIb9MPUeajJmxQFM_DBFFnlt9RBiSnTGxCDB14IafqMKu9SpYX4mC6UvWJKbYbPxvoww72LipIJq_KcmikkQmPAHIrvn48WA_AwCPC8oYzVbZamjpH1k5AsXB-zksgn9YalD7IfdD7qwOy2T6VT3WsdnO4RI3qlEH1QOdeOdYu_-F_aCcAxFfX4w)/cloud/004/3/x9zeo48/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A04%2B0000
 #EXTINF:-1 tvg-id="c6233215ca3b" tvg-name="Rede Minas" tvg-country="BR" tvg-language="Português" group-title="Católica",Rede Minas
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 #EXTINF:-1 tvg-id="a9a816d364f4" tvg-name="Rede Mundo TV" tvg-country="BR" tvg-language="Português" group-title="Católica",Rede Mundo TV
@@ -109,6 +117,8 @@ https://video04.logicahost.com.br/redemundotv/redemundotv/playlist.m3u8
 https://stmv2.samcast.com.br/redesempretv1616/redesempretv1616/playlist.m3u8
 #EXTINF:-1 tvg-id="6dbf056d0946" tvg-name="Rede Super" tvg-country="BR" tvg-language="Português" group-title="Católica",Rede Super
 https://tv01.zas.media:1936/redesuper/redesuper/playlist.m3u8
+#EXTINF:-1 tvg-id="e1b05c9bb021" tvg-name="Rede Universo Tv" tvg-country="BR" tvg-language="Português" group-title="Católica",Rede Universo Tv
+https://srv5.zcast.com.br/universotv/universotv/playlist.m3u8
 #EXTINF:-1 tvg-id="b4aed626b89e" tvg-name="Redetv Mais" tvg-country="BR" tvg-language="Português" group-title="Católica",Redetv Mais
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
 #EXTINF:-1 tvg-id="7ae1fe2dd379" tvg-name="RedeTV Paraná" tvg-country="BR" tvg-language="Português" group-title="Católica",RedeTV Paraná
@@ -121,14 +131,28 @@ https://video03.logicahost.com.br/rssports4/rssports4/playlist.m3u8
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
 #EXTINF:-1 tvg-id="fc295e5a1513" tvg-name="RS SPORTS" tvg-country="BR" tvg-language="Português" group-title="Católica",RS SPORTS
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
+#EXTINF:-1 tvg-id="8a864066f3ac" tvg-name="RS TV" tvg-country="BR" tvg-language="Português" group-title="Católica",RS TV
+https://video03.logicahost.com.br/rstv/rstv/playlist.m3u8
 #EXTINF:-1 tvg-id="11011162cdcc" tvg-name="TV Capital Canal Promessas" tvg-country="BR" tvg-language="Português" group-title="Católica",TV Capital Canal Promessas
 https://video01.brascast.com/gente8322/gente8322/playlist.m3u8
 #EXTINF:-1 tvg-id="3d9d8a8f01fd" tvg-name="Canal Bem Melhor" tvg-country="BR" tvg-language="Português" group-title="Culinária",Canal Bem Melhor
 https://video01.logicahost.com.br/bemmelhor/bemmelhor/playlist.m3u8
+#EXTINF:-1 tvg-id="f2d3ea45fd6d" tvg-name="Drive Channel Tv" tvg-country="BR" tvg-language="Português" group-title="Culinária",Drive Channel Tv
+https://stmv1.voxplayer.com.br/drivechannel/drivechannel/playlist.m3u8
+#EXTINF:-1 tvg-id="6e4fef8d668e" tvg-name="Oriundi Tv" tvg-country="BR" tvg-language="Português" group-title="Culinária",Oriundi Tv
+https://stmv5.samcast.com.br/oriunditv/oriunditv/playlist.m3u8
+#EXTINF:-1 tvg-id="d05dccc6fc02" tvg-name="Premier TV" tvg-country="BR" tvg-language="Português" group-title="Culinária",Premier TV
+https://www.cxtv.com.br/proxy.php?url=http://177.74.174.57:8080/hls/primertv.m3u8
+#EXTINF:-1 tvg-id="a40519d2cf90" tvg-name="Rede Web Tv" tvg-country="BR" tvg-language="Português" group-title="Culinária",Rede Web Tv
+https://cdn.live.br1.jmvstream.com/webtv/AVJ-15086/playlist/playlist.m3u8
+#EXTINF:-1 tvg-id="5d0d963619b1" tvg-name="Rede Web TV - RWTV" tvg-country="BR" tvg-language="Português" group-title="Culinária",Rede Web TV - RWTV
+https://cdn.live.br1.jmvstream.com/webtv/AVJ-15086/playlist/chunklist.m3u8
 #EXTINF:-1 tvg-id="7ae1fe2dd379" tvg-name="RedeTV Paraná" tvg-country="BR" tvg-language="Português" group-title="Culinária",RedeTV Paraná
 https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
 #EXTINF:-1 tvg-id="31a88fade121" tvg-name="1001 Noites" tvg-country="BR" tvg-language="Português" group-title="Cultura",1001 Noites
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
+#EXTINF:-1 tvg-id="d56db20cda79" tvg-name="Adesso Tv" tvg-country="BR" tvg-language="Português" group-title="Cultura",Adesso Tv
+https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 #EXTINF:-1 tvg-id="452cd39b0f27" tvg-name="Alternativa Web Tv Ivaí" tvg-country="BR" tvg-language="Português" group-title="Cultura",Alternativa Web Tv Ivaí
 https://stmv2.samcast.com.br/alternativatvivainova/alternativatvivainova/playlist.m3u8
 #EXTINF:-1 tvg-id="d6c6e3f56089" tvg-name="Amazon Sat" tvg-country="BR" tvg-language="Português" group-title="Cultura",Amazon Sat
@@ -137,10 +161,8 @@ https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 #EXTINF:-1 tvg-id="fe1b778df81c" tvg-name="AWTV" tvg-country="BR" tvg-language="Português" group-title="Cultura",AWTV
 https://awtv.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="8b89ca77d6b7" tvg-name="Band News" tvg-country="BR" tvg-language="Português" group-title="Cultura",Band News
-https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/1080p-cc/index.m3u8
 #EXTINF:-1 tvg-id="e70c1244b63f" tvg-name="Band RS" tvg-country="BR" tvg-language="Português" group-title="Cultura",Band RS
-https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIyOSwibmJmIjoxNzk4NzgyMjI5LCJleHAiOjE4MDEzNzQyMjksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.3anxCYYc07RC9SVSvp3GbwWPbw3Qk2XbOz_eXa649kE&uid=cf8f5a07-1022-446f-917c-c9b35a50f4e3
+https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODgxNDc5OSwibmJmIjoxNzk4ODE0Nzk5LCJleHAiOjE4MDE0MDY3OTksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.ZhXpEHCoZ9r6Et5rayA6juyyAusFj5rHLgWwUWsTLuY&uid=def32624-b5e3-4ff1-a0d7-44eb5dfa5f96
 #EXTINF:-1 tvg-id="37af6c65c041" tvg-name="BDC TV (TV Á Crítica)" tvg-country="BR" tvg-language="Português" group-title="Cultura",BDC TV (TV Á Crítica)
 https://video01.brascast.com/bdctv/bdctv/playlist.m3u8
 #EXTINF:-1 tvg-id="9635f71c84ad" tvg-name="Bem Mais Tv" tvg-country="BR" tvg-language="Português" group-title="Cultura",Bem Mais Tv
@@ -149,14 +171,14 @@ https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
 https://srv3.zcast.com.br/betelhostbr/betelhostbr/playlist.m3u8
 #EXTINF:-1 tvg-id="a041f5b54223" tvg-name="Canal 2 - Tv Nova Juarez" tvg-country="BR" tvg-language="Português" group-title="Cultura",Canal 2 - Tv Nova Juarez
 https://stmv2.webtvninjas.com.br/tvnovajuarez/tvnovajuarez/playlist.m3u8
-#EXTINF:-1 tvg-id="3d9d8a8f01fd" tvg-name="Canal Bem Melhor" tvg-country="BR" tvg-language="Português" group-title="Cultura",Canal Bem Melhor
-https://video01.logicahost.com.br/bemmelhor/bemmelhor/playlist.m3u8
 #EXTINF:-1 tvg-id="3a3b78af28f6" tvg-name="Canal FDR" tvg-country="BR" tvg-language="Português" group-title="Cultura",Canal FDR
 https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
 #EXTINF:-1 tvg-id="e2817da16837" tvg-name="Canal Gov" tvg-country="BR" tvg-language="Português" group-title="Cultura",Canal Gov
 https://canalgov-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="1c4ab814a784" tvg-name="Canal Saúde" tvg-country="BR" tvg-language="Português" group-title="Cultura",Canal Saúde
 https://media-gmcdn.eduplay.rnp.br/live/1nHqg8tD_qS8uuRt9aL-ww'''''''1'/CFwapWdsWCYQ/720_index.m3u8
+#EXTINF:-1 tvg-id="aa26c9eb8d7e" tvg-name="Caravelas Tv" tvg-country="BR" tvg-language="Português" group-title="Cultura",Caravelas Tv
+https://stmv1.srvif.com/adeildsontv/adeildsontv/playlist.m3u8
 #EXTINF:-1 tvg-id="021c049edc14" tvg-name="CazéTV" tvg-country="BR" tvg-language="Português" group-title="Cultura",CazéTV
 https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="3073c2e0df54" tvg-name="CBTV" tvg-country="BR" tvg-language="Português" group-title="Cultura",CBTV
@@ -169,14 +191,10 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=6178
 https://br.conectmy.com.br/DespertarTV/video.m3u8
 #EXTINF:-1 tvg-id="f2d3ea45fd6d" tvg-name="Drive Channel Tv" tvg-country="BR" tvg-language="Português" group-title="Cultura",Drive Channel Tv
 https://stmv1.voxplayer.com.br/drivechannel/drivechannel/playlist.m3u8
-#EXTINF:-1 tvg-id="0cd0afd2aa28" tvg-name="Fala Litoral WEB TV" tvg-country="BR" tvg-language="Português" group-title="Cultura",Fala Litoral WEB TV
-https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
 #EXTINF:-1 tvg-id="946aa109cc62" tvg-name="Filmes Online" tvg-country="BR" tvg-language="Português" group-title="Cultura",Filmes Online
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=6178
 #EXTINF:-1 tvg-id="429f999bea3b" tvg-name="Fonte TV" tvg-country="BR" tvg-language="Português" group-title="Cultura",Fonte TV
 https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/playlist.m3u8
-#EXTINF:-1 tvg-id="e05b046d74eb" tvg-name="Gen Tv" tvg-country="BR" tvg-language="Português" group-title="Cultura",Gen Tv
-https://video01.brascast.com/gen3348/gen3348/playlist.m3u8
 #EXTINF:-1 tvg-id="9b4700d6dd71" tvg-name="Giro TV News" tvg-country="BR" tvg-language="Português" group-title="Cultura",Giro TV News
 https://video09.logicahost.com.br/giroserra/giroserra/playlist.m3u8
 #EXTINF:-1 tvg-id="ccb55b302e76" tvg-name="ISTV" tvg-country="BR" tvg-language="Português" group-title="Cultura",ISTV
@@ -201,10 +219,12 @@ https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
 https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
 #EXTINF:-1 tvg-id="b2d3ddb06a5c" tvg-name="Nativa Tv" tvg-country="BR" tvg-language="Português" group-title="Cultura",Nativa Tv
 https://stmv1.samcast.com.br/nativatv/nativatv/playlist.m3u8
+#EXTINF:-1 tvg-id="3fd9bb40143e" tvg-name="Natureza Fm" tvg-country="BR" tvg-language="Português" group-title="Cultura",Natureza Fm
+https://tv02.zas.media:1936/natureza/natureza/playlist.m3u8
 #EXTINF:-1 tvg-id="6031b8a519bb" tvg-name="Nossa Tv (TV Cultura RN)" tvg-country="BR" tvg-language="Português" group-title="Cultura",Nossa Tv (TV Cultura RN)
 https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
-#EXTINF:-1 tvg-id="566733bafc33" tvg-name="Nova Era TV" tvg-country="BR" tvg-language="Português" group-title="Cultura",Nova Era TV
-https://5a2b083e9f360.streamlock.net/novaeratv/novaeratv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="6e4fef8d668e" tvg-name="Oriundi Tv" tvg-country="BR" tvg-language="Português" group-title="Cultura",Oriundi Tv
+https://stmv5.samcast.com.br/oriunditv/oriunditv/playlist.m3u8
 #EXTINF:-1 tvg-id="c4c50bf7bc17" tvg-name="ORTV Filmes e Variedades" tvg-country="BR" tvg-language="Português" group-title="Cultura",ORTV Filmes e Variedades
 https://stmv5.voxtvhd.com.br/orlando8704/orlando8704/playlist.m3u8
 #EXTINF:-1 tvg-id="898de4a6c022" tvg-name="ORTVWEB" tvg-country="BR" tvg-language="Português" group-title="Cultura",ORTVWEB
@@ -215,8 +235,6 @@ https://stmv2.srvif.com/mm03132026/mm03132026/playlist.m3u8
 https://rtisoluctions.com.br/hls/test.m3u8
 #EXTINF:-1 tvg-id="3e21aa46301d" tvg-name="Positiva FM" tvg-country="BR" tvg-language="Português" group-title="Cultura",Positiva FM
 https://video04.logicahost.com.br/radiopositivafm/radiopositivafm/playlist.m3u8
-#EXTINF:-1 tvg-id="d05dccc6fc02" tvg-name="Premier TV" tvg-country="BR" tvg-language="Português" group-title="Cultura",Premier TV
-https://www.cxtv.com.br/proxy.php?url=http://177.74.174.57:8080/hls/primertv.m3u8
 #EXTINF:-1 tvg-id="f124254fa957" tvg-name="Primer Tv" tvg-country="BR" tvg-language="Português" group-title="Cultura",Primer Tv
 https://www.cxtv.com.br/proxy.php?url=http://177.74.174.57:8080/hls/primertv.m3u8
 #EXTINF:-1 tvg-id="df07eeffd140" tvg-name="PUC TV" tvg-country="BR" tvg-language="Português" group-title="Cultura",PUC TV
@@ -235,14 +253,8 @@ https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="4c1a4a70305d" tvg-name="Rede Clouding TV" tvg-country="BR" tvg-language="Português" group-title="Cultura",Rede Clouding TV
 https://video04.logicahost.com.br/cloudingtv/cloudingtv/playlist.m3u8
-#EXTINF:-1 tvg-id="22578a37a485" tvg-name="Rede CNT Belo Horizonte" tvg-country="BR" tvg-language="Português" group-title="Cultura",Rede CNT Belo Horizonte
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(zwg6Mtv3d_4yUwDyl_kWZhHJ75ZP1KdcbXXEefHSyG4KplTPTv31eMirssZjYXLVJ64ajSxE_bnk_UCey1jyaZLED5NGR3fKCtr4u7HZIwwpArBP0G3q_pQ1PIImxMhUOJaDSlb6nTwrcRUntBJ1x_rNtpL2MU0buyHzg482SDv314OWRQK-2M9voLLerxqkOptj2EP1NdBqUTiJBnY4QA)/cloud/001/3/x9zen32/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A14%2B0000
-#EXTINF:-1 tvg-id="0d35c858f736" tvg-name="Rede CNT Manaus" tvg-country="BR" tvg-language="Português" group-title="Cultura",Rede CNT Manaus
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(iIf6XE4YvZTTm9DrqqCw6IIWRHd6KQKxnkRtQFTlnUqjOqEJl6iN9mcw-xs5LKiqoa3LpvffvzpJ5qyjpHGPnOspyH9hCc7eqc6vXuG2-YS9BnhIt4K2R3OXlF4kWqRNOafqy71g3PzMyPK-a5z5VKlHHC47cVRlpKLpePK_r82NqVm1Sww6REUiIK1GU5UZbosvZzas3NlA4KROgxFweA)/cloud/010/3/x9zenpk/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A12%2B0000
-#EXTINF:-1 tvg-id="3f36cf97505e" tvg-name="Rede CNT Rio" tvg-country="BR" tvg-language="Português" group-title="Cultura",Rede CNT Rio
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(nUpvWybRWf9E8LQ-b-L2_DeqWs7HkihbA4SP4K4BPY8nOBizOEP__AonQhow13DMdIEwjYQdAJAa-NMB4ekIQ9ZJzu2vx7p-uu_JhrKftS2Px9vZNV5dz83pEQJIcwbitIGV5FI7phHfJutGDh9bI7W_1SaO02o4YgGtT4CMDrB14gRIPZCj2U0xWfxMPEEqBFni_3oJdafeRwG710j7xg)/cloud/005/3/x9zentk/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A18%2B0000
-#EXTINF:-1 tvg-id="651eab3fff1f" tvg-name="Rede CNT Salvador" tvg-country="BR" tvg-language="Português" group-title="Cultura",Rede CNT Salvador
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(FaYIHr4HQ7AdT8MEw532UTAL6CyUKmYIb9MPUeajJmxQFM_DBFFnlt9RBiSnTGxCDB14IafqMKu9SpYX4mC6UvWJKbYbPxvoww72LipIJq_KcmikkQmPAHIrvn48WA_AwCPC8oYzVbZamjpH1k5AsXB-zksgn9YalD7IfdD7qwOy2T6VT3WsdnO4RI3qlEH1QOdeOdYu_-F_aCcAxFfX4w)/cloud/004/3/x9zeo48/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A04%2B0000
+#EXTINF:-1 tvg-id="94b11e1a759c" tvg-name="Rede Mais Família" tvg-country="BR" tvg-language="Português" group-title="Cultura",Rede Mais Família
+https://video09.logicahost.com.br/redefamilia/redefamilia/playlist.m3u8
 #EXTINF:-1 tvg-id="138a23d5beeb" tvg-name="Rede Manchete" tvg-country="BR" tvg-language="Português" group-title="Cultura",Rede Manchete
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 tvg-id="c6233215ca3b" tvg-name="Rede Minas" tvg-country="BR" tvg-language="Português" group-title="Cultura",Rede Minas
@@ -257,10 +269,10 @@ https://isaocorp.cloudecast.com/ngt/index.m3u8
 https://stmv2.samcast.com.br/redesempretv1616/redesempretv1616/playlist.m3u8
 #EXTINF:-1 tvg-id="6dbf056d0946" tvg-name="Rede Super" tvg-country="BR" tvg-language="Português" group-title="Cultura",Rede Super
 https://tv01.zas.media:1936/redesuper/redesuper/playlist.m3u8
+#EXTINF:-1 tvg-id="14ea0152ffa2" tvg-name="Rede Tv Mais" tvg-country="BR" tvg-language="Português" group-title="Cultura",Rede Tv Mais
+https://video09.logicahost.com.br/redetvmais/redetvmais/playlist.m3u8
 #EXTINF:-1 tvg-id="e1b05c9bb021" tvg-name="Rede Universo Tv" tvg-country="BR" tvg-language="Português" group-title="Cultura",Rede Universo Tv
 https://srv5.zcast.com.br/universotv/universotv/playlist.m3u8
-#EXTINF:-1 tvg-id="a40519d2cf90" tvg-name="Rede Web Tv" tvg-country="BR" tvg-language="Português" group-title="Cultura",Rede Web Tv
-https://cdn.live.br1.jmvstream.com/webtv/AVJ-15086/playlist/playlist.m3u8
 #EXTINF:-1 tvg-id="5d0d963619b1" tvg-name="Rede Web TV - RWTV" tvg-country="BR" tvg-language="Português" group-title="Cultura",Rede Web TV - RWTV
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15086/playlist/chunklist.m3u8
 #EXTINF:-1 tvg-id="b4aed626b89e" tvg-name="Redetv Mais" tvg-country="BR" tvg-language="Português" group-title="Cultura",Redetv Mais
@@ -273,16 +285,10 @@ https://stream.esemrede.com.br/live/redetves.m3u8
 https://srv3.zcast.com.br/vidacaxias/vidacaxias/playlist.m3u8
 #EXTINF:-1 tvg-id="e07461ef766b" tvg-name="RIT TV" tvg-country="BR" tvg-language="Português" group-title="Cultura",RIT TV
 https://stream.ecast.com.br/rit-tv/index.m3u8
-#EXTINF:-1 tvg-id="77a892c26ccb" tvg-name="RS News Sports 2" tvg-country="BR" tvg-language="Português" group-title="Cultura",RS News Sports 2
-https://video03.logicahost.com.br/rssports2/rssports2/playlist.m3u8
-#EXTINF:-1 tvg-id="e2e451e21e75" tvg-name="RS News Sports 3" tvg-country="BR" tvg-language="Português" group-title="Cultura",RS News Sports 3
-https://video03.logicahost.com.br/rssports3/rssports3/playlist.m3u8
 #EXTINF:-1 tvg-id="af5b079d0211" tvg-name="RS News Sports 4" tvg-country="BR" tvg-language="Português" group-title="Cultura",RS News Sports 4
 https://video03.logicahost.com.br/rssports4/rssports4/playlist.m3u8
 #EXTINF:-1 tvg-id="d92e115fe828" tvg-name="RS News Sports 5" tvg-country="BR" tvg-language="Português" group-title="Cultura",RS News Sports 5
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
-#EXTINF:-1 tvg-id="c14d037f1fdd" tvg-name="RS Play TV" tvg-country="BR" tvg-language="Português" group-title="Cultura",RS Play TV
-https://tv03.zas.media:1936/rsplay/rsplay/playlist.m3u8
 #EXTINF:-1 tvg-id="fc295e5a1513" tvg-name="RS SPORTS" tvg-country="BR" tvg-language="Português" group-title="Cultura",RS SPORTS
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
 #EXTINF:-1 tvg-id="8a864066f3ac" tvg-name="RS TV" tvg-country="BR" tvg-language="Português" group-title="Cultura",RS TV
@@ -293,10 +299,10 @@ https://virtues.live:1936/redentor2/redentor2/playlist.m3u8
 https://video01.brascast.com/gente8322/gente8322/playlist.m3u8
 #EXTINF:-1 tvg-id="af1b14bbe7ea" tvg-name="TV Petrópolis" tvg-country="BR" tvg-language="Português" group-title="Cultura",TV Petrópolis
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
-#EXTINF:-1 tvg-id="3f53060b5564" tvg-name="TV Universal" tvg-country="BR" tvg-language="Português" group-title="Cultura",TV Universal
-https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="31a88fade121" tvg-name="1001 Noites" tvg-country="BR" tvg-language="Português" group-title="Desenhos",1001 Noites
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
+#EXTINF:-1 tvg-id="d56db20cda79" tvg-name="Adesso Tv" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Adesso Tv
+https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 #EXTINF:-1 tvg-id="452cd39b0f27" tvg-name="Alternativa Web Tv Ivaí" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Alternativa Web Tv Ivaí
 https://stmv2.samcast.com.br/alternativatvivainova/alternativatvivainova/playlist.m3u8
 #EXTINF:-1 tvg-id="d6c6e3f56089" tvg-name="Amazon Sat" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Amazon Sat
@@ -307,14 +313,10 @@ https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 #EXTINF:-1 tvg-id="fe1b778df81c" tvg-name="AWTV" tvg-country="BR" tvg-language="Português" group-title="Desenhos",AWTV
 https://awtv.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="a21df3710884" tvg-name="Baiana TV" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Baiana TV
-https://stmv1.srvstm.com/radio9815/radio9815/playlist.m3u8
 #EXTINF:-1 tvg-id="8a1c9862f363" tvg-name="Band Bahia" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Band Bahia
-https://hqf6tcxuhk.singularcdn.net.br/live/0196ff1e-8bbc-76d9-bcda-cfe58c2b0be6/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIwMywibmJmIjoxNzk4NzgyMjAzLCJleHAiOjE4MDEzNzQyMDMsInVyaV9zdWIiOiIvMDE5NmZmMWUtOGJiYy03NmQ5LWJjZGEtY2ZlNThjMmIwYmU2LyIsInVpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.RGlZZloags0eVJsjXnwLjECTxn1t_i0mq6nlwhhQb78&uid=74715367-7b9f-4aa5-a7c2-3fe1f0c60917
-#EXTINF:-1 tvg-id="8b89ca77d6b7" tvg-name="Band News" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Band News
-https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/1080p-cc/index.m3u8
+https://hqf6tcxuhk.singularcdn.net.br/live/0196ff1e-8bbc-76d9-bcda-cfe58c2b0be6/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjRiODM0NDVjLTIwNjQtNDZjNi1iZWRmLTE4MDhiYmQ2Mjg3MiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODgxNDc5OCwibmJmIjoxNzk4ODE0Nzk4LCJleHAiOjE4MDE0MDY3OTgsInVyaV9zdWIiOiIvMDE5NmZmMWUtOGJiYy03NmQ5LWJjZGEtY2ZlNThjMmIwYmU2LyIsInVpZCI6IjRiODM0NDVjLTIwNjQtNDZjNi1iZWRmLTE4MDhiYmQ2Mjg3MiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.fOXfwBXDP25wbUqA6ZyeftHQtuRfOApzepCC6DyGH5M&uid=4b83445c-2064-46c6-bedf-1808bbd62872
 #EXTINF:-1 tvg-id="e70c1244b63f" tvg-name="Band RS" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Band RS
-https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIyOSwibmJmIjoxNzk4NzgyMjI5LCJleHAiOjE4MDEzNzQyMjksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.3anxCYYc07RC9SVSvp3GbwWPbw3Qk2XbOz_eXa649kE&uid=cf8f5a07-1022-446f-917c-c9b35a50f4e3
+https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODgxNDc5OSwibmJmIjoxNzk4ODE0Nzk5LCJleHAiOjE4MDE0MDY3OTksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.ZhXpEHCoZ9r6Et5rayA6juyyAusFj5rHLgWwUWsTLuY&uid=def32624-b5e3-4ff1-a0d7-44eb5dfa5f96
 #EXTINF:-1 tvg-id="37af6c65c041" tvg-name="BDC TV (TV Á Crítica)" tvg-country="BR" tvg-language="Português" group-title="Desenhos",BDC TV (TV Á Crítica)
 https://video01.brascast.com/bdctv/bdctv/playlist.m3u8
 #EXTINF:-1 tvg-id="9635f71c84ad" tvg-name="Bem Mais Tv" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Bem Mais Tv
@@ -387,12 +389,16 @@ https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
 https://stmv1.samcast.com.br/migueljunior2043/migueljunior2043/playlist.m3u8
 #EXTINF:-1 tvg-id="b2d3ddb06a5c" tvg-name="Nativa Tv" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Nativa Tv
 https://stmv1.samcast.com.br/nativatv/nativatv/playlist.m3u8
+#EXTINF:-1 tvg-id="3fd9bb40143e" tvg-name="Natureza Fm" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Natureza Fm
+https://tv02.zas.media:1936/natureza/natureza/playlist.m3u8
 #EXTINF:-1 tvg-id="6031b8a519bb" tvg-name="Nossa Tv (TV Cultura RN)" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Nossa Tv (TV Cultura RN)
 https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
 #EXTINF:-1 tvg-id="566733bafc33" tvg-name="Nova Era TV" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Nova Era TV
 https://5a2b083e9f360.streamlock.net/novaeratv/novaeratv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="fa5b6670cd03" tvg-name="O Dia Tv" tvg-country="BR" tvg-language="Português" group-title="Desenhos",O Dia Tv
 https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
+#EXTINF:-1 tvg-id="6e4fef8d668e" tvg-name="Oriundi Tv" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Oriundi Tv
+https://stmv5.samcast.com.br/oriunditv/oriunditv/playlist.m3u8
 #EXTINF:-1 tvg-id="c4c50bf7bc17" tvg-name="ORTV Filmes e Variedades" tvg-country="BR" tvg-language="Português" group-title="Desenhos",ORTV Filmes e Variedades
 https://stmv5.voxtvhd.com.br/orlando8704/orlando8704/playlist.m3u8
 #EXTINF:-1 tvg-id="898de4a6c022" tvg-name="ORTVWEB" tvg-country="BR" tvg-language="Português" group-title="Desenhos",ORTVWEB
@@ -423,16 +429,8 @@ https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="4c1a4a70305d" tvg-name="Rede Clouding TV" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Rede Clouding TV
 https://video04.logicahost.com.br/cloudingtv/cloudingtv/playlist.m3u8
-#EXTINF:-1 tvg-id="22578a37a485" tvg-name="Rede CNT Belo Horizonte" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Rede CNT Belo Horizonte
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(zwg6Mtv3d_4yUwDyl_kWZhHJ75ZP1KdcbXXEefHSyG4KplTPTv31eMirssZjYXLVJ64ajSxE_bnk_UCey1jyaZLED5NGR3fKCtr4u7HZIwwpArBP0G3q_pQ1PIImxMhUOJaDSlb6nTwrcRUntBJ1x_rNtpL2MU0buyHzg482SDv314OWRQK-2M9voLLerxqkOptj2EP1NdBqUTiJBnY4QA)/cloud/001/3/x9zen32/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A14%2B0000
-#EXTINF:-1 tvg-id="bd518cd57147" tvg-name="Rede CNT Belém" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Rede CNT Belém
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(Howj1xvMIoyyZoooJjM0dCWwiN7V-w9p1aNccjopgbxtJq7bk3SVyjbPleTdp2oFXW1UdjRiLE5RXSWDDKkvkDz9tYSkiJvubd4wFF8j0l8aj4JbY5AlXqngQLoGfpXVBw9ER86vIjaVQEqqdE0D-8lRSMJv0X1-Jwpg8St7IPFdhi6NMOwlYuX4bt2_hHAO1ujXuh-inXrMXaOZIHTFvw)/cloud/008/3/x9zdt9s/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A23%2B0000
-#EXTINF:-1 tvg-id="0d35c858f736" tvg-name="Rede CNT Manaus" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Rede CNT Manaus
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(iIf6XE4YvZTTm9DrqqCw6IIWRHd6KQKxnkRtQFTlnUqjOqEJl6iN9mcw-xs5LKiqoa3LpvffvzpJ5qyjpHGPnOspyH9hCc7eqc6vXuG2-YS9BnhIt4K2R3OXlF4kWqRNOafqy71g3PzMyPK-a5z5VKlHHC47cVRlpKLpePK_r82NqVm1Sww6REUiIK1GU5UZbosvZzas3NlA4KROgxFweA)/cloud/010/3/x9zenpk/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A12%2B0000
-#EXTINF:-1 tvg-id="3f36cf97505e" tvg-name="Rede CNT Rio" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Rede CNT Rio
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(nUpvWybRWf9E8LQ-b-L2_DeqWs7HkihbA4SP4K4BPY8nOBizOEP__AonQhow13DMdIEwjYQdAJAa-NMB4ekIQ9ZJzu2vx7p-uu_JhrKftS2Px9vZNV5dz83pEQJIcwbitIGV5FI7phHfJutGDh9bI7W_1SaO02o4YgGtT4CMDrB14gRIPZCj2U0xWfxMPEEqBFni_3oJdafeRwG710j7xg)/cloud/005/3/x9zentk/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A18%2B0000
-#EXTINF:-1 tvg-id="651eab3fff1f" tvg-name="Rede CNT Salvador" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Rede CNT Salvador
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(FaYIHr4HQ7AdT8MEw532UTAL6CyUKmYIb9MPUeajJmxQFM_DBFFnlt9RBiSnTGxCDB14IafqMKu9SpYX4mC6UvWJKbYbPxvoww72LipIJq_KcmikkQmPAHIrvn48WA_AwCPC8oYzVbZamjpH1k5AsXB-zksgn9YalD7IfdD7qwOy2T6VT3WsdnO4RI3qlEH1QOdeOdYu_-F_aCcAxFfX4w)/cloud/004/3/x9zeo48/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A04%2B0000
+#EXTINF:-1 tvg-id="94b11e1a759c" tvg-name="Rede Mais Família" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Rede Mais Família
+https://video09.logicahost.com.br/redefamilia/redefamilia/playlist.m3u8
 #EXTINF:-1 tvg-id="138a23d5beeb" tvg-name="Rede Manchete" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Rede Manchete
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 tvg-id="f02d14ded39a" tvg-name="Rede Meio Norte" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Rede Meio Norte
@@ -451,6 +449,8 @@ https://stmv2.samcast.com.br/redesempretv1616/redesempretv1616/playlist.m3u8
 https://tv01.zas.media:1936/redesuper/redesuper/playlist.m3u8
 #EXTINF:-1 tvg-id="520708b4dac6" tvg-name="REDE TV ES" tvg-country="BR" tvg-language="Português" group-title="Desenhos",REDE TV ES
 https://stream.esemrede.com.br/live/redetves.m3u8
+#EXTINF:-1 tvg-id="14ea0152ffa2" tvg-name="Rede Tv Mais" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Rede Tv Mais
+https://video09.logicahost.com.br/redetvmais/redetvmais/playlist.m3u8
 #EXTINF:-1 tvg-id="e1b05c9bb021" tvg-name="Rede Universo Tv" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Rede Universo Tv
 https://srv5.zcast.com.br/universotv/universotv/playlist.m3u8
 #EXTINF:-1 tvg-id="a40519d2cf90" tvg-name="Rede Web Tv" tvg-country="BR" tvg-language="Português" group-title="Desenhos",Rede Web Tv
@@ -467,16 +467,10 @@ https://stream.esemrede.com.br/live/redetves.m3u8
 https://srv3.zcast.com.br/vidacaxias/vidacaxias/playlist.m3u8
 #EXTINF:-1 tvg-id="e07461ef766b" tvg-name="RIT TV" tvg-country="BR" tvg-language="Português" group-title="Desenhos",RIT TV
 https://stream.ecast.com.br/rit-tv/index.m3u8
-#EXTINF:-1 tvg-id="77a892c26ccb" tvg-name="RS News Sports 2" tvg-country="BR" tvg-language="Português" group-title="Desenhos",RS News Sports 2
-https://video03.logicahost.com.br/rssports2/rssports2/playlist.m3u8
-#EXTINF:-1 tvg-id="e2e451e21e75" tvg-name="RS News Sports 3" tvg-country="BR" tvg-language="Português" group-title="Desenhos",RS News Sports 3
-https://video03.logicahost.com.br/rssports3/rssports3/playlist.m3u8
 #EXTINF:-1 tvg-id="af5b079d0211" tvg-name="RS News Sports 4" tvg-country="BR" tvg-language="Português" group-title="Desenhos",RS News Sports 4
 https://video03.logicahost.com.br/rssports4/rssports4/playlist.m3u8
 #EXTINF:-1 tvg-id="d92e115fe828" tvg-name="RS News Sports 5" tvg-country="BR" tvg-language="Português" group-title="Desenhos",RS News Sports 5
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
-#EXTINF:-1 tvg-id="c14d037f1fdd" tvg-name="RS Play TV" tvg-country="BR" tvg-language="Português" group-title="Desenhos",RS Play TV
-https://tv03.zas.media:1936/rsplay/rsplay/playlist.m3u8
 #EXTINF:-1 tvg-id="fc295e5a1513" tvg-name="RS SPORTS" tvg-country="BR" tvg-language="Português" group-title="Desenhos",RS SPORTS
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
 #EXTINF:-1 tvg-id="8a864066f3ac" tvg-name="RS TV" tvg-country="BR" tvg-language="Português" group-title="Desenhos",RS TV
@@ -487,148 +481,30 @@ https://virtues.live:1936/redentor2/redentor2/playlist.m3u8
 https://video01.brascast.com/gente8322/gente8322/playlist.m3u8
 #EXTINF:-1 tvg-id="af1b14bbe7ea" tvg-name="TV Petrópolis" tvg-country="BR" tvg-language="Português" group-title="Desenhos",TV Petrópolis
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
-#EXTINF:-1 tvg-id="3f53060b5564" tvg-name="TV Universal" tvg-country="BR" tvg-language="Português" group-title="Desenhos",TV Universal
-https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="d6c6e3f56089" tvg-name="Amazon Sat" tvg-country="BR" tvg-language="Português" group-title="Documentários",Amazon Sat
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
-#EXTINF:-1 tvg-id="cace024bb040" tvg-name="Anime Tv" tvg-country="BR" tvg-language="Português" group-title="Documentários",Anime Tv
-https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
-#EXTINF:-1 tvg-id="7214f9cdbae5" tvg-name="Araruna TV" tvg-country="BR" tvg-language="Português" group-title="Documentários",Araruna TV
-https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
-#EXTINF:-1 tvg-id="fe1b778df81c" tvg-name="AWTV" tvg-country="BR" tvg-language="Português" group-title="Documentários",AWTV
-https://awtv.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="a21df3710884" tvg-name="Baiana TV" tvg-country="BR" tvg-language="Português" group-title="Documentários",Baiana TV
-https://stmv1.srvstm.com/radio9815/radio9815/playlist.m3u8
-#EXTINF:-1 tvg-id="8a1c9862f363" tvg-name="Band Bahia" tvg-country="BR" tvg-language="Português" group-title="Documentários",Band Bahia
-https://hqf6tcxuhk.singularcdn.net.br/live/0196ff1e-8bbc-76d9-bcda-cfe58c2b0be6/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIwMywibmJmIjoxNzk4NzgyMjAzLCJleHAiOjE4MDEzNzQyMDMsInVyaV9zdWIiOiIvMDE5NmZmMWUtOGJiYy03NmQ5LWJjZGEtY2ZlNThjMmIwYmU2LyIsInVpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.RGlZZloags0eVJsjXnwLjECTxn1t_i0mq6nlwhhQb78&uid=74715367-7b9f-4aa5-a7c2-3fe1f0c60917
-#EXTINF:-1 tvg-id="8b89ca77d6b7" tvg-name="Band News" tvg-country="BR" tvg-language="Português" group-title="Documentários",Band News
-https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/1080p-cc/index.m3u8
-#EXTINF:-1 tvg-id="e70c1244b63f" tvg-name="Band RS" tvg-country="BR" tvg-language="Português" group-title="Documentários",Band RS
-https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIyOSwibmJmIjoxNzk4NzgyMjI5LCJleHAiOjE4MDEzNzQyMjksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.3anxCYYc07RC9SVSvp3GbwWPbw3Qk2XbOz_eXa649kE&uid=cf8f5a07-1022-446f-917c-c9b35a50f4e3
-#EXTINF:-1 tvg-id="37af6c65c041" tvg-name="BDC TV (TV Á Crítica)" tvg-country="BR" tvg-language="Português" group-title="Documentários",BDC TV (TV Á Crítica)
-https://video01.brascast.com/bdctv/bdctv/playlist.m3u8
-#EXTINF:-1 tvg-id="fd8865778a81" tvg-name="Blink 102 FM" tvg-country="BR" tvg-language="Português" group-title="Documentários",Blink 102 FM
-https://5ad482a77183d.streamlock.net/blinkblink.com.br/blinkblink.com.br/playlist.m3u8
-#EXTINF:-1 tvg-id="3d9d8a8f01fd" tvg-name="Canal Bem Melhor" tvg-country="BR" tvg-language="Português" group-title="Documentários",Canal Bem Melhor
-https://video01.logicahost.com.br/bemmelhor/bemmelhor/playlist.m3u8
 #EXTINF:-1 tvg-id="3a3b78af28f6" tvg-name="Canal FDR" tvg-country="BR" tvg-language="Português" group-title="Documentários",Canal FDR
 https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
-#EXTINF:-1 tvg-id="e2817da16837" tvg-name="Canal Gov" tvg-country="BR" tvg-language="Português" group-title="Documentários",Canal Gov
-https://canalgov-stream.ebc.com.br/index.m3u8
-#EXTINF:-1 tvg-id="aa26c9eb8d7e" tvg-name="Caravelas Tv" tvg-country="BR" tvg-language="Português" group-title="Documentários",Caravelas Tv
-https://stmv1.srvif.com/adeildsontv/adeildsontv/playlist.m3u8
-#EXTINF:-1 tvg-id="021c049edc14" tvg-name="CazéTV" tvg-country="BR" tvg-language="Português" group-title="Documentários",CazéTV
-https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="3073c2e0df54" tvg-name="CBTV" tvg-country="BR" tvg-language="Português" group-title="Documentários",CBTV
-https://stmv2.samcast.com.br/carla7379/carla7379/playlist.m3u8
-#EXTINF:-1 tvg-id="244b71ee330f" tvg-name="Creative TV Brasil" tvg-country="BR" tvg-language="Português" group-title="Documentários",Creative TV Brasil
-https://v01.taaqui.org/creativetvbrasil/creativetvbrasil/playlist.m3u8
-#EXTINF:-1 tvg-id="0cd0afd2aa28" tvg-name="Fala Litoral WEB TV" tvg-country="BR" tvg-language="Português" group-title="Documentários",Fala Litoral WEB TV
-https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
-#EXTINF:-1 tvg-id="946aa109cc62" tvg-name="Filmes Online" tvg-country="BR" tvg-language="Português" group-title="Documentários",Filmes Online
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=6178
-#EXTINF:-1 tvg-id="e05b046d74eb" tvg-name="Gen Tv" tvg-country="BR" tvg-language="Português" group-title="Documentários",Gen Tv
-https://video01.brascast.com/gen3348/gen3348/playlist.m3u8
-#EXTINF:-1 tvg-id="9b4700d6dd71" tvg-name="Giro TV News" tvg-country="BR" tvg-language="Português" group-title="Documentários",Giro TV News
-https://video09.logicahost.com.br/giroserra/giroserra/playlist.m3u8
-#EXTINF:-1 tvg-id="71eaa2b0c947" tvg-name="Guia Tv" tvg-country="BR" tvg-language="Português" group-title="Documentários",Guia Tv
-https://video05.logicahost.com.br/guiatvpombal/guiatvpombal/playlist.m3u8
-#EXTINF:-1 tvg-id="ccb55b302e76" tvg-name="ISTV" tvg-country="BR" tvg-language="Português" group-title="Documentários",ISTV
-https://video10.logicahost.com.br/redeistv/redeistv/playlist.m3u8
-#EXTINF:-1 tvg-id="1dbc1fdd1279" tvg-name="Lavras Ce Tv Web" tvg-country="BR" tvg-language="Português" group-title="Documentários",Lavras Ce Tv Web
-https://stmv1.srvif.com/lavrastv/lavrastv/playlist.m3u8
-#EXTINF:-1 tvg-id="b59030887aad" tvg-name="Litoral Tv" tvg-country="BR" tvg-language="Português" group-title="Documentários",Litoral Tv
-https://183.giatvcdn.com/ssh101/ssh101/litoraltv/playlist.m3u8
-#EXTINF:-1 tvg-id="2ce18abee548" tvg-name="Lucas Tv" tvg-country="BR" tvg-language="Português" group-title="Documentários",Lucas Tv
-https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8
-#EXTINF:-1 tvg-id="106bf68ba539" tvg-name="Masper TV" tvg-country="BR" tvg-language="Português" group-title="Documentários",Masper TV
-https://tv02.zas.media:1936/masper/masper/playlist.m3u8
-#EXTINF:-1 tvg-id="759a3b4c9a3a" tvg-name="Master TV" tvg-country="BR" tvg-language="Português" group-title="Documentários",Master TV
-https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="034047969916" tvg-name="Mega TV" tvg-country="BR" tvg-language="Português" group-title="Documentários",Mega TV
-https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="97eb5a119d16" tvg-name="MJR TV" tvg-country="BR" tvg-language="Português" group-title="Documentários",MJR TV
-https://stmv1.samcast.com.br/migueljunior2043/migueljunior2043/playlist.m3u8
-#EXTINF:-1 tvg-id="b2d3ddb06a5c" tvg-name="Nativa Tv" tvg-country="BR" tvg-language="Português" group-title="Documentários",Nativa Tv
-https://stmv1.samcast.com.br/nativatv/nativatv/playlist.m3u8
-#EXTINF:-1 tvg-id="6031b8a519bb" tvg-name="Nossa Tv (TV Cultura RN)" tvg-country="BR" tvg-language="Português" group-title="Documentários",Nossa Tv (TV Cultura RN)
-https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
-#EXTINF:-1 tvg-id="566733bafc33" tvg-name="Nova Era TV" tvg-country="BR" tvg-language="Português" group-title="Documentários",Nova Era TV
-https://5a2b083e9f360.streamlock.net/novaeratv/novaeratv.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="fa5b6670cd03" tvg-name="O Dia Tv" tvg-country="BR" tvg-language="Português" group-title="Documentários",O Dia Tv
-https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
 #EXTINF:-1 tvg-id="c4c50bf7bc17" tvg-name="ORTV Filmes e Variedades" tvg-country="BR" tvg-language="Português" group-title="Documentários",ORTV Filmes e Variedades
 https://stmv5.voxtvhd.com.br/orlando8704/orlando8704/playlist.m3u8
 #EXTINF:-1 tvg-id="898de4a6c022" tvg-name="ORTVWEB" tvg-country="BR" tvg-language="Português" group-title="Documentários",ORTVWEB
 https://stmv5.voxtvhd.com.br/orlando8704/orlando8704/playlist.m3u8
-#EXTINF:-1 tvg-id="2dfe3166da9b" tvg-name="Porto Alegre 24 Horas TV (Pop Tv)" tvg-country="BR" tvg-language="Português" group-title="Documentários",Porto Alegre 24 Horas TV (Pop Tv)
-https://rtisoluctions.com.br/hls/test.m3u8
-#EXTINF:-1 tvg-id="d05dccc6fc02" tvg-name="Premier TV" tvg-country="BR" tvg-language="Português" group-title="Documentários",Premier TV
-https://www.cxtv.com.br/proxy.php?url=http://177.74.174.57:8080/hls/primertv.m3u8
-#EXTINF:-1 tvg-id="f124254fa957" tvg-name="Primer Tv" tvg-country="BR" tvg-language="Português" group-title="Documentários",Primer Tv
-https://www.cxtv.com.br/proxy.php?url=http://177.74.174.57:8080/hls/primertv.m3u8
-#EXTINF:-1 tvg-id="df07eeffd140" tvg-name="PUC TV" tvg-country="BR" tvg-language="Português" group-title="Documentários",PUC TV
-https://stmv5.samcast.com.br/puctvgoias/puctvgoias/playlist.m3u8
-#EXTINF:-1 tvg-id="0d4d76b6f8ff" tvg-name="RBATV (Band PA)" tvg-country="BR" tvg-language="Português" group-title="Documentários",RBATV (Band PA)
-https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/playlist.m3u8
-#EXTINF:-1 tvg-id="d3041a3cca1f" tvg-name="Record News" tvg-country="BR" tvg-language="Português" group-title="Documentários",Record News
-https://run-rnw-rn.otteravision.com/rnw/rn/rnw_rn_720p_high.m3u8
-#EXTINF:-1 tvg-id="b4794e374b2d" tvg-name="Rede Brasil de Televisão" tvg-country="BR" tvg-language="Português" group-title="Documentários",Rede Brasil de Televisão
-https://redebrasil.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="22578a37a485" tvg-name="Rede CNT Belo Horizonte" tvg-country="BR" tvg-language="Português" group-title="Documentários",Rede CNT Belo Horizonte
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(zwg6Mtv3d_4yUwDyl_kWZhHJ75ZP1KdcbXXEefHSyG4KplTPTv31eMirssZjYXLVJ64ajSxE_bnk_UCey1jyaZLED5NGR3fKCtr4u7HZIwwpArBP0G3q_pQ1PIImxMhUOJaDSlb6nTwrcRUntBJ1x_rNtpL2MU0buyHzg482SDv314OWRQK-2M9voLLerxqkOptj2EP1NdBqUTiJBnY4QA)/cloud/001/3/x9zen32/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A14%2B0000
-#EXTINF:-1 tvg-id="bd518cd57147" tvg-name="Rede CNT Belém" tvg-country="BR" tvg-language="Português" group-title="Documentários",Rede CNT Belém
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(Howj1xvMIoyyZoooJjM0dCWwiN7V-w9p1aNccjopgbxtJq7bk3SVyjbPleTdp2oFXW1UdjRiLE5RXSWDDKkvkDz9tYSkiJvubd4wFF8j0l8aj4JbY5AlXqngQLoGfpXVBw9ER86vIjaVQEqqdE0D-8lRSMJv0X1-Jwpg8St7IPFdhi6NMOwlYuX4bt2_hHAO1ujXuh-inXrMXaOZIHTFvw)/cloud/008/3/x9zdt9s/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A23%2B0000
-#EXTINF:-1 tvg-id="0d35c858f736" tvg-name="Rede CNT Manaus" tvg-country="BR" tvg-language="Português" group-title="Documentários",Rede CNT Manaus
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(iIf6XE4YvZTTm9DrqqCw6IIWRHd6KQKxnkRtQFTlnUqjOqEJl6iN9mcw-xs5LKiqoa3LpvffvzpJ5qyjpHGPnOspyH9hCc7eqc6vXuG2-YS9BnhIt4K2R3OXlF4kWqRNOafqy71g3PzMyPK-a5z5VKlHHC47cVRlpKLpePK_r82NqVm1Sww6REUiIK1GU5UZbosvZzas3NlA4KROgxFweA)/cloud/010/3/x9zenpk/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A12%2B0000
-#EXTINF:-1 tvg-id="3f36cf97505e" tvg-name="Rede CNT Rio" tvg-country="BR" tvg-language="Português" group-title="Documentários",Rede CNT Rio
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(nUpvWybRWf9E8LQ-b-L2_DeqWs7HkihbA4SP4K4BPY8nOBizOEP__AonQhow13DMdIEwjYQdAJAa-NMB4ekIQ9ZJzu2vx7p-uu_JhrKftS2Px9vZNV5dz83pEQJIcwbitIGV5FI7phHfJutGDh9bI7W_1SaO02o4YgGtT4CMDrB14gRIPZCj2U0xWfxMPEEqBFni_3oJdafeRwG710j7xg)/cloud/005/3/x9zentk/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A18%2B0000
-#EXTINF:-1 tvg-id="651eab3fff1f" tvg-name="Rede CNT Salvador" tvg-country="BR" tvg-language="Português" group-title="Documentários",Rede CNT Salvador
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(FaYIHr4HQ7AdT8MEw532UTAL6CyUKmYIb9MPUeajJmxQFM_DBFFnlt9RBiSnTGxCDB14IafqMKu9SpYX4mC6UvWJKbYbPxvoww72LipIJq_KcmikkQmPAHIrvn48WA_AwCPC8oYzVbZamjpH1k5AsXB-zksgn9YalD7IfdD7qwOy2T6VT3WsdnO4RI3qlEH1QOdeOdYu_-F_aCcAxFfX4w)/cloud/004/3/x9zeo48/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A04%2B0000
-#EXTINF:-1 tvg-id="138a23d5beeb" tvg-name="Rede Manchete" tvg-country="BR" tvg-language="Português" group-title="Documentários",Rede Manchete
-https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
-#EXTINF:-1 tvg-id="f02d14ded39a" tvg-name="Rede Meio Norte" tvg-country="BR" tvg-language="Português" group-title="Documentários",Rede Meio Norte
-https://isaocorp.cloudecast.com/redemeio/index.m3u8
 #EXTINF:-1 tvg-id="c6233215ca3b" tvg-name="Rede Minas" tvg-country="BR" tvg-language="Português" group-title="Documentários",Rede Minas
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
-#EXTINF:-1 tvg-id="d3f80fccff0e" tvg-name="Rede MultTV" tvg-country="BR" tvg-language="Português" group-title="Documentários",Rede MultTV
-https://stmv7.samcast.com.br/redemulttv/redemulttv/playlist.m3u8
 #EXTINF:-1 tvg-id="a9a816d364f4" tvg-name="Rede Mundo TV" tvg-country="BR" tvg-language="Português" group-title="Documentários",Rede Mundo TV
 https://video04.logicahost.com.br/redemundotv/redemundotv/playlist.m3u8
 #EXTINF:-1 tvg-id="aef5b71f1208" tvg-name="Rede NGT" tvg-country="BR" tvg-language="Português" group-title="Documentários",Rede NGT
 https://isaocorp.cloudecast.com/ngt/index.m3u8
-#EXTINF:-1 tvg-id="120b13a939bf" tvg-name="Rede Sempre TV" tvg-country="BR" tvg-language="Português" group-title="Documentários",Rede Sempre TV
-https://stmv2.samcast.com.br/redesempretv1616/redesempretv1616/playlist.m3u8
-#EXTINF:-1 tvg-id="520708b4dac6" tvg-name="REDE TV ES" tvg-country="BR" tvg-language="Português" group-title="Documentários",REDE TV ES
-https://stream.esemrede.com.br/live/redetves.m3u8
-#EXTINF:-1 tvg-id="e1b05c9bb021" tvg-name="Rede Universo Tv" tvg-country="BR" tvg-language="Português" group-title="Documentários",Rede Universo Tv
-https://srv5.zcast.com.br/universotv/universotv/playlist.m3u8
-#EXTINF:-1 tvg-id="a40519d2cf90" tvg-name="Rede Web Tv" tvg-country="BR" tvg-language="Português" group-title="Documentários",Rede Web Tv
-https://cdn.live.br1.jmvstream.com/webtv/AVJ-15086/playlist/playlist.m3u8
-#EXTINF:-1 tvg-id="7ae1fe2dd379" tvg-name="RedeTV Paraná" tvg-country="BR" tvg-language="Português" group-title="Documentários",RedeTV Paraná
-https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
-#EXTINF:-1 tvg-id="d5f0fddf970e" tvg-name="RedeTV!" tvg-country="BR" tvg-language="Português" group-title="Documentários",RedeTV!
-https://stream.esemrede.com.br/live/redetves.m3u8
-#EXTINF:-1 tvg-id="e07461ef766b" tvg-name="RIT TV" tvg-country="BR" tvg-language="Português" group-title="Documentários",RIT TV
-https://stream.ecast.com.br/rit-tv/index.m3u8
-#EXTINF:-1 tvg-id="af1b14bbe7ea" tvg-name="TV Petrópolis" tvg-country="BR" tvg-language="Português" group-title="Documentários",TV Petrópolis
-https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
-#EXTINF:-1 tvg-id="3f53060b5564" tvg-name="TV Universal" tvg-country="BR" tvg-language="Português" group-title="Documentários",TV Universal
-https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="31a88fade121" tvg-name="1001 Noites" tvg-country="BR" tvg-language="Português" group-title="Educativos",1001 Noites
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
 #EXTINF:-1 tvg-id="452cd39b0f27" tvg-name="Alternativa Web Tv Ivaí" tvg-country="BR" tvg-language="Português" group-title="Educativos",Alternativa Web Tv Ivaí
 https://stmv2.samcast.com.br/alternativatvivainova/alternativatvivainova/playlist.m3u8
-#EXTINF:-1 tvg-id="a21df3710884" tvg-name="Baiana TV" tvg-country="BR" tvg-language="Português" group-title="Educativos",Baiana TV
-https://stmv1.srvstm.com/radio9815/radio9815/playlist.m3u8
 #EXTINF:-1 tvg-id="8a1c9862f363" tvg-name="Band Bahia" tvg-country="BR" tvg-language="Português" group-title="Educativos",Band Bahia
-https://hqf6tcxuhk.singularcdn.net.br/live/0196ff1e-8bbc-76d9-bcda-cfe58c2b0be6/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIwMywibmJmIjoxNzk4NzgyMjAzLCJleHAiOjE4MDEzNzQyMDMsInVyaV9zdWIiOiIvMDE5NmZmMWUtOGJiYy03NmQ5LWJjZGEtY2ZlNThjMmIwYmU2LyIsInVpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.RGlZZloags0eVJsjXnwLjECTxn1t_i0mq6nlwhhQb78&uid=74715367-7b9f-4aa5-a7c2-3fe1f0c60917
+https://hqf6tcxuhk.singularcdn.net.br/live/0196ff1e-8bbc-76d9-bcda-cfe58c2b0be6/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjRiODM0NDVjLTIwNjQtNDZjNi1iZWRmLTE4MDhiYmQ2Mjg3MiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODgxNDc5OCwibmJmIjoxNzk4ODE0Nzk4LCJleHAiOjE4MDE0MDY3OTgsInVyaV9zdWIiOiIvMDE5NmZmMWUtOGJiYy03NmQ5LWJjZGEtY2ZlNThjMmIwYmU2LyIsInVpZCI6IjRiODM0NDVjLTIwNjQtNDZjNi1iZWRmLTE4MDhiYmQ2Mjg3MiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.fOXfwBXDP25wbUqA6ZyeftHQtuRfOApzepCC6DyGH5M&uid=4b83445c-2064-46c6-bedf-1808bbd62872
 #EXTINF:-1 tvg-id="e70c1244b63f" tvg-name="Band RS" tvg-country="BR" tvg-language="Português" group-title="Educativos",Band RS
-https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIyOSwibmJmIjoxNzk4NzgyMjI5LCJleHAiOjE4MDEzNzQyMjksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.3anxCYYc07RC9SVSvp3GbwWPbw3Qk2XbOz_eXa649kE&uid=cf8f5a07-1022-446f-917c-c9b35a50f4e3
+https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODgxNDc5OSwibmJmIjoxNzk4ODE0Nzk5LCJleHAiOjE4MDE0MDY3OTksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.ZhXpEHCoZ9r6Et5rayA6juyyAusFj5rHLgWwUWsTLuY&uid=def32624-b5e3-4ff1-a0d7-44eb5dfa5f96
 #EXTINF:-1 tvg-id="9635f71c84ad" tvg-name="Bem Mais Tv" tvg-country="BR" tvg-language="Português" group-title="Educativos",Bem Mais Tv
 https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
-#EXTINF:-1 tvg-id="3d9d8a8f01fd" tvg-name="Canal Bem Melhor" tvg-country="BR" tvg-language="Português" group-title="Educativos",Canal Bem Melhor
-https://video01.logicahost.com.br/bemmelhor/bemmelhor/playlist.m3u8
 #EXTINF:-1 tvg-id="3a3b78af28f6" tvg-name="Canal FDR" tvg-country="BR" tvg-language="Português" group-title="Educativos",Canal FDR
 https://v-us-01.wisestream.io/memfs/e4ade538-7924-4359-81ef-b9d4dd229e91.m3u8
 #EXTINF:-1 tvg-id="1c4ab814a784" tvg-name="Canal Saúde" tvg-country="BR" tvg-language="Português" group-title="Educativos",Canal Saúde
@@ -643,14 +519,8 @@ https://stmv3.liveplushd.com.br/chdtv/chdtv/playlist.m3u8
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=6178
 #EXTINF:-1 tvg-id="b10db3d2fab0" tvg-name="Despertar Tv" tvg-country="BR" tvg-language="Português" group-title="Educativos",Despertar Tv
 https://br.conectmy.com.br/DespertarTV/video.m3u8
-#EXTINF:-1 tvg-id="f2d3ea45fd6d" tvg-name="Drive Channel Tv" tvg-country="BR" tvg-language="Português" group-title="Educativos",Drive Channel Tv
-https://stmv1.voxplayer.com.br/drivechannel/drivechannel/playlist.m3u8
-#EXTINF:-1 tvg-id="0cd0afd2aa28" tvg-name="Fala Litoral WEB TV" tvg-country="BR" tvg-language="Português" group-title="Educativos",Fala Litoral WEB TV
-https://5c483b9d1019c.streamlock.net/falalitoraltv/falalitoraltv/playlist.m3u8
 #EXTINF:-1 tvg-id="429f999bea3b" tvg-name="Fonte TV" tvg-country="BR" tvg-language="Português" group-title="Educativos",Fonte TV
 https://59fb88a1b1108.streamlock.net/fonte/_definst_/fontetv/playlist.m3u8
-#EXTINF:-1 tvg-id="e05b046d74eb" tvg-name="Gen Tv" tvg-country="BR" tvg-language="Português" group-title="Educativos",Gen Tv
-https://video01.brascast.com/gen3348/gen3348/playlist.m3u8
 #EXTINF:-1 tvg-id="9b4700d6dd71" tvg-name="Giro TV News" tvg-country="BR" tvg-language="Português" group-title="Educativos",Giro TV News
 https://video09.logicahost.com.br/giroserra/giroserra/playlist.m3u8
 #EXTINF:-1 tvg-id="71eaa2b0c947" tvg-name="Guia Tv" tvg-country="BR" tvg-language="Português" group-title="Educativos",Guia Tv
@@ -661,16 +531,10 @@ https://stmv5.samcast.com.br/val4355/val4355/playlist.m3u8
 https://stmv1.srvif.com/lavrastv/lavrastv/playlist.m3u8
 #EXTINF:-1 tvg-id="b59030887aad" tvg-name="Litoral Tv" tvg-country="BR" tvg-language="Português" group-title="Educativos",Litoral Tv
 https://183.giatvcdn.com/ssh101/ssh101/litoraltv/playlist.m3u8
-#EXTINF:-1 tvg-id="4ae727c8cb1d" tvg-name="Livre TV" tvg-country="BR" tvg-language="Português" group-title="Educativos",Livre TV
-https://video02.logicahost.com.br/livretv/livretv/playlist.m3u8
 #EXTINF:-1 tvg-id="759a3b4c9a3a" tvg-name="Master TV" tvg-country="BR" tvg-language="Português" group-title="Educativos",Master TV
 https://5b33b873179a2.streamlock.net:1443/mastertv/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="a9f2858cc27f" tvg-name="Ministério Infantil TV" tvg-country="BR" tvg-language="Português" group-title="Educativos",Ministério Infantil TV
 https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
-#EXTINF:-1 tvg-id="6031b8a519bb" tvg-name="Nossa Tv (TV Cultura RN)" tvg-country="BR" tvg-language="Português" group-title="Educativos",Nossa Tv (TV Cultura RN)
-https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
-#EXTINF:-1 tvg-id="566733bafc33" tvg-name="Nova Era TV" tvg-country="BR" tvg-language="Português" group-title="Educativos",Nova Era TV
-https://5a2b083e9f360.streamlock.net/novaeratv/novaeratv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="c4c50bf7bc17" tvg-name="ORTV Filmes e Variedades" tvg-country="BR" tvg-language="Português" group-title="Educativos",ORTV Filmes e Variedades
 https://stmv5.voxtvhd.com.br/orlando8704/orlando8704/playlist.m3u8
 #EXTINF:-1 tvg-id="898de4a6c022" tvg-name="ORTVWEB" tvg-country="BR" tvg-language="Português" group-title="Educativos",ORTVWEB
@@ -679,18 +543,10 @@ https://stmv5.voxtvhd.com.br/orlando8704/orlando8704/playlist.m3u8
 https://rtisoluctions.com.br/hls/test.m3u8
 #EXTINF:-1 tvg-id="3e21aa46301d" tvg-name="Positiva FM" tvg-country="BR" tvg-language="Português" group-title="Educativos",Positiva FM
 https://video04.logicahost.com.br/radiopositivafm/radiopositivafm/playlist.m3u8
-#EXTINF:-1 tvg-id="d05dccc6fc02" tvg-name="Premier TV" tvg-country="BR" tvg-language="Português" group-title="Educativos",Premier TV
-https://www.cxtv.com.br/proxy.php?url=http://177.74.174.57:8080/hls/primertv.m3u8
-#EXTINF:-1 tvg-id="f124254fa957" tvg-name="Primer Tv" tvg-country="BR" tvg-language="Português" group-title="Educativos",Primer Tv
-https://www.cxtv.com.br/proxy.php?url=http://177.74.174.57:8080/hls/primertv.m3u8
 #EXTINF:-1 tvg-id="df07eeffd140" tvg-name="PUC TV" tvg-country="BR" tvg-language="Português" group-title="Educativos",PUC TV
 https://stmv5.samcast.com.br/puctvgoias/puctvgoias/playlist.m3u8
 #EXTINF:-1 tvg-id="50c5f94c8109" tvg-name="Rede Boas Novas" tvg-country="BR" tvg-language="Português" group-title="Educativos",Rede Boas Novas
 https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
-#EXTINF:-1 tvg-id="3f36cf97505e" tvg-name="Rede CNT Rio" tvg-country="BR" tvg-language="Português" group-title="Educativos",Rede CNT Rio
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(nUpvWybRWf9E8LQ-b-L2_DeqWs7HkihbA4SP4K4BPY8nOBizOEP__AonQhow13DMdIEwjYQdAJAa-NMB4ekIQ9ZJzu2vx7p-uu_JhrKftS2Px9vZNV5dz83pEQJIcwbitIGV5FI7phHfJutGDh9bI7W_1SaO02o4YgGtT4CMDrB14gRIPZCj2U0xWfxMPEEqBFni_3oJdafeRwG710j7xg)/cloud/005/3/x9zentk/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A18%2B0000
-#EXTINF:-1 tvg-id="651eab3fff1f" tvg-name="Rede CNT Salvador" tvg-country="BR" tvg-language="Português" group-title="Educativos",Rede CNT Salvador
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(FaYIHr4HQ7AdT8MEw532UTAL6CyUKmYIb9MPUeajJmxQFM_DBFFnlt9RBiSnTGxCDB14IafqMKu9SpYX4mC6UvWJKbYbPxvoww72LipIJq_KcmikkQmPAHIrvn48WA_AwCPC8oYzVbZamjpH1k5AsXB-zksgn9YalD7IfdD7qwOy2T6VT3WsdnO4RI3qlEH1QOdeOdYu_-F_aCcAxFfX4w)/cloud/004/3/x9zeo48/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A04%2B0000
 #EXTINF:-1 tvg-id="d3f80fccff0e" tvg-name="Rede MultTV" tvg-country="BR" tvg-language="Português" group-title="Educativos",Rede MultTV
 https://stmv7.samcast.com.br/redemulttv/redemulttv/playlist.m3u8
 #EXTINF:-1 tvg-id="a9a816d364f4" tvg-name="Rede Mundo TV" tvg-country="BR" tvg-language="Português" group-title="Educativos",Rede Mundo TV
@@ -699,24 +555,24 @@ https://video04.logicahost.com.br/redemundotv/redemundotv/playlist.m3u8
 https://stmv2.samcast.com.br/redesempretv1616/redesempretv1616/playlist.m3u8
 #EXTINF:-1 tvg-id="520708b4dac6" tvg-name="REDE TV ES" tvg-country="BR" tvg-language="Português" group-title="Educativos",REDE TV ES
 https://stream.esemrede.com.br/live/redetves.m3u8
+#EXTINF:-1 tvg-id="14ea0152ffa2" tvg-name="Rede Tv Mais" tvg-country="BR" tvg-language="Português" group-title="Educativos",Rede Tv Mais
+https://video09.logicahost.com.br/redetvmais/redetvmais/playlist.m3u8
 #EXTINF:-1 tvg-id="e1b05c9bb021" tvg-name="Rede Universo Tv" tvg-country="BR" tvg-language="Português" group-title="Educativos",Rede Universo Tv
 https://srv5.zcast.com.br/universotv/universotv/playlist.m3u8
-#EXTINF:-1 tvg-id="a40519d2cf90" tvg-name="Rede Web Tv" tvg-country="BR" tvg-language="Português" group-title="Educativos",Rede Web Tv
-https://cdn.live.br1.jmvstream.com/webtv/AVJ-15086/playlist/playlist.m3u8
 #EXTINF:-1 tvg-id="5d0d963619b1" tvg-name="Rede Web TV - RWTV" tvg-country="BR" tvg-language="Português" group-title="Educativos",Rede Web TV - RWTV
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15086/playlist/chunklist.m3u8
 #EXTINF:-1 tvg-id="b4aed626b89e" tvg-name="Redetv Mais" tvg-country="BR" tvg-language="Português" group-title="Educativos",Redetv Mais
 https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
 #EXTINF:-1 tvg-id="7ae1fe2dd379" tvg-name="RedeTV Paraná" tvg-country="BR" tvg-language="Português" group-title="Educativos",RedeTV Paraná
 https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8
-#EXTINF:-1 tvg-id="c14d037f1fdd" tvg-name="RS Play TV" tvg-country="BR" tvg-language="Português" group-title="Educativos",RS Play TV
-https://tv03.zas.media:1936/rsplay/rsplay/playlist.m3u8
 #EXTINF:-1 tvg-id="11011162cdcc" tvg-name="TV Capital Canal Promessas" tvg-country="BR" tvg-language="Português" group-title="Educativos",TV Capital Canal Promessas
 https://video01.brascast.com/gente8322/gente8322/playlist.m3u8
 #EXTINF:-1 tvg-id="af1b14bbe7ea" tvg-name="TV Petrópolis" tvg-country="BR" tvg-language="Português" group-title="Educativos",TV Petrópolis
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
 #EXTINF:-1 tvg-id="31a88fade121" tvg-name="1001 Noites" tvg-country="BR" tvg-language="Português" group-title="Esportes",1001 Noites
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
+#EXTINF:-1 tvg-id="d56db20cda79" tvg-name="Adesso Tv" tvg-country="BR" tvg-language="Português" group-title="Esportes",Adesso Tv
+https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 #EXTINF:-1 tvg-id="452cd39b0f27" tvg-name="Alternativa Web Tv Ivaí" tvg-country="BR" tvg-language="Português" group-title="Esportes",Alternativa Web Tv Ivaí
 https://stmv2.samcast.com.br/alternativatvivainova/alternativatvivainova/playlist.m3u8
 #EXTINF:-1 tvg-id="d6c6e3f56089" tvg-name="Amazon Sat" tvg-country="BR" tvg-language="Português" group-title="Esportes",Amazon Sat
@@ -727,14 +583,10 @@ https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 #EXTINF:-1 tvg-id="fe1b778df81c" tvg-name="AWTV" tvg-country="BR" tvg-language="Português" group-title="Esportes",AWTV
 https://awtv.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="a21df3710884" tvg-name="Baiana TV" tvg-country="BR" tvg-language="Português" group-title="Esportes",Baiana TV
-https://stmv1.srvstm.com/radio9815/radio9815/playlist.m3u8
 #EXTINF:-1 tvg-id="8a1c9862f363" tvg-name="Band Bahia" tvg-country="BR" tvg-language="Português" group-title="Esportes",Band Bahia
-https://hqf6tcxuhk.singularcdn.net.br/live/0196ff1e-8bbc-76d9-bcda-cfe58c2b0be6/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIwMywibmJmIjoxNzk4NzgyMjAzLCJleHAiOjE4MDEzNzQyMDMsInVyaV9zdWIiOiIvMDE5NmZmMWUtOGJiYy03NmQ5LWJjZGEtY2ZlNThjMmIwYmU2LyIsInVpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.RGlZZloags0eVJsjXnwLjECTxn1t_i0mq6nlwhhQb78&uid=74715367-7b9f-4aa5-a7c2-3fe1f0c60917
-#EXTINF:-1 tvg-id="8b89ca77d6b7" tvg-name="Band News" tvg-country="BR" tvg-language="Português" group-title="Esportes",Band News
-https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/1080p-cc/index.m3u8
+https://hqf6tcxuhk.singularcdn.net.br/live/0196ff1e-8bbc-76d9-bcda-cfe58c2b0be6/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjRiODM0NDVjLTIwNjQtNDZjNi1iZWRmLTE4MDhiYmQ2Mjg3MiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODgxNDc5OCwibmJmIjoxNzk4ODE0Nzk4LCJleHAiOjE4MDE0MDY3OTgsInVyaV9zdWIiOiIvMDE5NmZmMWUtOGJiYy03NmQ5LWJjZGEtY2ZlNThjMmIwYmU2LyIsInVpZCI6IjRiODM0NDVjLTIwNjQtNDZjNi1iZWRmLTE4MDhiYmQ2Mjg3MiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.fOXfwBXDP25wbUqA6ZyeftHQtuRfOApzepCC6DyGH5M&uid=4b83445c-2064-46c6-bedf-1808bbd62872
 #EXTINF:-1 tvg-id="e70c1244b63f" tvg-name="Band RS" tvg-country="BR" tvg-language="Português" group-title="Esportes",Band RS
-https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIyOSwibmJmIjoxNzk4NzgyMjI5LCJleHAiOjE4MDEzNzQyMjksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.3anxCYYc07RC9SVSvp3GbwWPbw3Qk2XbOz_eXa649kE&uid=cf8f5a07-1022-446f-917c-c9b35a50f4e3
+https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODgxNDc5OSwibmJmIjoxNzk4ODE0Nzk5LCJleHAiOjE4MDE0MDY3OTksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.ZhXpEHCoZ9r6Et5rayA6juyyAusFj5rHLgWwUWsTLuY&uid=def32624-b5e3-4ff1-a0d7-44eb5dfa5f96
 #EXTINF:-1 tvg-id="37af6c65c041" tvg-name="BDC TV (TV Á Crítica)" tvg-country="BR" tvg-language="Português" group-title="Esportes",BDC TV (TV Á Crítica)
 https://video01.brascast.com/bdctv/bdctv/playlist.m3u8
 #EXTINF:-1 tvg-id="9635f71c84ad" tvg-name="Bem Mais Tv" tvg-country="BR" tvg-language="Português" group-title="Esportes",Bem Mais Tv
@@ -807,12 +659,16 @@ https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
 https://stmv1.samcast.com.br/migueljunior2043/migueljunior2043/playlist.m3u8
 #EXTINF:-1 tvg-id="b2d3ddb06a5c" tvg-name="Nativa Tv" tvg-country="BR" tvg-language="Português" group-title="Esportes",Nativa Tv
 https://stmv1.samcast.com.br/nativatv/nativatv/playlist.m3u8
+#EXTINF:-1 tvg-id="3fd9bb40143e" tvg-name="Natureza Fm" tvg-country="BR" tvg-language="Português" group-title="Esportes",Natureza Fm
+https://tv02.zas.media:1936/natureza/natureza/playlist.m3u8
 #EXTINF:-1 tvg-id="6031b8a519bb" tvg-name="Nossa Tv (TV Cultura RN)" tvg-country="BR" tvg-language="Português" group-title="Esportes",Nossa Tv (TV Cultura RN)
 https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
 #EXTINF:-1 tvg-id="566733bafc33" tvg-name="Nova Era TV" tvg-country="BR" tvg-language="Português" group-title="Esportes",Nova Era TV
 https://5a2b083e9f360.streamlock.net/novaeratv/novaeratv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="fa5b6670cd03" tvg-name="O Dia Tv" tvg-country="BR" tvg-language="Português" group-title="Esportes",O Dia Tv
 https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
+#EXTINF:-1 tvg-id="6e4fef8d668e" tvg-name="Oriundi Tv" tvg-country="BR" tvg-language="Português" group-title="Esportes",Oriundi Tv
+https://stmv5.samcast.com.br/oriunditv/oriunditv/playlist.m3u8
 #EXTINF:-1 tvg-id="c4c50bf7bc17" tvg-name="ORTV Filmes e Variedades" tvg-country="BR" tvg-language="Português" group-title="Esportes",ORTV Filmes e Variedades
 https://stmv5.voxtvhd.com.br/orlando8704/orlando8704/playlist.m3u8
 #EXTINF:-1 tvg-id="898de4a6c022" tvg-name="ORTVWEB" tvg-country="BR" tvg-language="Português" group-title="Esportes",ORTVWEB
@@ -843,16 +699,8 @@ https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="4c1a4a70305d" tvg-name="Rede Clouding TV" tvg-country="BR" tvg-language="Português" group-title="Esportes",Rede Clouding TV
 https://video04.logicahost.com.br/cloudingtv/cloudingtv/playlist.m3u8
-#EXTINF:-1 tvg-id="22578a37a485" tvg-name="Rede CNT Belo Horizonte" tvg-country="BR" tvg-language="Português" group-title="Esportes",Rede CNT Belo Horizonte
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(zwg6Mtv3d_4yUwDyl_kWZhHJ75ZP1KdcbXXEefHSyG4KplTPTv31eMirssZjYXLVJ64ajSxE_bnk_UCey1jyaZLED5NGR3fKCtr4u7HZIwwpArBP0G3q_pQ1PIImxMhUOJaDSlb6nTwrcRUntBJ1x_rNtpL2MU0buyHzg482SDv314OWRQK-2M9voLLerxqkOptj2EP1NdBqUTiJBnY4QA)/cloud/001/3/x9zen32/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A14%2B0000
-#EXTINF:-1 tvg-id="bd518cd57147" tvg-name="Rede CNT Belém" tvg-country="BR" tvg-language="Português" group-title="Esportes",Rede CNT Belém
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(Howj1xvMIoyyZoooJjM0dCWwiN7V-w9p1aNccjopgbxtJq7bk3SVyjbPleTdp2oFXW1UdjRiLE5RXSWDDKkvkDz9tYSkiJvubd4wFF8j0l8aj4JbY5AlXqngQLoGfpXVBw9ER86vIjaVQEqqdE0D-8lRSMJv0X1-Jwpg8St7IPFdhi6NMOwlYuX4bt2_hHAO1ujXuh-inXrMXaOZIHTFvw)/cloud/008/3/x9zdt9s/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A23%2B0000
-#EXTINF:-1 tvg-id="0d35c858f736" tvg-name="Rede CNT Manaus" tvg-country="BR" tvg-language="Português" group-title="Esportes",Rede CNT Manaus
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(iIf6XE4YvZTTm9DrqqCw6IIWRHd6KQKxnkRtQFTlnUqjOqEJl6iN9mcw-xs5LKiqoa3LpvffvzpJ5qyjpHGPnOspyH9hCc7eqc6vXuG2-YS9BnhIt4K2R3OXlF4kWqRNOafqy71g3PzMyPK-a5z5VKlHHC47cVRlpKLpePK_r82NqVm1Sww6REUiIK1GU5UZbosvZzas3NlA4KROgxFweA)/cloud/010/3/x9zenpk/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A12%2B0000
-#EXTINF:-1 tvg-id="3f36cf97505e" tvg-name="Rede CNT Rio" tvg-country="BR" tvg-language="Português" group-title="Esportes",Rede CNT Rio
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(nUpvWybRWf9E8LQ-b-L2_DeqWs7HkihbA4SP4K4BPY8nOBizOEP__AonQhow13DMdIEwjYQdAJAa-NMB4ekIQ9ZJzu2vx7p-uu_JhrKftS2Px9vZNV5dz83pEQJIcwbitIGV5FI7phHfJutGDh9bI7W_1SaO02o4YgGtT4CMDrB14gRIPZCj2U0xWfxMPEEqBFni_3oJdafeRwG710j7xg)/cloud/005/3/x9zentk/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A18%2B0000
-#EXTINF:-1 tvg-id="651eab3fff1f" tvg-name="Rede CNT Salvador" tvg-country="BR" tvg-language="Português" group-title="Esportes",Rede CNT Salvador
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(FaYIHr4HQ7AdT8MEw532UTAL6CyUKmYIb9MPUeajJmxQFM_DBFFnlt9RBiSnTGxCDB14IafqMKu9SpYX4mC6UvWJKbYbPxvoww72LipIJq_KcmikkQmPAHIrvn48WA_AwCPC8oYzVbZamjpH1k5AsXB-zksgn9YalD7IfdD7qwOy2T6VT3WsdnO4RI3qlEH1QOdeOdYu_-F_aCcAxFfX4w)/cloud/004/3/x9zeo48/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A04%2B0000
+#EXTINF:-1 tvg-id="94b11e1a759c" tvg-name="Rede Mais Família" tvg-country="BR" tvg-language="Português" group-title="Esportes",Rede Mais Família
+https://video09.logicahost.com.br/redefamilia/redefamilia/playlist.m3u8
 #EXTINF:-1 tvg-id="138a23d5beeb" tvg-name="Rede Manchete" tvg-country="BR" tvg-language="Português" group-title="Esportes",Rede Manchete
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 tvg-id="f02d14ded39a" tvg-name="Rede Meio Norte" tvg-country="BR" tvg-language="Português" group-title="Esportes",Rede Meio Norte
@@ -871,6 +719,8 @@ https://stmv2.samcast.com.br/redesempretv1616/redesempretv1616/playlist.m3u8
 https://tv01.zas.media:1936/redesuper/redesuper/playlist.m3u8
 #EXTINF:-1 tvg-id="520708b4dac6" tvg-name="REDE TV ES" tvg-country="BR" tvg-language="Português" group-title="Esportes",REDE TV ES
 https://stream.esemrede.com.br/live/redetves.m3u8
+#EXTINF:-1 tvg-id="14ea0152ffa2" tvg-name="Rede Tv Mais" tvg-country="BR" tvg-language="Português" group-title="Esportes",Rede Tv Mais
+https://video09.logicahost.com.br/redetvmais/redetvmais/playlist.m3u8
 #EXTINF:-1 tvg-id="e1b05c9bb021" tvg-name="Rede Universo Tv" tvg-country="BR" tvg-language="Português" group-title="Esportes",Rede Universo Tv
 https://srv5.zcast.com.br/universotv/universotv/playlist.m3u8
 #EXTINF:-1 tvg-id="a40519d2cf90" tvg-name="Rede Web Tv" tvg-country="BR" tvg-language="Português" group-title="Esportes",Rede Web Tv
@@ -887,16 +737,10 @@ https://stream.esemrede.com.br/live/redetves.m3u8
 https://srv3.zcast.com.br/vidacaxias/vidacaxias/playlist.m3u8
 #EXTINF:-1 tvg-id="e07461ef766b" tvg-name="RIT TV" tvg-country="BR" tvg-language="Português" group-title="Esportes",RIT TV
 https://stream.ecast.com.br/rit-tv/index.m3u8
-#EXTINF:-1 tvg-id="77a892c26ccb" tvg-name="RS News Sports 2" tvg-country="BR" tvg-language="Português" group-title="Esportes",RS News Sports 2
-https://video03.logicahost.com.br/rssports2/rssports2/playlist.m3u8
-#EXTINF:-1 tvg-id="e2e451e21e75" tvg-name="RS News Sports 3" tvg-country="BR" tvg-language="Português" group-title="Esportes",RS News Sports 3
-https://video03.logicahost.com.br/rssports3/rssports3/playlist.m3u8
 #EXTINF:-1 tvg-id="af5b079d0211" tvg-name="RS News Sports 4" tvg-country="BR" tvg-language="Português" group-title="Esportes",RS News Sports 4
 https://video03.logicahost.com.br/rssports4/rssports4/playlist.m3u8
 #EXTINF:-1 tvg-id="d92e115fe828" tvg-name="RS News Sports 5" tvg-country="BR" tvg-language="Português" group-title="Esportes",RS News Sports 5
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
-#EXTINF:-1 tvg-id="c14d037f1fdd" tvg-name="RS Play TV" tvg-country="BR" tvg-language="Português" group-title="Esportes",RS Play TV
-https://tv03.zas.media:1936/rsplay/rsplay/playlist.m3u8
 #EXTINF:-1 tvg-id="fc295e5a1513" tvg-name="RS SPORTS" tvg-country="BR" tvg-language="Português" group-title="Esportes",RS SPORTS
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
 #EXTINF:-1 tvg-id="8a864066f3ac" tvg-name="RS TV" tvg-country="BR" tvg-language="Português" group-title="Esportes",RS TV
@@ -907,8 +751,6 @@ https://virtues.live:1936/redentor2/redentor2/playlist.m3u8
 https://video01.brascast.com/gente8322/gente8322/playlist.m3u8
 #EXTINF:-1 tvg-id="af1b14bbe7ea" tvg-name="TV Petrópolis" tvg-country="BR" tvg-language="Português" group-title="Esportes",TV Petrópolis
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
-#EXTINF:-1 tvg-id="3f53060b5564" tvg-name="TV Universal" tvg-country="BR" tvg-language="Português" group-title="Esportes",TV Universal
-https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="d6c6e3f56089" tvg-name="Amazon Sat" tvg-country="BR" tvg-language="Português" group-title="Evangélica",Amazon Sat
 https://amazonsat.brasilstream.com.br/hls/amazonsat/index.m3u8
 #EXTINF:-1 tvg-id="37af6c65c041" tvg-name="BDC TV (TV Á Crítica)" tvg-country="BR" tvg-language="Português" group-title="Evangélica",BDC TV (TV Á Crítica)
@@ -965,12 +807,8 @@ https://stmv5.samcast.com.br/puctvgoias/puctvgoias/playlist.m3u8
 https://a.cdni.live/radioesporte/radioesporte/playlist.m3u8
 #EXTINF:-1 tvg-id="50c5f94c8109" tvg-name="Rede Boas Novas" tvg-country="BR" tvg-language="Português" group-title="Evangélica",Rede Boas Novas
 https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
-#EXTINF:-1 tvg-id="22578a37a485" tvg-name="Rede CNT Belo Horizonte" tvg-country="BR" tvg-language="Português" group-title="Evangélica",Rede CNT Belo Horizonte
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(zwg6Mtv3d_4yUwDyl_kWZhHJ75ZP1KdcbXXEefHSyG4KplTPTv31eMirssZjYXLVJ64ajSxE_bnk_UCey1jyaZLED5NGR3fKCtr4u7HZIwwpArBP0G3q_pQ1PIImxMhUOJaDSlb6nTwrcRUntBJ1x_rNtpL2MU0buyHzg482SDv314OWRQK-2M9voLLerxqkOptj2EP1NdBqUTiJBnY4QA)/cloud/001/3/x9zen32/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A14%2B0000
-#EXTINF:-1 tvg-id="0d35c858f736" tvg-name="Rede CNT Manaus" tvg-country="BR" tvg-language="Português" group-title="Evangélica",Rede CNT Manaus
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(iIf6XE4YvZTTm9DrqqCw6IIWRHd6KQKxnkRtQFTlnUqjOqEJl6iN9mcw-xs5LKiqoa3LpvffvzpJ5qyjpHGPnOspyH9hCc7eqc6vXuG2-YS9BnhIt4K2R3OXlF4kWqRNOafqy71g3PzMyPK-a5z5VKlHHC47cVRlpKLpePK_r82NqVm1Sww6REUiIK1GU5UZbosvZzas3NlA4KROgxFweA)/cloud/010/3/x9zenpk/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A12%2B0000
-#EXTINF:-1 tvg-id="3f36cf97505e" tvg-name="Rede CNT Rio" tvg-country="BR" tvg-language="Português" group-title="Evangélica",Rede CNT Rio
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(nUpvWybRWf9E8LQ-b-L2_DeqWs7HkihbA4SP4K4BPY8nOBizOEP__AonQhow13DMdIEwjYQdAJAa-NMB4ekIQ9ZJzu2vx7p-uu_JhrKftS2Px9vZNV5dz83pEQJIcwbitIGV5FI7phHfJutGDh9bI7W_1SaO02o4YgGtT4CMDrB14gRIPZCj2U0xWfxMPEEqBFni_3oJdafeRwG710j7xg)/cloud/005/3/x9zentk/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A18%2B0000
+#EXTINF:-1 tvg-id="94b11e1a759c" tvg-name="Rede Mais Família" tvg-country="BR" tvg-language="Português" group-title="Evangélica",Rede Mais Família
+https://video09.logicahost.com.br/redefamilia/redefamilia/playlist.m3u8
 #EXTINF:-1 tvg-id="f02d14ded39a" tvg-name="Rede Meio Norte" tvg-country="BR" tvg-language="Português" group-title="Evangélica",Rede Meio Norte
 https://isaocorp.cloudecast.com/redemeio/index.m3u8
 #EXTINF:-1 tvg-id="c6233215ca3b" tvg-name="Rede Minas" tvg-country="BR" tvg-language="Português" group-title="Evangélica",Rede Minas
@@ -981,14 +819,12 @@ https://stmv7.samcast.com.br/redemulttv/redemulttv/playlist.m3u8
 https://tv01.zas.media:1936/redesuper/redesuper/playlist.m3u8
 #EXTINF:-1 tvg-id="520708b4dac6" tvg-name="REDE TV ES" tvg-country="BR" tvg-language="Português" group-title="Evangélica",REDE TV ES
 https://stream.esemrede.com.br/live/redetves.m3u8
+#EXTINF:-1 tvg-id="14ea0152ffa2" tvg-name="Rede Tv Mais" tvg-country="BR" tvg-language="Português" group-title="Evangélica",Rede Tv Mais
+https://video09.logicahost.com.br/redetvmais/redetvmais/playlist.m3u8
 #EXTINF:-1 tvg-id="e1b05c9bb021" tvg-name="Rede Universo Tv" tvg-country="BR" tvg-language="Português" group-title="Evangélica",Rede Universo Tv
 https://srv5.zcast.com.br/universotv/universotv/playlist.m3u8
 #EXTINF:-1 tvg-id="e07461ef766b" tvg-name="RIT TV" tvg-country="BR" tvg-language="Português" group-title="Evangélica",RIT TV
 https://stream.ecast.com.br/rit-tv/index.m3u8
-#EXTINF:-1 tvg-id="77a892c26ccb" tvg-name="RS News Sports 2" tvg-country="BR" tvg-language="Português" group-title="Evangélica",RS News Sports 2
-https://video03.logicahost.com.br/rssports2/rssports2/playlist.m3u8
-#EXTINF:-1 tvg-id="e2e451e21e75" tvg-name="RS News Sports 3" tvg-country="BR" tvg-language="Português" group-title="Evangélica",RS News Sports 3
-https://video03.logicahost.com.br/rssports3/rssports3/playlist.m3u8
 #EXTINF:-1 tvg-id="af5b079d0211" tvg-name="RS News Sports 4" tvg-country="BR" tvg-language="Português" group-title="Evangélica",RS News Sports 4
 https://video03.logicahost.com.br/rssports4/rssports4/playlist.m3u8
 #EXTINF:-1 tvg-id="d92e115fe828" tvg-name="RS News Sports 5" tvg-country="BR" tvg-language="Português" group-title="Evangélica",RS News Sports 5
@@ -1003,10 +839,10 @@ https://virtues.live:1936/redentor2/redentor2/playlist.m3u8
 https://video01.brascast.com/gente8322/gente8322/playlist.m3u8
 #EXTINF:-1 tvg-id="af1b14bbe7ea" tvg-name="TV Petrópolis" tvg-country="BR" tvg-language="Português" group-title="Evangélica",TV Petrópolis
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
-#EXTINF:-1 tvg-id="3f53060b5564" tvg-name="TV Universal" tvg-country="BR" tvg-language="Português" group-title="Evangélica",TV Universal
-https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="31a88fade121" tvg-name="1001 Noites" tvg-country="BR" tvg-language="Português" group-title="Filmes",1001 Noites
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
+#EXTINF:-1 tvg-id="d56db20cda79" tvg-name="Adesso Tv" tvg-country="BR" tvg-language="Português" group-title="Filmes",Adesso Tv
+https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 #EXTINF:-1 tvg-id="452cd39b0f27" tvg-name="Alternativa Web Tv Ivaí" tvg-country="BR" tvg-language="Português" group-title="Filmes",Alternativa Web Tv Ivaí
 https://stmv2.samcast.com.br/alternativatvivainova/alternativatvivainova/playlist.m3u8
 #EXTINF:-1 tvg-id="d6c6e3f56089" tvg-name="Amazon Sat" tvg-country="BR" tvg-language="Português" group-title="Filmes",Amazon Sat
@@ -1017,14 +853,10 @@ https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 #EXTINF:-1 tvg-id="fe1b778df81c" tvg-name="AWTV" tvg-country="BR" tvg-language="Português" group-title="Filmes",AWTV
 https://awtv.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="a21df3710884" tvg-name="Baiana TV" tvg-country="BR" tvg-language="Português" group-title="Filmes",Baiana TV
-https://stmv1.srvstm.com/radio9815/radio9815/playlist.m3u8
 #EXTINF:-1 tvg-id="8a1c9862f363" tvg-name="Band Bahia" tvg-country="BR" tvg-language="Português" group-title="Filmes",Band Bahia
-https://hqf6tcxuhk.singularcdn.net.br/live/0196ff1e-8bbc-76d9-bcda-cfe58c2b0be6/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIwMywibmJmIjoxNzk4NzgyMjAzLCJleHAiOjE4MDEzNzQyMDMsInVyaV9zdWIiOiIvMDE5NmZmMWUtOGJiYy03NmQ5LWJjZGEtY2ZlNThjMmIwYmU2LyIsInVpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.RGlZZloags0eVJsjXnwLjECTxn1t_i0mq6nlwhhQb78&uid=74715367-7b9f-4aa5-a7c2-3fe1f0c60917
-#EXTINF:-1 tvg-id="8b89ca77d6b7" tvg-name="Band News" tvg-country="BR" tvg-language="Português" group-title="Filmes",Band News
-https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/1080p-cc/index.m3u8
+https://hqf6tcxuhk.singularcdn.net.br/live/0196ff1e-8bbc-76d9-bcda-cfe58c2b0be6/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjRiODM0NDVjLTIwNjQtNDZjNi1iZWRmLTE4MDhiYmQ2Mjg3MiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODgxNDc5OCwibmJmIjoxNzk4ODE0Nzk4LCJleHAiOjE4MDE0MDY3OTgsInVyaV9zdWIiOiIvMDE5NmZmMWUtOGJiYy03NmQ5LWJjZGEtY2ZlNThjMmIwYmU2LyIsInVpZCI6IjRiODM0NDVjLTIwNjQtNDZjNi1iZWRmLTE4MDhiYmQ2Mjg3MiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.fOXfwBXDP25wbUqA6ZyeftHQtuRfOApzepCC6DyGH5M&uid=4b83445c-2064-46c6-bedf-1808bbd62872
 #EXTINF:-1 tvg-id="e70c1244b63f" tvg-name="Band RS" tvg-country="BR" tvg-language="Português" group-title="Filmes",Band RS
-https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIyOSwibmJmIjoxNzk4NzgyMjI5LCJleHAiOjE4MDEzNzQyMjksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.3anxCYYc07RC9SVSvp3GbwWPbw3Qk2XbOz_eXa649kE&uid=cf8f5a07-1022-446f-917c-c9b35a50f4e3
+https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODgxNDc5OSwibmJmIjoxNzk4ODE0Nzk5LCJleHAiOjE4MDE0MDY3OTksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.ZhXpEHCoZ9r6Et5rayA6juyyAusFj5rHLgWwUWsTLuY&uid=def32624-b5e3-4ff1-a0d7-44eb5dfa5f96
 #EXTINF:-1 tvg-id="37af6c65c041" tvg-name="BDC TV (TV Á Crítica)" tvg-country="BR" tvg-language="Português" group-title="Filmes",BDC TV (TV Á Crítica)
 https://video01.brascast.com/bdctv/bdctv/playlist.m3u8
 #EXTINF:-1 tvg-id="9635f71c84ad" tvg-name="Bem Mais Tv" tvg-country="BR" tvg-language="Português" group-title="Filmes",Bem Mais Tv
@@ -1097,12 +929,16 @@ https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
 https://stmv1.samcast.com.br/migueljunior2043/migueljunior2043/playlist.m3u8
 #EXTINF:-1 tvg-id="b2d3ddb06a5c" tvg-name="Nativa Tv" tvg-country="BR" tvg-language="Português" group-title="Filmes",Nativa Tv
 https://stmv1.samcast.com.br/nativatv/nativatv/playlist.m3u8
+#EXTINF:-1 tvg-id="3fd9bb40143e" tvg-name="Natureza Fm" tvg-country="BR" tvg-language="Português" group-title="Filmes",Natureza Fm
+https://tv02.zas.media:1936/natureza/natureza/playlist.m3u8
 #EXTINF:-1 tvg-id="6031b8a519bb" tvg-name="Nossa Tv (TV Cultura RN)" tvg-country="BR" tvg-language="Português" group-title="Filmes",Nossa Tv (TV Cultura RN)
 https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
 #EXTINF:-1 tvg-id="566733bafc33" tvg-name="Nova Era TV" tvg-country="BR" tvg-language="Português" group-title="Filmes",Nova Era TV
 https://5a2b083e9f360.streamlock.net/novaeratv/novaeratv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="fa5b6670cd03" tvg-name="O Dia Tv" tvg-country="BR" tvg-language="Português" group-title="Filmes",O Dia Tv
 https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
+#EXTINF:-1 tvg-id="6e4fef8d668e" tvg-name="Oriundi Tv" tvg-country="BR" tvg-language="Português" group-title="Filmes",Oriundi Tv
+https://stmv5.samcast.com.br/oriunditv/oriunditv/playlist.m3u8
 #EXTINF:-1 tvg-id="c4c50bf7bc17" tvg-name="ORTV Filmes e Variedades" tvg-country="BR" tvg-language="Português" group-title="Filmes",ORTV Filmes e Variedades
 https://stmv5.voxtvhd.com.br/orlando8704/orlando8704/playlist.m3u8
 #EXTINF:-1 tvg-id="898de4a6c022" tvg-name="ORTVWEB" tvg-country="BR" tvg-language="Português" group-title="Filmes",ORTVWEB
@@ -1133,16 +969,8 @@ https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="4c1a4a70305d" tvg-name="Rede Clouding TV" tvg-country="BR" tvg-language="Português" group-title="Filmes",Rede Clouding TV
 https://video04.logicahost.com.br/cloudingtv/cloudingtv/playlist.m3u8
-#EXTINF:-1 tvg-id="22578a37a485" tvg-name="Rede CNT Belo Horizonte" tvg-country="BR" tvg-language="Português" group-title="Filmes",Rede CNT Belo Horizonte
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(zwg6Mtv3d_4yUwDyl_kWZhHJ75ZP1KdcbXXEefHSyG4KplTPTv31eMirssZjYXLVJ64ajSxE_bnk_UCey1jyaZLED5NGR3fKCtr4u7HZIwwpArBP0G3q_pQ1PIImxMhUOJaDSlb6nTwrcRUntBJ1x_rNtpL2MU0buyHzg482SDv314OWRQK-2M9voLLerxqkOptj2EP1NdBqUTiJBnY4QA)/cloud/001/3/x9zen32/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A14%2B0000
-#EXTINF:-1 tvg-id="bd518cd57147" tvg-name="Rede CNT Belém" tvg-country="BR" tvg-language="Português" group-title="Filmes",Rede CNT Belém
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(Howj1xvMIoyyZoooJjM0dCWwiN7V-w9p1aNccjopgbxtJq7bk3SVyjbPleTdp2oFXW1UdjRiLE5RXSWDDKkvkDz9tYSkiJvubd4wFF8j0l8aj4JbY5AlXqngQLoGfpXVBw9ER86vIjaVQEqqdE0D-8lRSMJv0X1-Jwpg8St7IPFdhi6NMOwlYuX4bt2_hHAO1ujXuh-inXrMXaOZIHTFvw)/cloud/008/3/x9zdt9s/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A23%2B0000
-#EXTINF:-1 tvg-id="0d35c858f736" tvg-name="Rede CNT Manaus" tvg-country="BR" tvg-language="Português" group-title="Filmes",Rede CNT Manaus
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(iIf6XE4YvZTTm9DrqqCw6IIWRHd6KQKxnkRtQFTlnUqjOqEJl6iN9mcw-xs5LKiqoa3LpvffvzpJ5qyjpHGPnOspyH9hCc7eqc6vXuG2-YS9BnhIt4K2R3OXlF4kWqRNOafqy71g3PzMyPK-a5z5VKlHHC47cVRlpKLpePK_r82NqVm1Sww6REUiIK1GU5UZbosvZzas3NlA4KROgxFweA)/cloud/010/3/x9zenpk/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A12%2B0000
-#EXTINF:-1 tvg-id="3f36cf97505e" tvg-name="Rede CNT Rio" tvg-country="BR" tvg-language="Português" group-title="Filmes",Rede CNT Rio
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(nUpvWybRWf9E8LQ-b-L2_DeqWs7HkihbA4SP4K4BPY8nOBizOEP__AonQhow13DMdIEwjYQdAJAa-NMB4ekIQ9ZJzu2vx7p-uu_JhrKftS2Px9vZNV5dz83pEQJIcwbitIGV5FI7phHfJutGDh9bI7W_1SaO02o4YgGtT4CMDrB14gRIPZCj2U0xWfxMPEEqBFni_3oJdafeRwG710j7xg)/cloud/005/3/x9zentk/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A18%2B0000
-#EXTINF:-1 tvg-id="651eab3fff1f" tvg-name="Rede CNT Salvador" tvg-country="BR" tvg-language="Português" group-title="Filmes",Rede CNT Salvador
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(FaYIHr4HQ7AdT8MEw532UTAL6CyUKmYIb9MPUeajJmxQFM_DBFFnlt9RBiSnTGxCDB14IafqMKu9SpYX4mC6UvWJKbYbPxvoww72LipIJq_KcmikkQmPAHIrvn48WA_AwCPC8oYzVbZamjpH1k5AsXB-zksgn9YalD7IfdD7qwOy2T6VT3WsdnO4RI3qlEH1QOdeOdYu_-F_aCcAxFfX4w)/cloud/004/3/x9zeo48/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A04%2B0000
+#EXTINF:-1 tvg-id="94b11e1a759c" tvg-name="Rede Mais Família" tvg-country="BR" tvg-language="Português" group-title="Filmes",Rede Mais Família
+https://video09.logicahost.com.br/redefamilia/redefamilia/playlist.m3u8
 #EXTINF:-1 tvg-id="138a23d5beeb" tvg-name="Rede Manchete" tvg-country="BR" tvg-language="Português" group-title="Filmes",Rede Manchete
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 tvg-id="f02d14ded39a" tvg-name="Rede Meio Norte" tvg-country="BR" tvg-language="Português" group-title="Filmes",Rede Meio Norte
@@ -1161,6 +989,8 @@ https://stmv2.samcast.com.br/redesempretv1616/redesempretv1616/playlist.m3u8
 https://tv01.zas.media:1936/redesuper/redesuper/playlist.m3u8
 #EXTINF:-1 tvg-id="520708b4dac6" tvg-name="REDE TV ES" tvg-country="BR" tvg-language="Português" group-title="Filmes",REDE TV ES
 https://stream.esemrede.com.br/live/redetves.m3u8
+#EXTINF:-1 tvg-id="14ea0152ffa2" tvg-name="Rede Tv Mais" tvg-country="BR" tvg-language="Português" group-title="Filmes",Rede Tv Mais
+https://video09.logicahost.com.br/redetvmais/redetvmais/playlist.m3u8
 #EXTINF:-1 tvg-id="e1b05c9bb021" tvg-name="Rede Universo Tv" tvg-country="BR" tvg-language="Português" group-title="Filmes",Rede Universo Tv
 https://srv5.zcast.com.br/universotv/universotv/playlist.m3u8
 #EXTINF:-1 tvg-id="a40519d2cf90" tvg-name="Rede Web Tv" tvg-country="BR" tvg-language="Português" group-title="Filmes",Rede Web Tv
@@ -1177,16 +1007,10 @@ https://stream.esemrede.com.br/live/redetves.m3u8
 https://srv3.zcast.com.br/vidacaxias/vidacaxias/playlist.m3u8
 #EXTINF:-1 tvg-id="e07461ef766b" tvg-name="RIT TV" tvg-country="BR" tvg-language="Português" group-title="Filmes",RIT TV
 https://stream.ecast.com.br/rit-tv/index.m3u8
-#EXTINF:-1 tvg-id="77a892c26ccb" tvg-name="RS News Sports 2" tvg-country="BR" tvg-language="Português" group-title="Filmes",RS News Sports 2
-https://video03.logicahost.com.br/rssports2/rssports2/playlist.m3u8
-#EXTINF:-1 tvg-id="e2e451e21e75" tvg-name="RS News Sports 3" tvg-country="BR" tvg-language="Português" group-title="Filmes",RS News Sports 3
-https://video03.logicahost.com.br/rssports3/rssports3/playlist.m3u8
 #EXTINF:-1 tvg-id="af5b079d0211" tvg-name="RS News Sports 4" tvg-country="BR" tvg-language="Português" group-title="Filmes",RS News Sports 4
 https://video03.logicahost.com.br/rssports4/rssports4/playlist.m3u8
 #EXTINF:-1 tvg-id="d92e115fe828" tvg-name="RS News Sports 5" tvg-country="BR" tvg-language="Português" group-title="Filmes",RS News Sports 5
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
-#EXTINF:-1 tvg-id="c14d037f1fdd" tvg-name="RS Play TV" tvg-country="BR" tvg-language="Português" group-title="Filmes",RS Play TV
-https://tv03.zas.media:1936/rsplay/rsplay/playlist.m3u8
 #EXTINF:-1 tvg-id="fc295e5a1513" tvg-name="RS SPORTS" tvg-country="BR" tvg-language="Português" group-title="Filmes",RS SPORTS
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
 #EXTINF:-1 tvg-id="8a864066f3ac" tvg-name="RS TV" tvg-country="BR" tvg-language="Português" group-title="Filmes",RS TV
@@ -1197,10 +1021,10 @@ https://virtues.live:1936/redentor2/redentor2/playlist.m3u8
 https://video01.brascast.com/gente8322/gente8322/playlist.m3u8
 #EXTINF:-1 tvg-id="af1b14bbe7ea" tvg-name="TV Petrópolis" tvg-country="BR" tvg-language="Português" group-title="Filmes",TV Petrópolis
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
-#EXTINF:-1 tvg-id="3f53060b5564" tvg-name="TV Universal" tvg-country="BR" tvg-language="Português" group-title="Filmes",TV Universal
-https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="31a88fade121" tvg-name="1001 Noites" tvg-country="BR" tvg-language="Português" group-title="Futebol",1001 Noites
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
+#EXTINF:-1 tvg-id="d56db20cda79" tvg-name="Adesso Tv" tvg-country="BR" tvg-language="Português" group-title="Futebol",Adesso Tv
+https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 #EXTINF:-1 tvg-id="452cd39b0f27" tvg-name="Alternativa Web Tv Ivaí" tvg-country="BR" tvg-language="Português" group-title="Futebol",Alternativa Web Tv Ivaí
 https://stmv2.samcast.com.br/alternativatvivainova/alternativatvivainova/playlist.m3u8
 #EXTINF:-1 tvg-id="d6c6e3f56089" tvg-name="Amazon Sat" tvg-country="BR" tvg-language="Português" group-title="Futebol",Amazon Sat
@@ -1211,14 +1035,10 @@ https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 #EXTINF:-1 tvg-id="fe1b778df81c" tvg-name="AWTV" tvg-country="BR" tvg-language="Português" group-title="Futebol",AWTV
 https://awtv.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="a21df3710884" tvg-name="Baiana TV" tvg-country="BR" tvg-language="Português" group-title="Futebol",Baiana TV
-https://stmv1.srvstm.com/radio9815/radio9815/playlist.m3u8
 #EXTINF:-1 tvg-id="8a1c9862f363" tvg-name="Band Bahia" tvg-country="BR" tvg-language="Português" group-title="Futebol",Band Bahia
-https://hqf6tcxuhk.singularcdn.net.br/live/0196ff1e-8bbc-76d9-bcda-cfe58c2b0be6/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIwMywibmJmIjoxNzk4NzgyMjAzLCJleHAiOjE4MDEzNzQyMDMsInVyaV9zdWIiOiIvMDE5NmZmMWUtOGJiYy03NmQ5LWJjZGEtY2ZlNThjMmIwYmU2LyIsInVpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.RGlZZloags0eVJsjXnwLjECTxn1t_i0mq6nlwhhQb78&uid=74715367-7b9f-4aa5-a7c2-3fe1f0c60917
-#EXTINF:-1 tvg-id="8b89ca77d6b7" tvg-name="Band News" tvg-country="BR" tvg-language="Português" group-title="Futebol",Band News
-https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/1080p-cc/index.m3u8
+https://hqf6tcxuhk.singularcdn.net.br/live/0196ff1e-8bbc-76d9-bcda-cfe58c2b0be6/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjRiODM0NDVjLTIwNjQtNDZjNi1iZWRmLTE4MDhiYmQ2Mjg3MiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODgxNDc5OCwibmJmIjoxNzk4ODE0Nzk4LCJleHAiOjE4MDE0MDY3OTgsInVyaV9zdWIiOiIvMDE5NmZmMWUtOGJiYy03NmQ5LWJjZGEtY2ZlNThjMmIwYmU2LyIsInVpZCI6IjRiODM0NDVjLTIwNjQtNDZjNi1iZWRmLTE4MDhiYmQ2Mjg3MiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.fOXfwBXDP25wbUqA6ZyeftHQtuRfOApzepCC6DyGH5M&uid=4b83445c-2064-46c6-bedf-1808bbd62872
 #EXTINF:-1 tvg-id="e70c1244b63f" tvg-name="Band RS" tvg-country="BR" tvg-language="Português" group-title="Futebol",Band RS
-https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIyOSwibmJmIjoxNzk4NzgyMjI5LCJleHAiOjE4MDEzNzQyMjksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.3anxCYYc07RC9SVSvp3GbwWPbw3Qk2XbOz_eXa649kE&uid=cf8f5a07-1022-446f-917c-c9b35a50f4e3
+https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODgxNDc5OSwibmJmIjoxNzk4ODE0Nzk5LCJleHAiOjE4MDE0MDY3OTksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.ZhXpEHCoZ9r6Et5rayA6juyyAusFj5rHLgWwUWsTLuY&uid=def32624-b5e3-4ff1-a0d7-44eb5dfa5f96
 #EXTINF:-1 tvg-id="37af6c65c041" tvg-name="BDC TV (TV Á Crítica)" tvg-country="BR" tvg-language="Português" group-title="Futebol",BDC TV (TV Á Crítica)
 https://video01.brascast.com/bdctv/bdctv/playlist.m3u8
 #EXTINF:-1 tvg-id="9635f71c84ad" tvg-name="Bem Mais Tv" tvg-country="BR" tvg-language="Português" group-title="Futebol",Bem Mais Tv
@@ -1291,12 +1111,16 @@ https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
 https://stmv1.samcast.com.br/migueljunior2043/migueljunior2043/playlist.m3u8
 #EXTINF:-1 tvg-id="b2d3ddb06a5c" tvg-name="Nativa Tv" tvg-country="BR" tvg-language="Português" group-title="Futebol",Nativa Tv
 https://stmv1.samcast.com.br/nativatv/nativatv/playlist.m3u8
+#EXTINF:-1 tvg-id="3fd9bb40143e" tvg-name="Natureza Fm" tvg-country="BR" tvg-language="Português" group-title="Futebol",Natureza Fm
+https://tv02.zas.media:1936/natureza/natureza/playlist.m3u8
 #EXTINF:-1 tvg-id="6031b8a519bb" tvg-name="Nossa Tv (TV Cultura RN)" tvg-country="BR" tvg-language="Português" group-title="Futebol",Nossa Tv (TV Cultura RN)
 https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
 #EXTINF:-1 tvg-id="566733bafc33" tvg-name="Nova Era TV" tvg-country="BR" tvg-language="Português" group-title="Futebol",Nova Era TV
 https://5a2b083e9f360.streamlock.net/novaeratv/novaeratv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="fa5b6670cd03" tvg-name="O Dia Tv" tvg-country="BR" tvg-language="Português" group-title="Futebol",O Dia Tv
 https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
+#EXTINF:-1 tvg-id="6e4fef8d668e" tvg-name="Oriundi Tv" tvg-country="BR" tvg-language="Português" group-title="Futebol",Oriundi Tv
+https://stmv5.samcast.com.br/oriunditv/oriunditv/playlist.m3u8
 #EXTINF:-1 tvg-id="c4c50bf7bc17" tvg-name="ORTV Filmes e Variedades" tvg-country="BR" tvg-language="Português" group-title="Futebol",ORTV Filmes e Variedades
 https://stmv5.voxtvhd.com.br/orlando8704/orlando8704/playlist.m3u8
 #EXTINF:-1 tvg-id="898de4a6c022" tvg-name="ORTVWEB" tvg-country="BR" tvg-language="Português" group-title="Futebol",ORTVWEB
@@ -1327,16 +1151,8 @@ https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="4c1a4a70305d" tvg-name="Rede Clouding TV" tvg-country="BR" tvg-language="Português" group-title="Futebol",Rede Clouding TV
 https://video04.logicahost.com.br/cloudingtv/cloudingtv/playlist.m3u8
-#EXTINF:-1 tvg-id="22578a37a485" tvg-name="Rede CNT Belo Horizonte" tvg-country="BR" tvg-language="Português" group-title="Futebol",Rede CNT Belo Horizonte
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(zwg6Mtv3d_4yUwDyl_kWZhHJ75ZP1KdcbXXEefHSyG4KplTPTv31eMirssZjYXLVJ64ajSxE_bnk_UCey1jyaZLED5NGR3fKCtr4u7HZIwwpArBP0G3q_pQ1PIImxMhUOJaDSlb6nTwrcRUntBJ1x_rNtpL2MU0buyHzg482SDv314OWRQK-2M9voLLerxqkOptj2EP1NdBqUTiJBnY4QA)/cloud/001/3/x9zen32/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A14%2B0000
-#EXTINF:-1 tvg-id="bd518cd57147" tvg-name="Rede CNT Belém" tvg-country="BR" tvg-language="Português" group-title="Futebol",Rede CNT Belém
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(Howj1xvMIoyyZoooJjM0dCWwiN7V-w9p1aNccjopgbxtJq7bk3SVyjbPleTdp2oFXW1UdjRiLE5RXSWDDKkvkDz9tYSkiJvubd4wFF8j0l8aj4JbY5AlXqngQLoGfpXVBw9ER86vIjaVQEqqdE0D-8lRSMJv0X1-Jwpg8St7IPFdhi6NMOwlYuX4bt2_hHAO1ujXuh-inXrMXaOZIHTFvw)/cloud/008/3/x9zdt9s/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A23%2B0000
-#EXTINF:-1 tvg-id="0d35c858f736" tvg-name="Rede CNT Manaus" tvg-country="BR" tvg-language="Português" group-title="Futebol",Rede CNT Manaus
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(iIf6XE4YvZTTm9DrqqCw6IIWRHd6KQKxnkRtQFTlnUqjOqEJl6iN9mcw-xs5LKiqoa3LpvffvzpJ5qyjpHGPnOspyH9hCc7eqc6vXuG2-YS9BnhIt4K2R3OXlF4kWqRNOafqy71g3PzMyPK-a5z5VKlHHC47cVRlpKLpePK_r82NqVm1Sww6REUiIK1GU5UZbosvZzas3NlA4KROgxFweA)/cloud/010/3/x9zenpk/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A12%2B0000
-#EXTINF:-1 tvg-id="3f36cf97505e" tvg-name="Rede CNT Rio" tvg-country="BR" tvg-language="Português" group-title="Futebol",Rede CNT Rio
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(nUpvWybRWf9E8LQ-b-L2_DeqWs7HkihbA4SP4K4BPY8nOBizOEP__AonQhow13DMdIEwjYQdAJAa-NMB4ekIQ9ZJzu2vx7p-uu_JhrKftS2Px9vZNV5dz83pEQJIcwbitIGV5FI7phHfJutGDh9bI7W_1SaO02o4YgGtT4CMDrB14gRIPZCj2U0xWfxMPEEqBFni_3oJdafeRwG710j7xg)/cloud/005/3/x9zentk/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A18%2B0000
-#EXTINF:-1 tvg-id="651eab3fff1f" tvg-name="Rede CNT Salvador" tvg-country="BR" tvg-language="Português" group-title="Futebol",Rede CNT Salvador
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(FaYIHr4HQ7AdT8MEw532UTAL6CyUKmYIb9MPUeajJmxQFM_DBFFnlt9RBiSnTGxCDB14IafqMKu9SpYX4mC6UvWJKbYbPxvoww72LipIJq_KcmikkQmPAHIrvn48WA_AwCPC8oYzVbZamjpH1k5AsXB-zksgn9YalD7IfdD7qwOy2T6VT3WsdnO4RI3qlEH1QOdeOdYu_-F_aCcAxFfX4w)/cloud/004/3/x9zeo48/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A04%2B0000
+#EXTINF:-1 tvg-id="94b11e1a759c" tvg-name="Rede Mais Família" tvg-country="BR" tvg-language="Português" group-title="Futebol",Rede Mais Família
+https://video09.logicahost.com.br/redefamilia/redefamilia/playlist.m3u8
 #EXTINF:-1 tvg-id="138a23d5beeb" tvg-name="Rede Manchete" tvg-country="BR" tvg-language="Português" group-title="Futebol",Rede Manchete
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 tvg-id="f02d14ded39a" tvg-name="Rede Meio Norte" tvg-country="BR" tvg-language="Português" group-title="Futebol",Rede Meio Norte
@@ -1355,6 +1171,8 @@ https://stmv2.samcast.com.br/redesempretv1616/redesempretv1616/playlist.m3u8
 https://tv01.zas.media:1936/redesuper/redesuper/playlist.m3u8
 #EXTINF:-1 tvg-id="520708b4dac6" tvg-name="REDE TV ES" tvg-country="BR" tvg-language="Português" group-title="Futebol",REDE TV ES
 https://stream.esemrede.com.br/live/redetves.m3u8
+#EXTINF:-1 tvg-id="14ea0152ffa2" tvg-name="Rede Tv Mais" tvg-country="BR" tvg-language="Português" group-title="Futebol",Rede Tv Mais
+https://video09.logicahost.com.br/redetvmais/redetvmais/playlist.m3u8
 #EXTINF:-1 tvg-id="e1b05c9bb021" tvg-name="Rede Universo Tv" tvg-country="BR" tvg-language="Português" group-title="Futebol",Rede Universo Tv
 https://srv5.zcast.com.br/universotv/universotv/playlist.m3u8
 #EXTINF:-1 tvg-id="a40519d2cf90" tvg-name="Rede Web Tv" tvg-country="BR" tvg-language="Português" group-title="Futebol",Rede Web Tv
@@ -1371,16 +1189,10 @@ https://stream.esemrede.com.br/live/redetves.m3u8
 https://srv3.zcast.com.br/vidacaxias/vidacaxias/playlist.m3u8
 #EXTINF:-1 tvg-id="e07461ef766b" tvg-name="RIT TV" tvg-country="BR" tvg-language="Português" group-title="Futebol",RIT TV
 https://stream.ecast.com.br/rit-tv/index.m3u8
-#EXTINF:-1 tvg-id="77a892c26ccb" tvg-name="RS News Sports 2" tvg-country="BR" tvg-language="Português" group-title="Futebol",RS News Sports 2
-https://video03.logicahost.com.br/rssports2/rssports2/playlist.m3u8
-#EXTINF:-1 tvg-id="e2e451e21e75" tvg-name="RS News Sports 3" tvg-country="BR" tvg-language="Português" group-title="Futebol",RS News Sports 3
-https://video03.logicahost.com.br/rssports3/rssports3/playlist.m3u8
 #EXTINF:-1 tvg-id="af5b079d0211" tvg-name="RS News Sports 4" tvg-country="BR" tvg-language="Português" group-title="Futebol",RS News Sports 4
 https://video03.logicahost.com.br/rssports4/rssports4/playlist.m3u8
 #EXTINF:-1 tvg-id="d92e115fe828" tvg-name="RS News Sports 5" tvg-country="BR" tvg-language="Português" group-title="Futebol",RS News Sports 5
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
-#EXTINF:-1 tvg-id="c14d037f1fdd" tvg-name="RS Play TV" tvg-country="BR" tvg-language="Português" group-title="Futebol",RS Play TV
-https://tv03.zas.media:1936/rsplay/rsplay/playlist.m3u8
 #EXTINF:-1 tvg-id="fc295e5a1513" tvg-name="RS SPORTS" tvg-country="BR" tvg-language="Português" group-title="Futebol",RS SPORTS
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
 #EXTINF:-1 tvg-id="8a864066f3ac" tvg-name="RS TV" tvg-country="BR" tvg-language="Português" group-title="Futebol",RS TV
@@ -1391,16 +1203,18 @@ https://virtues.live:1936/redentor2/redentor2/playlist.m3u8
 https://video01.brascast.com/gente8322/gente8322/playlist.m3u8
 #EXTINF:-1 tvg-id="af1b14bbe7ea" tvg-name="TV Petrópolis" tvg-country="BR" tvg-language="Português" group-title="Futebol",TV Petrópolis
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
-#EXTINF:-1 tvg-id="3f53060b5564" tvg-name="TV Universal" tvg-country="BR" tvg-language="Português" group-title="Futebol",TV Universal
-https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="31a88fade121" tvg-name="1001 Noites" tvg-country="BR" tvg-language="Português" group-title="Moda",1001 Noites
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
 #EXTINF:-1 tvg-id="b4794e374b2d" tvg-name="Rede Brasil de Televisão" tvg-country="BR" tvg-language="Português" group-title="Moda",Rede Brasil de Televisão
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
+#EXTINF:-1 tvg-id="c6233215ca3b" tvg-name="Rede Minas" tvg-country="BR" tvg-language="Português" group-title="Moda",Rede Minas
+https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 #EXTINF:-1 tvg-id="aef5b71f1208" tvg-name="Rede NGT" tvg-country="BR" tvg-language="Português" group-title="Moda",Rede NGT
 https://isaocorp.cloudecast.com/ngt/index.m3u8
 #EXTINF:-1 tvg-id="31a88fade121" tvg-name="1001 Noites" tvg-country="BR" tvg-language="Português" group-title="Música",1001 Noites
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
+#EXTINF:-1 tvg-id="d56db20cda79" tvg-name="Adesso Tv" tvg-country="BR" tvg-language="Português" group-title="Música",Adesso Tv
+https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 #EXTINF:-1 tvg-id="452cd39b0f27" tvg-name="Alternativa Web Tv Ivaí" tvg-country="BR" tvg-language="Português" group-title="Música",Alternativa Web Tv Ivaí
 https://stmv2.samcast.com.br/alternativatvivainova/alternativatvivainova/playlist.m3u8
 #EXTINF:-1 tvg-id="d6c6e3f56089" tvg-name="Amazon Sat" tvg-country="BR" tvg-language="Português" group-title="Música",Amazon Sat
@@ -1411,14 +1225,10 @@ https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 #EXTINF:-1 tvg-id="fe1b778df81c" tvg-name="AWTV" tvg-country="BR" tvg-language="Português" group-title="Música",AWTV
 https://awtv.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="a21df3710884" tvg-name="Baiana TV" tvg-country="BR" tvg-language="Português" group-title="Música",Baiana TV
-https://stmv1.srvstm.com/radio9815/radio9815/playlist.m3u8
 #EXTINF:-1 tvg-id="8a1c9862f363" tvg-name="Band Bahia" tvg-country="BR" tvg-language="Português" group-title="Música",Band Bahia
-https://hqf6tcxuhk.singularcdn.net.br/live/0196ff1e-8bbc-76d9-bcda-cfe58c2b0be6/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIwMywibmJmIjoxNzk4NzgyMjAzLCJleHAiOjE4MDEzNzQyMDMsInVyaV9zdWIiOiIvMDE5NmZmMWUtOGJiYy03NmQ5LWJjZGEtY2ZlNThjMmIwYmU2LyIsInVpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.RGlZZloags0eVJsjXnwLjECTxn1t_i0mq6nlwhhQb78&uid=74715367-7b9f-4aa5-a7c2-3fe1f0c60917
-#EXTINF:-1 tvg-id="8b89ca77d6b7" tvg-name="Band News" tvg-country="BR" tvg-language="Português" group-title="Música",Band News
-https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/1080p-cc/index.m3u8
+https://hqf6tcxuhk.singularcdn.net.br/live/0196ff1e-8bbc-76d9-bcda-cfe58c2b0be6/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjRiODM0NDVjLTIwNjQtNDZjNi1iZWRmLTE4MDhiYmQ2Mjg3MiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODgxNDc5OCwibmJmIjoxNzk4ODE0Nzk4LCJleHAiOjE4MDE0MDY3OTgsInVyaV9zdWIiOiIvMDE5NmZmMWUtOGJiYy03NmQ5LWJjZGEtY2ZlNThjMmIwYmU2LyIsInVpZCI6IjRiODM0NDVjLTIwNjQtNDZjNi1iZWRmLTE4MDhiYmQ2Mjg3MiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.fOXfwBXDP25wbUqA6ZyeftHQtuRfOApzepCC6DyGH5M&uid=4b83445c-2064-46c6-bedf-1808bbd62872
 #EXTINF:-1 tvg-id="e70c1244b63f" tvg-name="Band RS" tvg-country="BR" tvg-language="Português" group-title="Música",Band RS
-https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIyOSwibmJmIjoxNzk4NzgyMjI5LCJleHAiOjE4MDEzNzQyMjksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.3anxCYYc07RC9SVSvp3GbwWPbw3Qk2XbOz_eXa649kE&uid=cf8f5a07-1022-446f-917c-c9b35a50f4e3
+https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODgxNDc5OSwibmJmIjoxNzk4ODE0Nzk5LCJleHAiOjE4MDE0MDY3OTksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.ZhXpEHCoZ9r6Et5rayA6juyyAusFj5rHLgWwUWsTLuY&uid=def32624-b5e3-4ff1-a0d7-44eb5dfa5f96
 #EXTINF:-1 tvg-id="37af6c65c041" tvg-name="BDC TV (TV Á Crítica)" tvg-country="BR" tvg-language="Português" group-title="Música",BDC TV (TV Á Crítica)
 https://video01.brascast.com/bdctv/bdctv/playlist.m3u8
 #EXTINF:-1 tvg-id="9635f71c84ad" tvg-name="Bem Mais Tv" tvg-country="BR" tvg-language="Português" group-title="Música",Bem Mais Tv
@@ -1491,12 +1301,16 @@ https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
 https://stmv1.samcast.com.br/migueljunior2043/migueljunior2043/playlist.m3u8
 #EXTINF:-1 tvg-id="b2d3ddb06a5c" tvg-name="Nativa Tv" tvg-country="BR" tvg-language="Português" group-title="Música",Nativa Tv
 https://stmv1.samcast.com.br/nativatv/nativatv/playlist.m3u8
+#EXTINF:-1 tvg-id="3fd9bb40143e" tvg-name="Natureza Fm" tvg-country="BR" tvg-language="Português" group-title="Música",Natureza Fm
+https://tv02.zas.media:1936/natureza/natureza/playlist.m3u8
 #EXTINF:-1 tvg-id="6031b8a519bb" tvg-name="Nossa Tv (TV Cultura RN)" tvg-country="BR" tvg-language="Português" group-title="Música",Nossa Tv (TV Cultura RN)
 https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
 #EXTINF:-1 tvg-id="566733bafc33" tvg-name="Nova Era TV" tvg-country="BR" tvg-language="Português" group-title="Música",Nova Era TV
 https://5a2b083e9f360.streamlock.net/novaeratv/novaeratv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="fa5b6670cd03" tvg-name="O Dia Tv" tvg-country="BR" tvg-language="Português" group-title="Música",O Dia Tv
 https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
+#EXTINF:-1 tvg-id="6e4fef8d668e" tvg-name="Oriundi Tv" tvg-country="BR" tvg-language="Português" group-title="Música",Oriundi Tv
+https://stmv5.samcast.com.br/oriunditv/oriunditv/playlist.m3u8
 #EXTINF:-1 tvg-id="c4c50bf7bc17" tvg-name="ORTV Filmes e Variedades" tvg-country="BR" tvg-language="Português" group-title="Música",ORTV Filmes e Variedades
 https://stmv5.voxtvhd.com.br/orlando8704/orlando8704/playlist.m3u8
 #EXTINF:-1 tvg-id="898de4a6c022" tvg-name="ORTVWEB" tvg-country="BR" tvg-language="Português" group-title="Música",ORTVWEB
@@ -1527,16 +1341,8 @@ https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="4c1a4a70305d" tvg-name="Rede Clouding TV" tvg-country="BR" tvg-language="Português" group-title="Música",Rede Clouding TV
 https://video04.logicahost.com.br/cloudingtv/cloudingtv/playlist.m3u8
-#EXTINF:-1 tvg-id="22578a37a485" tvg-name="Rede CNT Belo Horizonte" tvg-country="BR" tvg-language="Português" group-title="Música",Rede CNT Belo Horizonte
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(zwg6Mtv3d_4yUwDyl_kWZhHJ75ZP1KdcbXXEefHSyG4KplTPTv31eMirssZjYXLVJ64ajSxE_bnk_UCey1jyaZLED5NGR3fKCtr4u7HZIwwpArBP0G3q_pQ1PIImxMhUOJaDSlb6nTwrcRUntBJ1x_rNtpL2MU0buyHzg482SDv314OWRQK-2M9voLLerxqkOptj2EP1NdBqUTiJBnY4QA)/cloud/001/3/x9zen32/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A14%2B0000
-#EXTINF:-1 tvg-id="bd518cd57147" tvg-name="Rede CNT Belém" tvg-country="BR" tvg-language="Português" group-title="Música",Rede CNT Belém
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(Howj1xvMIoyyZoooJjM0dCWwiN7V-w9p1aNccjopgbxtJq7bk3SVyjbPleTdp2oFXW1UdjRiLE5RXSWDDKkvkDz9tYSkiJvubd4wFF8j0l8aj4JbY5AlXqngQLoGfpXVBw9ER86vIjaVQEqqdE0D-8lRSMJv0X1-Jwpg8St7IPFdhi6NMOwlYuX4bt2_hHAO1ujXuh-inXrMXaOZIHTFvw)/cloud/008/3/x9zdt9s/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A23%2B0000
-#EXTINF:-1 tvg-id="0d35c858f736" tvg-name="Rede CNT Manaus" tvg-country="BR" tvg-language="Português" group-title="Música",Rede CNT Manaus
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(iIf6XE4YvZTTm9DrqqCw6IIWRHd6KQKxnkRtQFTlnUqjOqEJl6iN9mcw-xs5LKiqoa3LpvffvzpJ5qyjpHGPnOspyH9hCc7eqc6vXuG2-YS9BnhIt4K2R3OXlF4kWqRNOafqy71g3PzMyPK-a5z5VKlHHC47cVRlpKLpePK_r82NqVm1Sww6REUiIK1GU5UZbosvZzas3NlA4KROgxFweA)/cloud/010/3/x9zenpk/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A12%2B0000
-#EXTINF:-1 tvg-id="3f36cf97505e" tvg-name="Rede CNT Rio" tvg-country="BR" tvg-language="Português" group-title="Música",Rede CNT Rio
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(nUpvWybRWf9E8LQ-b-L2_DeqWs7HkihbA4SP4K4BPY8nOBizOEP__AonQhow13DMdIEwjYQdAJAa-NMB4ekIQ9ZJzu2vx7p-uu_JhrKftS2Px9vZNV5dz83pEQJIcwbitIGV5FI7phHfJutGDh9bI7W_1SaO02o4YgGtT4CMDrB14gRIPZCj2U0xWfxMPEEqBFni_3oJdafeRwG710j7xg)/cloud/005/3/x9zentk/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A18%2B0000
-#EXTINF:-1 tvg-id="651eab3fff1f" tvg-name="Rede CNT Salvador" tvg-country="BR" tvg-language="Português" group-title="Música",Rede CNT Salvador
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(FaYIHr4HQ7AdT8MEw532UTAL6CyUKmYIb9MPUeajJmxQFM_DBFFnlt9RBiSnTGxCDB14IafqMKu9SpYX4mC6UvWJKbYbPxvoww72LipIJq_KcmikkQmPAHIrvn48WA_AwCPC8oYzVbZamjpH1k5AsXB-zksgn9YalD7IfdD7qwOy2T6VT3WsdnO4RI3qlEH1QOdeOdYu_-F_aCcAxFfX4w)/cloud/004/3/x9zeo48/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A04%2B0000
+#EXTINF:-1 tvg-id="94b11e1a759c" tvg-name="Rede Mais Família" tvg-country="BR" tvg-language="Português" group-title="Música",Rede Mais Família
+https://video09.logicahost.com.br/redefamilia/redefamilia/playlist.m3u8
 #EXTINF:-1 tvg-id="138a23d5beeb" tvg-name="Rede Manchete" tvg-country="BR" tvg-language="Português" group-title="Música",Rede Manchete
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 tvg-id="f02d14ded39a" tvg-name="Rede Meio Norte" tvg-country="BR" tvg-language="Português" group-title="Música",Rede Meio Norte
@@ -1555,6 +1361,8 @@ https://stmv2.samcast.com.br/redesempretv1616/redesempretv1616/playlist.m3u8
 https://tv01.zas.media:1936/redesuper/redesuper/playlist.m3u8
 #EXTINF:-1 tvg-id="520708b4dac6" tvg-name="REDE TV ES" tvg-country="BR" tvg-language="Português" group-title="Música",REDE TV ES
 https://stream.esemrede.com.br/live/redetves.m3u8
+#EXTINF:-1 tvg-id="14ea0152ffa2" tvg-name="Rede Tv Mais" tvg-country="BR" tvg-language="Português" group-title="Música",Rede Tv Mais
+https://video09.logicahost.com.br/redetvmais/redetvmais/playlist.m3u8
 #EXTINF:-1 tvg-id="e1b05c9bb021" tvg-name="Rede Universo Tv" tvg-country="BR" tvg-language="Português" group-title="Música",Rede Universo Tv
 https://srv5.zcast.com.br/universotv/universotv/playlist.m3u8
 #EXTINF:-1 tvg-id="a40519d2cf90" tvg-name="Rede Web Tv" tvg-country="BR" tvg-language="Português" group-title="Música",Rede Web Tv
@@ -1571,16 +1379,10 @@ https://stream.esemrede.com.br/live/redetves.m3u8
 https://srv3.zcast.com.br/vidacaxias/vidacaxias/playlist.m3u8
 #EXTINF:-1 tvg-id="e07461ef766b" tvg-name="RIT TV" tvg-country="BR" tvg-language="Português" group-title="Música",RIT TV
 https://stream.ecast.com.br/rit-tv/index.m3u8
-#EXTINF:-1 tvg-id="77a892c26ccb" tvg-name="RS News Sports 2" tvg-country="BR" tvg-language="Português" group-title="Música",RS News Sports 2
-https://video03.logicahost.com.br/rssports2/rssports2/playlist.m3u8
-#EXTINF:-1 tvg-id="e2e451e21e75" tvg-name="RS News Sports 3" tvg-country="BR" tvg-language="Português" group-title="Música",RS News Sports 3
-https://video03.logicahost.com.br/rssports3/rssports3/playlist.m3u8
 #EXTINF:-1 tvg-id="af5b079d0211" tvg-name="RS News Sports 4" tvg-country="BR" tvg-language="Português" group-title="Música",RS News Sports 4
 https://video03.logicahost.com.br/rssports4/rssports4/playlist.m3u8
 #EXTINF:-1 tvg-id="d92e115fe828" tvg-name="RS News Sports 5" tvg-country="BR" tvg-language="Português" group-title="Música",RS News Sports 5
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
-#EXTINF:-1 tvg-id="c14d037f1fdd" tvg-name="RS Play TV" tvg-country="BR" tvg-language="Português" group-title="Música",RS Play TV
-https://tv03.zas.media:1936/rsplay/rsplay/playlist.m3u8
 #EXTINF:-1 tvg-id="fc295e5a1513" tvg-name="RS SPORTS" tvg-country="BR" tvg-language="Português" group-title="Música",RS SPORTS
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
 #EXTINF:-1 tvg-id="8a864066f3ac" tvg-name="RS TV" tvg-country="BR" tvg-language="Português" group-title="Música",RS TV
@@ -1591,10 +1393,10 @@ https://virtues.live:1936/redentor2/redentor2/playlist.m3u8
 https://video01.brascast.com/gente8322/gente8322/playlist.m3u8
 #EXTINF:-1 tvg-id="af1b14bbe7ea" tvg-name="TV Petrópolis" tvg-country="BR" tvg-language="Português" group-title="Música",TV Petrópolis
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
-#EXTINF:-1 tvg-id="3f53060b5564" tvg-name="TV Universal" tvg-country="BR" tvg-language="Português" group-title="Música",TV Universal
-https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="31a88fade121" tvg-name="1001 Noites" tvg-country="BR" tvg-language="Português" group-title="Notícias",1001 Noites
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
+#EXTINF:-1 tvg-id="d56db20cda79" tvg-name="Adesso Tv" tvg-country="BR" tvg-language="Português" group-title="Notícias",Adesso Tv
+https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 #EXTINF:-1 tvg-id="452cd39b0f27" tvg-name="Alternativa Web Tv Ivaí" tvg-country="BR" tvg-language="Português" group-title="Notícias",Alternativa Web Tv Ivaí
 https://stmv2.samcast.com.br/alternativatvivainova/alternativatvivainova/playlist.m3u8
 #EXTINF:-1 tvg-id="d6c6e3f56089" tvg-name="Amazon Sat" tvg-country="BR" tvg-language="Português" group-title="Notícias",Amazon Sat
@@ -1605,14 +1407,10 @@ https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 #EXTINF:-1 tvg-id="fe1b778df81c" tvg-name="AWTV" tvg-country="BR" tvg-language="Português" group-title="Notícias",AWTV
 https://awtv.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="a21df3710884" tvg-name="Baiana TV" tvg-country="BR" tvg-language="Português" group-title="Notícias",Baiana TV
-https://stmv1.srvstm.com/radio9815/radio9815/playlist.m3u8
 #EXTINF:-1 tvg-id="8a1c9862f363" tvg-name="Band Bahia" tvg-country="BR" tvg-language="Português" group-title="Notícias",Band Bahia
-https://hqf6tcxuhk.singularcdn.net.br/live/0196ff1e-8bbc-76d9-bcda-cfe58c2b0be6/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIwMywibmJmIjoxNzk4NzgyMjAzLCJleHAiOjE4MDEzNzQyMDMsInVyaV9zdWIiOiIvMDE5NmZmMWUtOGJiYy03NmQ5LWJjZGEtY2ZlNThjMmIwYmU2LyIsInVpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.RGlZZloags0eVJsjXnwLjECTxn1t_i0mq6nlwhhQb78&uid=74715367-7b9f-4aa5-a7c2-3fe1f0c60917
-#EXTINF:-1 tvg-id="8b89ca77d6b7" tvg-name="Band News" tvg-country="BR" tvg-language="Português" group-title="Notícias",Band News
-https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/1080p-cc/index.m3u8
+https://hqf6tcxuhk.singularcdn.net.br/live/0196ff1e-8bbc-76d9-bcda-cfe58c2b0be6/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjRiODM0NDVjLTIwNjQtNDZjNi1iZWRmLTE4MDhiYmQ2Mjg3MiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODgxNDc5OCwibmJmIjoxNzk4ODE0Nzk4LCJleHAiOjE4MDE0MDY3OTgsInVyaV9zdWIiOiIvMDE5NmZmMWUtOGJiYy03NmQ5LWJjZGEtY2ZlNThjMmIwYmU2LyIsInVpZCI6IjRiODM0NDVjLTIwNjQtNDZjNi1iZWRmLTE4MDhiYmQ2Mjg3MiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.fOXfwBXDP25wbUqA6ZyeftHQtuRfOApzepCC6DyGH5M&uid=4b83445c-2064-46c6-bedf-1808bbd62872
 #EXTINF:-1 tvg-id="e70c1244b63f" tvg-name="Band RS" tvg-country="BR" tvg-language="Português" group-title="Notícias",Band RS
-https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIyOSwibmJmIjoxNzk4NzgyMjI5LCJleHAiOjE4MDEzNzQyMjksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.3anxCYYc07RC9SVSvp3GbwWPbw3Qk2XbOz_eXa649kE&uid=cf8f5a07-1022-446f-917c-c9b35a50f4e3
+https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODgxNDc5OSwibmJmIjoxNzk4ODE0Nzk5LCJleHAiOjE4MDE0MDY3OTksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.ZhXpEHCoZ9r6Et5rayA6juyyAusFj5rHLgWwUWsTLuY&uid=def32624-b5e3-4ff1-a0d7-44eb5dfa5f96
 #EXTINF:-1 tvg-id="37af6c65c041" tvg-name="BDC TV (TV Á Crítica)" tvg-country="BR" tvg-language="Português" group-title="Notícias",BDC TV (TV Á Crítica)
 https://video01.brascast.com/bdctv/bdctv/playlist.m3u8
 #EXTINF:-1 tvg-id="9635f71c84ad" tvg-name="Bem Mais Tv" tvg-country="BR" tvg-language="Português" group-title="Notícias",Bem Mais Tv
@@ -1685,12 +1483,16 @@ https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
 https://stmv1.samcast.com.br/migueljunior2043/migueljunior2043/playlist.m3u8
 #EXTINF:-1 tvg-id="b2d3ddb06a5c" tvg-name="Nativa Tv" tvg-country="BR" tvg-language="Português" group-title="Notícias",Nativa Tv
 https://stmv1.samcast.com.br/nativatv/nativatv/playlist.m3u8
+#EXTINF:-1 tvg-id="3fd9bb40143e" tvg-name="Natureza Fm" tvg-country="BR" tvg-language="Português" group-title="Notícias",Natureza Fm
+https://tv02.zas.media:1936/natureza/natureza/playlist.m3u8
 #EXTINF:-1 tvg-id="6031b8a519bb" tvg-name="Nossa Tv (TV Cultura RN)" tvg-country="BR" tvg-language="Português" group-title="Notícias",Nossa Tv (TV Cultura RN)
 https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
 #EXTINF:-1 tvg-id="566733bafc33" tvg-name="Nova Era TV" tvg-country="BR" tvg-language="Português" group-title="Notícias",Nova Era TV
 https://5a2b083e9f360.streamlock.net/novaeratv/novaeratv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="fa5b6670cd03" tvg-name="O Dia Tv" tvg-country="BR" tvg-language="Português" group-title="Notícias",O Dia Tv
 https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
+#EXTINF:-1 tvg-id="6e4fef8d668e" tvg-name="Oriundi Tv" tvg-country="BR" tvg-language="Português" group-title="Notícias",Oriundi Tv
+https://stmv5.samcast.com.br/oriunditv/oriunditv/playlist.m3u8
 #EXTINF:-1 tvg-id="c4c50bf7bc17" tvg-name="ORTV Filmes e Variedades" tvg-country="BR" tvg-language="Português" group-title="Notícias",ORTV Filmes e Variedades
 https://stmv5.voxtvhd.com.br/orlando8704/orlando8704/playlist.m3u8
 #EXTINF:-1 tvg-id="898de4a6c022" tvg-name="ORTVWEB" tvg-country="BR" tvg-language="Português" group-title="Notícias",ORTVWEB
@@ -1721,16 +1523,8 @@ https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="4c1a4a70305d" tvg-name="Rede Clouding TV" tvg-country="BR" tvg-language="Português" group-title="Notícias",Rede Clouding TV
 https://video04.logicahost.com.br/cloudingtv/cloudingtv/playlist.m3u8
-#EXTINF:-1 tvg-id="22578a37a485" tvg-name="Rede CNT Belo Horizonte" tvg-country="BR" tvg-language="Português" group-title="Notícias",Rede CNT Belo Horizonte
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(zwg6Mtv3d_4yUwDyl_kWZhHJ75ZP1KdcbXXEefHSyG4KplTPTv31eMirssZjYXLVJ64ajSxE_bnk_UCey1jyaZLED5NGR3fKCtr4u7HZIwwpArBP0G3q_pQ1PIImxMhUOJaDSlb6nTwrcRUntBJ1x_rNtpL2MU0buyHzg482SDv314OWRQK-2M9voLLerxqkOptj2EP1NdBqUTiJBnY4QA)/cloud/001/3/x9zen32/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A14%2B0000
-#EXTINF:-1 tvg-id="bd518cd57147" tvg-name="Rede CNT Belém" tvg-country="BR" tvg-language="Português" group-title="Notícias",Rede CNT Belém
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(Howj1xvMIoyyZoooJjM0dCWwiN7V-w9p1aNccjopgbxtJq7bk3SVyjbPleTdp2oFXW1UdjRiLE5RXSWDDKkvkDz9tYSkiJvubd4wFF8j0l8aj4JbY5AlXqngQLoGfpXVBw9ER86vIjaVQEqqdE0D-8lRSMJv0X1-Jwpg8St7IPFdhi6NMOwlYuX4bt2_hHAO1ujXuh-inXrMXaOZIHTFvw)/cloud/008/3/x9zdt9s/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A23%2B0000
-#EXTINF:-1 tvg-id="0d35c858f736" tvg-name="Rede CNT Manaus" tvg-country="BR" tvg-language="Português" group-title="Notícias",Rede CNT Manaus
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(iIf6XE4YvZTTm9DrqqCw6IIWRHd6KQKxnkRtQFTlnUqjOqEJl6iN9mcw-xs5LKiqoa3LpvffvzpJ5qyjpHGPnOspyH9hCc7eqc6vXuG2-YS9BnhIt4K2R3OXlF4kWqRNOafqy71g3PzMyPK-a5z5VKlHHC47cVRlpKLpePK_r82NqVm1Sww6REUiIK1GU5UZbosvZzas3NlA4KROgxFweA)/cloud/010/3/x9zenpk/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A12%2B0000
-#EXTINF:-1 tvg-id="3f36cf97505e" tvg-name="Rede CNT Rio" tvg-country="BR" tvg-language="Português" group-title="Notícias",Rede CNT Rio
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(nUpvWybRWf9E8LQ-b-L2_DeqWs7HkihbA4SP4K4BPY8nOBizOEP__AonQhow13DMdIEwjYQdAJAa-NMB4ekIQ9ZJzu2vx7p-uu_JhrKftS2Px9vZNV5dz83pEQJIcwbitIGV5FI7phHfJutGDh9bI7W_1SaO02o4YgGtT4CMDrB14gRIPZCj2U0xWfxMPEEqBFni_3oJdafeRwG710j7xg)/cloud/005/3/x9zentk/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A18%2B0000
-#EXTINF:-1 tvg-id="651eab3fff1f" tvg-name="Rede CNT Salvador" tvg-country="BR" tvg-language="Português" group-title="Notícias",Rede CNT Salvador
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(FaYIHr4HQ7AdT8MEw532UTAL6CyUKmYIb9MPUeajJmxQFM_DBFFnlt9RBiSnTGxCDB14IafqMKu9SpYX4mC6UvWJKbYbPxvoww72LipIJq_KcmikkQmPAHIrvn48WA_AwCPC8oYzVbZamjpH1k5AsXB-zksgn9YalD7IfdD7qwOy2T6VT3WsdnO4RI3qlEH1QOdeOdYu_-F_aCcAxFfX4w)/cloud/004/3/x9zeo48/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A04%2B0000
+#EXTINF:-1 tvg-id="94b11e1a759c" tvg-name="Rede Mais Família" tvg-country="BR" tvg-language="Português" group-title="Notícias",Rede Mais Família
+https://video09.logicahost.com.br/redefamilia/redefamilia/playlist.m3u8
 #EXTINF:-1 tvg-id="138a23d5beeb" tvg-name="Rede Manchete" tvg-country="BR" tvg-language="Português" group-title="Notícias",Rede Manchete
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 tvg-id="f02d14ded39a" tvg-name="Rede Meio Norte" tvg-country="BR" tvg-language="Português" group-title="Notícias",Rede Meio Norte
@@ -1749,6 +1543,8 @@ https://stmv2.samcast.com.br/redesempretv1616/redesempretv1616/playlist.m3u8
 https://tv01.zas.media:1936/redesuper/redesuper/playlist.m3u8
 #EXTINF:-1 tvg-id="520708b4dac6" tvg-name="REDE TV ES" tvg-country="BR" tvg-language="Português" group-title="Notícias",REDE TV ES
 https://stream.esemrede.com.br/live/redetves.m3u8
+#EXTINF:-1 tvg-id="14ea0152ffa2" tvg-name="Rede Tv Mais" tvg-country="BR" tvg-language="Português" group-title="Notícias",Rede Tv Mais
+https://video09.logicahost.com.br/redetvmais/redetvmais/playlist.m3u8
 #EXTINF:-1 tvg-id="e1b05c9bb021" tvg-name="Rede Universo Tv" tvg-country="BR" tvg-language="Português" group-title="Notícias",Rede Universo Tv
 https://srv5.zcast.com.br/universotv/universotv/playlist.m3u8
 #EXTINF:-1 tvg-id="a40519d2cf90" tvg-name="Rede Web Tv" tvg-country="BR" tvg-language="Português" group-title="Notícias",Rede Web Tv
@@ -1765,16 +1561,10 @@ https://stream.esemrede.com.br/live/redetves.m3u8
 https://srv3.zcast.com.br/vidacaxias/vidacaxias/playlist.m3u8
 #EXTINF:-1 tvg-id="e07461ef766b" tvg-name="RIT TV" tvg-country="BR" tvg-language="Português" group-title="Notícias",RIT TV
 https://stream.ecast.com.br/rit-tv/index.m3u8
-#EXTINF:-1 tvg-id="77a892c26ccb" tvg-name="RS News Sports 2" tvg-country="BR" tvg-language="Português" group-title="Notícias",RS News Sports 2
-https://video03.logicahost.com.br/rssports2/rssports2/playlist.m3u8
-#EXTINF:-1 tvg-id="e2e451e21e75" tvg-name="RS News Sports 3" tvg-country="BR" tvg-language="Português" group-title="Notícias",RS News Sports 3
-https://video03.logicahost.com.br/rssports3/rssports3/playlist.m3u8
 #EXTINF:-1 tvg-id="af5b079d0211" tvg-name="RS News Sports 4" tvg-country="BR" tvg-language="Português" group-title="Notícias",RS News Sports 4
 https://video03.logicahost.com.br/rssports4/rssports4/playlist.m3u8
 #EXTINF:-1 tvg-id="d92e115fe828" tvg-name="RS News Sports 5" tvg-country="BR" tvg-language="Português" group-title="Notícias",RS News Sports 5
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
-#EXTINF:-1 tvg-id="c14d037f1fdd" tvg-name="RS Play TV" tvg-country="BR" tvg-language="Português" group-title="Notícias",RS Play TV
-https://tv03.zas.media:1936/rsplay/rsplay/playlist.m3u8
 #EXTINF:-1 tvg-id="fc295e5a1513" tvg-name="RS SPORTS" tvg-country="BR" tvg-language="Português" group-title="Notícias",RS SPORTS
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
 #EXTINF:-1 tvg-id="8a864066f3ac" tvg-name="RS TV" tvg-country="BR" tvg-language="Português" group-title="Notícias",RS TV
@@ -1785,10 +1575,10 @@ https://virtues.live:1936/redentor2/redentor2/playlist.m3u8
 https://video01.brascast.com/gente8322/gente8322/playlist.m3u8
 #EXTINF:-1 tvg-id="af1b14bbe7ea" tvg-name="TV Petrópolis" tvg-country="BR" tvg-language="Português" group-title="Notícias",TV Petrópolis
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
-#EXTINF:-1 tvg-id="3f53060b5564" tvg-name="TV Universal" tvg-country="BR" tvg-language="Português" group-title="Notícias",TV Universal
-https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="31a88fade121" tvg-name="1001 Noites" tvg-country="BR" tvg-language="Português" group-title="Novelas",1001 Noites
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
+#EXTINF:-1 tvg-id="d56db20cda79" tvg-name="Adesso Tv" tvg-country="BR" tvg-language="Português" group-title="Novelas",Adesso Tv
+https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 #EXTINF:-1 tvg-id="452cd39b0f27" tvg-name="Alternativa Web Tv Ivaí" tvg-country="BR" tvg-language="Português" group-title="Novelas",Alternativa Web Tv Ivaí
 https://stmv2.samcast.com.br/alternativatvivainova/alternativatvivainova/playlist.m3u8
 #EXTINF:-1 tvg-id="d6c6e3f56089" tvg-name="Amazon Sat" tvg-country="BR" tvg-language="Português" group-title="Novelas",Amazon Sat
@@ -1799,14 +1589,10 @@ https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 #EXTINF:-1 tvg-id="fe1b778df81c" tvg-name="AWTV" tvg-country="BR" tvg-language="Português" group-title="Novelas",AWTV
 https://awtv.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="a21df3710884" tvg-name="Baiana TV" tvg-country="BR" tvg-language="Português" group-title="Novelas",Baiana TV
-https://stmv1.srvstm.com/radio9815/radio9815/playlist.m3u8
 #EXTINF:-1 tvg-id="8a1c9862f363" tvg-name="Band Bahia" tvg-country="BR" tvg-language="Português" group-title="Novelas",Band Bahia
-https://hqf6tcxuhk.singularcdn.net.br/live/0196ff1e-8bbc-76d9-bcda-cfe58c2b0be6/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIwMywibmJmIjoxNzk4NzgyMjAzLCJleHAiOjE4MDEzNzQyMDMsInVyaV9zdWIiOiIvMDE5NmZmMWUtOGJiYy03NmQ5LWJjZGEtY2ZlNThjMmIwYmU2LyIsInVpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.RGlZZloags0eVJsjXnwLjECTxn1t_i0mq6nlwhhQb78&uid=74715367-7b9f-4aa5-a7c2-3fe1f0c60917
-#EXTINF:-1 tvg-id="8b89ca77d6b7" tvg-name="Band News" tvg-country="BR" tvg-language="Português" group-title="Novelas",Band News
-https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/1080p-cc/index.m3u8
+https://hqf6tcxuhk.singularcdn.net.br/live/0196ff1e-8bbc-76d9-bcda-cfe58c2b0be6/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjRiODM0NDVjLTIwNjQtNDZjNi1iZWRmLTE4MDhiYmQ2Mjg3MiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODgxNDc5OCwibmJmIjoxNzk4ODE0Nzk4LCJleHAiOjE4MDE0MDY3OTgsInVyaV9zdWIiOiIvMDE5NmZmMWUtOGJiYy03NmQ5LWJjZGEtY2ZlNThjMmIwYmU2LyIsInVpZCI6IjRiODM0NDVjLTIwNjQtNDZjNi1iZWRmLTE4MDhiYmQ2Mjg3MiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.fOXfwBXDP25wbUqA6ZyeftHQtuRfOApzepCC6DyGH5M&uid=4b83445c-2064-46c6-bedf-1808bbd62872
 #EXTINF:-1 tvg-id="e70c1244b63f" tvg-name="Band RS" tvg-country="BR" tvg-language="Português" group-title="Novelas",Band RS
-https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIyOSwibmJmIjoxNzk4NzgyMjI5LCJleHAiOjE4MDEzNzQyMjksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.3anxCYYc07RC9SVSvp3GbwWPbw3Qk2XbOz_eXa649kE&uid=cf8f5a07-1022-446f-917c-c9b35a50f4e3
+https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODgxNDc5OSwibmJmIjoxNzk4ODE0Nzk5LCJleHAiOjE4MDE0MDY3OTksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.ZhXpEHCoZ9r6Et5rayA6juyyAusFj5rHLgWwUWsTLuY&uid=def32624-b5e3-4ff1-a0d7-44eb5dfa5f96
 #EXTINF:-1 tvg-id="37af6c65c041" tvg-name="BDC TV (TV Á Crítica)" tvg-country="BR" tvg-language="Português" group-title="Novelas",BDC TV (TV Á Crítica)
 https://video01.brascast.com/bdctv/bdctv/playlist.m3u8
 #EXTINF:-1 tvg-id="9635f71c84ad" tvg-name="Bem Mais Tv" tvg-country="BR" tvg-language="Português" group-title="Novelas",Bem Mais Tv
@@ -1879,12 +1665,16 @@ https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
 https://stmv1.samcast.com.br/migueljunior2043/migueljunior2043/playlist.m3u8
 #EXTINF:-1 tvg-id="b2d3ddb06a5c" tvg-name="Nativa Tv" tvg-country="BR" tvg-language="Português" group-title="Novelas",Nativa Tv
 https://stmv1.samcast.com.br/nativatv/nativatv/playlist.m3u8
+#EXTINF:-1 tvg-id="3fd9bb40143e" tvg-name="Natureza Fm" tvg-country="BR" tvg-language="Português" group-title="Novelas",Natureza Fm
+https://tv02.zas.media:1936/natureza/natureza/playlist.m3u8
 #EXTINF:-1 tvg-id="6031b8a519bb" tvg-name="Nossa Tv (TV Cultura RN)" tvg-country="BR" tvg-language="Português" group-title="Novelas",Nossa Tv (TV Cultura RN)
 https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
 #EXTINF:-1 tvg-id="566733bafc33" tvg-name="Nova Era TV" tvg-country="BR" tvg-language="Português" group-title="Novelas",Nova Era TV
 https://5a2b083e9f360.streamlock.net/novaeratv/novaeratv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="fa5b6670cd03" tvg-name="O Dia Tv" tvg-country="BR" tvg-language="Português" group-title="Novelas",O Dia Tv
 https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
+#EXTINF:-1 tvg-id="6e4fef8d668e" tvg-name="Oriundi Tv" tvg-country="BR" tvg-language="Português" group-title="Novelas",Oriundi Tv
+https://stmv5.samcast.com.br/oriunditv/oriunditv/playlist.m3u8
 #EXTINF:-1 tvg-id="c4c50bf7bc17" tvg-name="ORTV Filmes e Variedades" tvg-country="BR" tvg-language="Português" group-title="Novelas",ORTV Filmes e Variedades
 https://stmv5.voxtvhd.com.br/orlando8704/orlando8704/playlist.m3u8
 #EXTINF:-1 tvg-id="898de4a6c022" tvg-name="ORTVWEB" tvg-country="BR" tvg-language="Português" group-title="Novelas",ORTVWEB
@@ -1915,16 +1705,8 @@ https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="4c1a4a70305d" tvg-name="Rede Clouding TV" tvg-country="BR" tvg-language="Português" group-title="Novelas",Rede Clouding TV
 https://video04.logicahost.com.br/cloudingtv/cloudingtv/playlist.m3u8
-#EXTINF:-1 tvg-id="22578a37a485" tvg-name="Rede CNT Belo Horizonte" tvg-country="BR" tvg-language="Português" group-title="Novelas",Rede CNT Belo Horizonte
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(zwg6Mtv3d_4yUwDyl_kWZhHJ75ZP1KdcbXXEefHSyG4KplTPTv31eMirssZjYXLVJ64ajSxE_bnk_UCey1jyaZLED5NGR3fKCtr4u7HZIwwpArBP0G3q_pQ1PIImxMhUOJaDSlb6nTwrcRUntBJ1x_rNtpL2MU0buyHzg482SDv314OWRQK-2M9voLLerxqkOptj2EP1NdBqUTiJBnY4QA)/cloud/001/3/x9zen32/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A14%2B0000
-#EXTINF:-1 tvg-id="bd518cd57147" tvg-name="Rede CNT Belém" tvg-country="BR" tvg-language="Português" group-title="Novelas",Rede CNT Belém
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(Howj1xvMIoyyZoooJjM0dCWwiN7V-w9p1aNccjopgbxtJq7bk3SVyjbPleTdp2oFXW1UdjRiLE5RXSWDDKkvkDz9tYSkiJvubd4wFF8j0l8aj4JbY5AlXqngQLoGfpXVBw9ER86vIjaVQEqqdE0D-8lRSMJv0X1-Jwpg8St7IPFdhi6NMOwlYuX4bt2_hHAO1ujXuh-inXrMXaOZIHTFvw)/cloud/008/3/x9zdt9s/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A23%2B0000
-#EXTINF:-1 tvg-id="0d35c858f736" tvg-name="Rede CNT Manaus" tvg-country="BR" tvg-language="Português" group-title="Novelas",Rede CNT Manaus
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(iIf6XE4YvZTTm9DrqqCw6IIWRHd6KQKxnkRtQFTlnUqjOqEJl6iN9mcw-xs5LKiqoa3LpvffvzpJ5qyjpHGPnOspyH9hCc7eqc6vXuG2-YS9BnhIt4K2R3OXlF4kWqRNOafqy71g3PzMyPK-a5z5VKlHHC47cVRlpKLpePK_r82NqVm1Sww6REUiIK1GU5UZbosvZzas3NlA4KROgxFweA)/cloud/010/3/x9zenpk/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A12%2B0000
-#EXTINF:-1 tvg-id="3f36cf97505e" tvg-name="Rede CNT Rio" tvg-country="BR" tvg-language="Português" group-title="Novelas",Rede CNT Rio
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(nUpvWybRWf9E8LQ-b-L2_DeqWs7HkihbA4SP4K4BPY8nOBizOEP__AonQhow13DMdIEwjYQdAJAa-NMB4ekIQ9ZJzu2vx7p-uu_JhrKftS2Px9vZNV5dz83pEQJIcwbitIGV5FI7phHfJutGDh9bI7W_1SaO02o4YgGtT4CMDrB14gRIPZCj2U0xWfxMPEEqBFni_3oJdafeRwG710j7xg)/cloud/005/3/x9zentk/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A18%2B0000
-#EXTINF:-1 tvg-id="651eab3fff1f" tvg-name="Rede CNT Salvador" tvg-country="BR" tvg-language="Português" group-title="Novelas",Rede CNT Salvador
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(FaYIHr4HQ7AdT8MEw532UTAL6CyUKmYIb9MPUeajJmxQFM_DBFFnlt9RBiSnTGxCDB14IafqMKu9SpYX4mC6UvWJKbYbPxvoww72LipIJq_KcmikkQmPAHIrvn48WA_AwCPC8oYzVbZamjpH1k5AsXB-zksgn9YalD7IfdD7qwOy2T6VT3WsdnO4RI3qlEH1QOdeOdYu_-F_aCcAxFfX4w)/cloud/004/3/x9zeo48/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A04%2B0000
+#EXTINF:-1 tvg-id="94b11e1a759c" tvg-name="Rede Mais Família" tvg-country="BR" tvg-language="Português" group-title="Novelas",Rede Mais Família
+https://video09.logicahost.com.br/redefamilia/redefamilia/playlist.m3u8
 #EXTINF:-1 tvg-id="138a23d5beeb" tvg-name="Rede Manchete" tvg-country="BR" tvg-language="Português" group-title="Novelas",Rede Manchete
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 tvg-id="f02d14ded39a" tvg-name="Rede Meio Norte" tvg-country="BR" tvg-language="Português" group-title="Novelas",Rede Meio Norte
@@ -1943,6 +1725,8 @@ https://stmv2.samcast.com.br/redesempretv1616/redesempretv1616/playlist.m3u8
 https://tv01.zas.media:1936/redesuper/redesuper/playlist.m3u8
 #EXTINF:-1 tvg-id="520708b4dac6" tvg-name="REDE TV ES" tvg-country="BR" tvg-language="Português" group-title="Novelas",REDE TV ES
 https://stream.esemrede.com.br/live/redetves.m3u8
+#EXTINF:-1 tvg-id="14ea0152ffa2" tvg-name="Rede Tv Mais" tvg-country="BR" tvg-language="Português" group-title="Novelas",Rede Tv Mais
+https://video09.logicahost.com.br/redetvmais/redetvmais/playlist.m3u8
 #EXTINF:-1 tvg-id="e1b05c9bb021" tvg-name="Rede Universo Tv" tvg-country="BR" tvg-language="Português" group-title="Novelas",Rede Universo Tv
 https://srv5.zcast.com.br/universotv/universotv/playlist.m3u8
 #EXTINF:-1 tvg-id="a40519d2cf90" tvg-name="Rede Web Tv" tvg-country="BR" tvg-language="Português" group-title="Novelas",Rede Web Tv
@@ -1959,16 +1743,10 @@ https://stream.esemrede.com.br/live/redetves.m3u8
 https://srv3.zcast.com.br/vidacaxias/vidacaxias/playlist.m3u8
 #EXTINF:-1 tvg-id="e07461ef766b" tvg-name="RIT TV" tvg-country="BR" tvg-language="Português" group-title="Novelas",RIT TV
 https://stream.ecast.com.br/rit-tv/index.m3u8
-#EXTINF:-1 tvg-id="77a892c26ccb" tvg-name="RS News Sports 2" tvg-country="BR" tvg-language="Português" group-title="Novelas",RS News Sports 2
-https://video03.logicahost.com.br/rssports2/rssports2/playlist.m3u8
-#EXTINF:-1 tvg-id="e2e451e21e75" tvg-name="RS News Sports 3" tvg-country="BR" tvg-language="Português" group-title="Novelas",RS News Sports 3
-https://video03.logicahost.com.br/rssports3/rssports3/playlist.m3u8
 #EXTINF:-1 tvg-id="af5b079d0211" tvg-name="RS News Sports 4" tvg-country="BR" tvg-language="Português" group-title="Novelas",RS News Sports 4
 https://video03.logicahost.com.br/rssports4/rssports4/playlist.m3u8
 #EXTINF:-1 tvg-id="d92e115fe828" tvg-name="RS News Sports 5" tvg-country="BR" tvg-language="Português" group-title="Novelas",RS News Sports 5
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
-#EXTINF:-1 tvg-id="c14d037f1fdd" tvg-name="RS Play TV" tvg-country="BR" tvg-language="Português" group-title="Novelas",RS Play TV
-https://tv03.zas.media:1936/rsplay/rsplay/playlist.m3u8
 #EXTINF:-1 tvg-id="fc295e5a1513" tvg-name="RS SPORTS" tvg-country="BR" tvg-language="Português" group-title="Novelas",RS SPORTS
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
 #EXTINF:-1 tvg-id="8a864066f3ac" tvg-name="RS TV" tvg-country="BR" tvg-language="Português" group-title="Novelas",RS TV
@@ -1979,10 +1757,8 @@ https://virtues.live:1936/redentor2/redentor2/playlist.m3u8
 https://video01.brascast.com/gente8322/gente8322/playlist.m3u8
 #EXTINF:-1 tvg-id="af1b14bbe7ea" tvg-name="TV Petrópolis" tvg-country="BR" tvg-language="Português" group-title="Novelas",TV Petrópolis
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
-#EXTINF:-1 tvg-id="3f53060b5564" tvg-name="TV Universal" tvg-country="BR" tvg-language="Português" group-title="Novelas",TV Universal
-https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="e70c1244b63f" tvg-name="Band RS" tvg-country="BR" tvg-language="Português" group-title="Publicos",Band RS
-https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIyOSwibmJmIjoxNzk4NzgyMjI5LCJleHAiOjE4MDEzNzQyMjksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.3anxCYYc07RC9SVSvp3GbwWPbw3Qk2XbOz_eXa649kE&uid=cf8f5a07-1022-446f-917c-c9b35a50f4e3
+https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODgxNDc5OSwibmJmIjoxNzk4ODE0Nzk5LCJleHAiOjE4MDE0MDY3OTksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.ZhXpEHCoZ9r6Et5rayA6juyyAusFj5rHLgWwUWsTLuY&uid=def32624-b5e3-4ff1-a0d7-44eb5dfa5f96
 #EXTINF:-1 tvg-id="9635f71c84ad" tvg-name="Bem Mais Tv" tvg-country="BR" tvg-language="Português" group-title="Publicos",Bem Mais Tv
 https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
 #EXTINF:-1 tvg-id="4171d3216ca2" tvg-name="Betelhost Sertanejo" tvg-country="BR" tvg-language="Português" group-title="Publicos",Betelhost Sertanejo
@@ -1994,6 +1770,8 @@ https://canalgov-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-id="1c4ab814a784" tvg-name="Canal Saúde" tvg-country="BR" tvg-language="Português" group-title="Publicos",Canal Saúde
 https://media-gmcdn.eduplay.rnp.br/live/1nHqg8tD_qS8uuRt9aL-ww'''''''1'/CFwapWdsWCYQ/720_index.m3u8
 #EXTINF:-1 tvg-id="ea1916fc8320" tvg-name="CinePIX TV" tvg-country="BR" tvg-language="Português" group-title="Publicos",CinePIX TV
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=6178
+#EXTINF:-1 tvg-id="946aa109cc62" tvg-name="Filmes Online" tvg-country="BR" tvg-language="Português" group-title="Publicos",Filmes Online
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=6178
 #EXTINF:-1 tvg-id="638e4dfad2ae" tvg-name="KTV Brasil" tvg-country="BR" tvg-language="Português" group-title="Publicos",KTV Brasil
 https://stmv1.samcast.com.br/paulohenrique5216/paulohenrique5216/playlist.m3u8
@@ -2007,24 +1785,16 @@ https://rtisoluctions.com.br/hls/test.m3u8
 https://a.cdni.live/radioesporte/radioesporte/playlist.m3u8
 #EXTINF:-1 tvg-id="cef537f80817" tvg-name="RBTV" tvg-country="BR" tvg-language="Português" group-title="Publicos",RBTV
 https://redebrasileira.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="22578a37a485" tvg-name="Rede CNT Belo Horizonte" tvg-country="BR" tvg-language="Português" group-title="Publicos",Rede CNT Belo Horizonte
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(zwg6Mtv3d_4yUwDyl_kWZhHJ75ZP1KdcbXXEefHSyG4KplTPTv31eMirssZjYXLVJ64ajSxE_bnk_UCey1jyaZLED5NGR3fKCtr4u7HZIwwpArBP0G3q_pQ1PIImxMhUOJaDSlb6nTwrcRUntBJ1x_rNtpL2MU0buyHzg482SDv314OWRQK-2M9voLLerxqkOptj2EP1NdBqUTiJBnY4QA)/cloud/001/3/x9zen32/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A14%2B0000
 #EXTINF:-1 tvg-id="c6233215ca3b" tvg-name="Rede Minas" tvg-country="BR" tvg-language="Português" group-title="Publicos",Rede Minas
 https://8hzcavccys.zoeweb.tv/redeminas/ngrp:redeminas_all/playlist.m3u8
 #EXTINF:-1 tvg-id="6dbf056d0946" tvg-name="Rede Super" tvg-country="BR" tvg-language="Português" group-title="Publicos",Rede Super
 https://tv01.zas.media:1936/redesuper/redesuper/playlist.m3u8
 #EXTINF:-1 tvg-id="e1b05c9bb021" tvg-name="Rede Universo Tv" tvg-country="BR" tvg-language="Português" group-title="Publicos",Rede Universo Tv
 https://srv5.zcast.com.br/universotv/universotv/playlist.m3u8
-#EXTINF:-1 tvg-id="77a892c26ccb" tvg-name="RS News Sports 2" tvg-country="BR" tvg-language="Português" group-title="Publicos",RS News Sports 2
-https://video03.logicahost.com.br/rssports2/rssports2/playlist.m3u8
-#EXTINF:-1 tvg-id="e2e451e21e75" tvg-name="RS News Sports 3" tvg-country="BR" tvg-language="Português" group-title="Publicos",RS News Sports 3
-https://video03.logicahost.com.br/rssports3/rssports3/playlist.m3u8
 #EXTINF:-1 tvg-id="af5b079d0211" tvg-name="RS News Sports 4" tvg-country="BR" tvg-language="Português" group-title="Publicos",RS News Sports 4
 https://video03.logicahost.com.br/rssports4/rssports4/playlist.m3u8
 #EXTINF:-1 tvg-id="d92e115fe828" tvg-name="RS News Sports 5" tvg-country="BR" tvg-language="Português" group-title="Publicos",RS News Sports 5
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
-#EXTINF:-1 tvg-id="c14d037f1fdd" tvg-name="RS Play TV" tvg-country="BR" tvg-language="Português" group-title="Publicos",RS Play TV
-https://tv03.zas.media:1936/rsplay/rsplay/playlist.m3u8
 #EXTINF:-1 tvg-id="fc295e5a1513" tvg-name="RS SPORTS" tvg-country="BR" tvg-language="Português" group-title="Publicos",RS SPORTS
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
 #EXTINF:-1 tvg-id="8a864066f3ac" tvg-name="RS TV" tvg-country="BR" tvg-language="Português" group-title="Publicos",RS TV
@@ -2033,6 +1803,8 @@ https://video03.logicahost.com.br/rstv/rstv/playlist.m3u8
 https://virtues.live:1936/redentor2/redentor2/playlist.m3u8
 #EXTINF:-1 tvg-id="31a88fade121" tvg-name="1001 Noites" tvg-country="BR" tvg-language="Português" group-title="Seriados",1001 Noites
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
+#EXTINF:-1 tvg-id="d56db20cda79" tvg-name="Adesso Tv" tvg-country="BR" tvg-language="Português" group-title="Seriados",Adesso Tv
+https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 #EXTINF:-1 tvg-id="452cd39b0f27" tvg-name="Alternativa Web Tv Ivaí" tvg-country="BR" tvg-language="Português" group-title="Seriados",Alternativa Web Tv Ivaí
 https://stmv2.samcast.com.br/alternativatvivainova/alternativatvivainova/playlist.m3u8
 #EXTINF:-1 tvg-id="d6c6e3f56089" tvg-name="Amazon Sat" tvg-country="BR" tvg-language="Português" group-title="Seriados",Amazon Sat
@@ -2043,14 +1815,10 @@ https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 #EXTINF:-1 tvg-id="fe1b778df81c" tvg-name="AWTV" tvg-country="BR" tvg-language="Português" group-title="Seriados",AWTV
 https://awtv.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="a21df3710884" tvg-name="Baiana TV" tvg-country="BR" tvg-language="Português" group-title="Seriados",Baiana TV
-https://stmv1.srvstm.com/radio9815/radio9815/playlist.m3u8
 #EXTINF:-1 tvg-id="8a1c9862f363" tvg-name="Band Bahia" tvg-country="BR" tvg-language="Português" group-title="Seriados",Band Bahia
-https://hqf6tcxuhk.singularcdn.net.br/live/0196ff1e-8bbc-76d9-bcda-cfe58c2b0be6/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIwMywibmJmIjoxNzk4NzgyMjAzLCJleHAiOjE4MDEzNzQyMDMsInVyaV9zdWIiOiIvMDE5NmZmMWUtOGJiYy03NmQ5LWJjZGEtY2ZlNThjMmIwYmU2LyIsInVpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.RGlZZloags0eVJsjXnwLjECTxn1t_i0mq6nlwhhQb78&uid=74715367-7b9f-4aa5-a7c2-3fe1f0c60917
-#EXTINF:-1 tvg-id="8b89ca77d6b7" tvg-name="Band News" tvg-country="BR" tvg-language="Português" group-title="Seriados",Band News
-https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/1080p-cc/index.m3u8
+https://hqf6tcxuhk.singularcdn.net.br/live/0196ff1e-8bbc-76d9-bcda-cfe58c2b0be6/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjRiODM0NDVjLTIwNjQtNDZjNi1iZWRmLTE4MDhiYmQ2Mjg3MiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODgxNDc5OCwibmJmIjoxNzk4ODE0Nzk4LCJleHAiOjE4MDE0MDY3OTgsInVyaV9zdWIiOiIvMDE5NmZmMWUtOGJiYy03NmQ5LWJjZGEtY2ZlNThjMmIwYmU2LyIsInVpZCI6IjRiODM0NDVjLTIwNjQtNDZjNi1iZWRmLTE4MDhiYmQ2Mjg3MiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.fOXfwBXDP25wbUqA6ZyeftHQtuRfOApzepCC6DyGH5M&uid=4b83445c-2064-46c6-bedf-1808bbd62872
 #EXTINF:-1 tvg-id="e70c1244b63f" tvg-name="Band RS" tvg-country="BR" tvg-language="Português" group-title="Seriados",Band RS
-https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIyOSwibmJmIjoxNzk4NzgyMjI5LCJleHAiOjE4MDEzNzQyMjksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.3anxCYYc07RC9SVSvp3GbwWPbw3Qk2XbOz_eXa649kE&uid=cf8f5a07-1022-446f-917c-c9b35a50f4e3
+https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODgxNDc5OSwibmJmIjoxNzk4ODE0Nzk5LCJleHAiOjE4MDE0MDY3OTksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.ZhXpEHCoZ9r6Et5rayA6juyyAusFj5rHLgWwUWsTLuY&uid=def32624-b5e3-4ff1-a0d7-44eb5dfa5f96
 #EXTINF:-1 tvg-id="37af6c65c041" tvg-name="BDC TV (TV Á Crítica)" tvg-country="BR" tvg-language="Português" group-title="Seriados",BDC TV (TV Á Crítica)
 https://video01.brascast.com/bdctv/bdctv/playlist.m3u8
 #EXTINF:-1 tvg-id="9635f71c84ad" tvg-name="Bem Mais Tv" tvg-country="BR" tvg-language="Português" group-title="Seriados",Bem Mais Tv
@@ -2123,12 +1891,16 @@ https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
 https://stmv1.samcast.com.br/migueljunior2043/migueljunior2043/playlist.m3u8
 #EXTINF:-1 tvg-id="b2d3ddb06a5c" tvg-name="Nativa Tv" tvg-country="BR" tvg-language="Português" group-title="Seriados",Nativa Tv
 https://stmv1.samcast.com.br/nativatv/nativatv/playlist.m3u8
+#EXTINF:-1 tvg-id="3fd9bb40143e" tvg-name="Natureza Fm" tvg-country="BR" tvg-language="Português" group-title="Seriados",Natureza Fm
+https://tv02.zas.media:1936/natureza/natureza/playlist.m3u8
 #EXTINF:-1 tvg-id="6031b8a519bb" tvg-name="Nossa Tv (TV Cultura RN)" tvg-country="BR" tvg-language="Português" group-title="Seriados",Nossa Tv (TV Cultura RN)
 https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
 #EXTINF:-1 tvg-id="566733bafc33" tvg-name="Nova Era TV" tvg-country="BR" tvg-language="Português" group-title="Seriados",Nova Era TV
 https://5a2b083e9f360.streamlock.net/novaeratv/novaeratv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="fa5b6670cd03" tvg-name="O Dia Tv" tvg-country="BR" tvg-language="Português" group-title="Seriados",O Dia Tv
 https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
+#EXTINF:-1 tvg-id="6e4fef8d668e" tvg-name="Oriundi Tv" tvg-country="BR" tvg-language="Português" group-title="Seriados",Oriundi Tv
+https://stmv5.samcast.com.br/oriunditv/oriunditv/playlist.m3u8
 #EXTINF:-1 tvg-id="c4c50bf7bc17" tvg-name="ORTV Filmes e Variedades" tvg-country="BR" tvg-language="Português" group-title="Seriados",ORTV Filmes e Variedades
 https://stmv5.voxtvhd.com.br/orlando8704/orlando8704/playlist.m3u8
 #EXTINF:-1 tvg-id="898de4a6c022" tvg-name="ORTVWEB" tvg-country="BR" tvg-language="Português" group-title="Seriados",ORTVWEB
@@ -2159,16 +1931,8 @@ https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="4c1a4a70305d" tvg-name="Rede Clouding TV" tvg-country="BR" tvg-language="Português" group-title="Seriados",Rede Clouding TV
 https://video04.logicahost.com.br/cloudingtv/cloudingtv/playlist.m3u8
-#EXTINF:-1 tvg-id="22578a37a485" tvg-name="Rede CNT Belo Horizonte" tvg-country="BR" tvg-language="Português" group-title="Seriados",Rede CNT Belo Horizonte
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(zwg6Mtv3d_4yUwDyl_kWZhHJ75ZP1KdcbXXEefHSyG4KplTPTv31eMirssZjYXLVJ64ajSxE_bnk_UCey1jyaZLED5NGR3fKCtr4u7HZIwwpArBP0G3q_pQ1PIImxMhUOJaDSlb6nTwrcRUntBJ1x_rNtpL2MU0buyHzg482SDv314OWRQK-2M9voLLerxqkOptj2EP1NdBqUTiJBnY4QA)/cloud/001/3/x9zen32/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A14%2B0000
-#EXTINF:-1 tvg-id="bd518cd57147" tvg-name="Rede CNT Belém" tvg-country="BR" tvg-language="Português" group-title="Seriados",Rede CNT Belém
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(Howj1xvMIoyyZoooJjM0dCWwiN7V-w9p1aNccjopgbxtJq7bk3SVyjbPleTdp2oFXW1UdjRiLE5RXSWDDKkvkDz9tYSkiJvubd4wFF8j0l8aj4JbY5AlXqngQLoGfpXVBw9ER86vIjaVQEqqdE0D-8lRSMJv0X1-Jwpg8St7IPFdhi6NMOwlYuX4bt2_hHAO1ujXuh-inXrMXaOZIHTFvw)/cloud/008/3/x9zdt9s/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A23%2B0000
-#EXTINF:-1 tvg-id="0d35c858f736" tvg-name="Rede CNT Manaus" tvg-country="BR" tvg-language="Português" group-title="Seriados",Rede CNT Manaus
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(iIf6XE4YvZTTm9DrqqCw6IIWRHd6KQKxnkRtQFTlnUqjOqEJl6iN9mcw-xs5LKiqoa3LpvffvzpJ5qyjpHGPnOspyH9hCc7eqc6vXuG2-YS9BnhIt4K2R3OXlF4kWqRNOafqy71g3PzMyPK-a5z5VKlHHC47cVRlpKLpePK_r82NqVm1Sww6REUiIK1GU5UZbosvZzas3NlA4KROgxFweA)/cloud/010/3/x9zenpk/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A12%2B0000
-#EXTINF:-1 tvg-id="3f36cf97505e" tvg-name="Rede CNT Rio" tvg-country="BR" tvg-language="Português" group-title="Seriados",Rede CNT Rio
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(nUpvWybRWf9E8LQ-b-L2_DeqWs7HkihbA4SP4K4BPY8nOBizOEP__AonQhow13DMdIEwjYQdAJAa-NMB4ekIQ9ZJzu2vx7p-uu_JhrKftS2Px9vZNV5dz83pEQJIcwbitIGV5FI7phHfJutGDh9bI7W_1SaO02o4YgGtT4CMDrB14gRIPZCj2U0xWfxMPEEqBFni_3oJdafeRwG710j7xg)/cloud/005/3/x9zentk/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A18%2B0000
-#EXTINF:-1 tvg-id="651eab3fff1f" tvg-name="Rede CNT Salvador" tvg-country="BR" tvg-language="Português" group-title="Seriados",Rede CNT Salvador
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(FaYIHr4HQ7AdT8MEw532UTAL6CyUKmYIb9MPUeajJmxQFM_DBFFnlt9RBiSnTGxCDB14IafqMKu9SpYX4mC6UvWJKbYbPxvoww72LipIJq_KcmikkQmPAHIrvn48WA_AwCPC8oYzVbZamjpH1k5AsXB-zksgn9YalD7IfdD7qwOy2T6VT3WsdnO4RI3qlEH1QOdeOdYu_-F_aCcAxFfX4w)/cloud/004/3/x9zeo48/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A04%2B0000
+#EXTINF:-1 tvg-id="94b11e1a759c" tvg-name="Rede Mais Família" tvg-country="BR" tvg-language="Português" group-title="Seriados",Rede Mais Família
+https://video09.logicahost.com.br/redefamilia/redefamilia/playlist.m3u8
 #EXTINF:-1 tvg-id="138a23d5beeb" tvg-name="Rede Manchete" tvg-country="BR" tvg-language="Português" group-title="Seriados",Rede Manchete
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 tvg-id="f02d14ded39a" tvg-name="Rede Meio Norte" tvg-country="BR" tvg-language="Português" group-title="Seriados",Rede Meio Norte
@@ -2187,6 +1951,8 @@ https://stmv2.samcast.com.br/redesempretv1616/redesempretv1616/playlist.m3u8
 https://tv01.zas.media:1936/redesuper/redesuper/playlist.m3u8
 #EXTINF:-1 tvg-id="520708b4dac6" tvg-name="REDE TV ES" tvg-country="BR" tvg-language="Português" group-title="Seriados",REDE TV ES
 https://stream.esemrede.com.br/live/redetves.m3u8
+#EXTINF:-1 tvg-id="14ea0152ffa2" tvg-name="Rede Tv Mais" tvg-country="BR" tvg-language="Português" group-title="Seriados",Rede Tv Mais
+https://video09.logicahost.com.br/redetvmais/redetvmais/playlist.m3u8
 #EXTINF:-1 tvg-id="e1b05c9bb021" tvg-name="Rede Universo Tv" tvg-country="BR" tvg-language="Português" group-title="Seriados",Rede Universo Tv
 https://srv5.zcast.com.br/universotv/universotv/playlist.m3u8
 #EXTINF:-1 tvg-id="a40519d2cf90" tvg-name="Rede Web Tv" tvg-country="BR" tvg-language="Português" group-title="Seriados",Rede Web Tv
@@ -2203,16 +1969,10 @@ https://stream.esemrede.com.br/live/redetves.m3u8
 https://srv3.zcast.com.br/vidacaxias/vidacaxias/playlist.m3u8
 #EXTINF:-1 tvg-id="e07461ef766b" tvg-name="RIT TV" tvg-country="BR" tvg-language="Português" group-title="Seriados",RIT TV
 https://stream.ecast.com.br/rit-tv/index.m3u8
-#EXTINF:-1 tvg-id="77a892c26ccb" tvg-name="RS News Sports 2" tvg-country="BR" tvg-language="Português" group-title="Seriados",RS News Sports 2
-https://video03.logicahost.com.br/rssports2/rssports2/playlist.m3u8
-#EXTINF:-1 tvg-id="e2e451e21e75" tvg-name="RS News Sports 3" tvg-country="BR" tvg-language="Português" group-title="Seriados",RS News Sports 3
-https://video03.logicahost.com.br/rssports3/rssports3/playlist.m3u8
 #EXTINF:-1 tvg-id="af5b079d0211" tvg-name="RS News Sports 4" tvg-country="BR" tvg-language="Português" group-title="Seriados",RS News Sports 4
 https://video03.logicahost.com.br/rssports4/rssports4/playlist.m3u8
 #EXTINF:-1 tvg-id="d92e115fe828" tvg-name="RS News Sports 5" tvg-country="BR" tvg-language="Português" group-title="Seriados",RS News Sports 5
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
-#EXTINF:-1 tvg-id="c14d037f1fdd" tvg-name="RS Play TV" tvg-country="BR" tvg-language="Português" group-title="Seriados",RS Play TV
-https://tv03.zas.media:1936/rsplay/rsplay/playlist.m3u8
 #EXTINF:-1 tvg-id="fc295e5a1513" tvg-name="RS SPORTS" tvg-country="BR" tvg-language="Português" group-title="Seriados",RS SPORTS
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
 #EXTINF:-1 tvg-id="8a864066f3ac" tvg-name="RS TV" tvg-country="BR" tvg-language="Português" group-title="Seriados",RS TV
@@ -2223,24 +1983,24 @@ https://virtues.live:1936/redentor2/redentor2/playlist.m3u8
 https://video01.brascast.com/gente8322/gente8322/playlist.m3u8
 #EXTINF:-1 tvg-id="af1b14bbe7ea" tvg-name="TV Petrópolis" tvg-country="BR" tvg-language="Português" group-title="Seriados",TV Petrópolis
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
-#EXTINF:-1 tvg-id="3f53060b5564" tvg-name="TV Universal" tvg-country="BR" tvg-language="Português" group-title="Seriados",TV Universal
-https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="31a88fade121" tvg-name="1001 Noites" tvg-country="BR" tvg-language="Português" group-title="Televendas",1001 Noites
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
 #EXTINF:-1 tvg-id="034047969916" tvg-name="Mega TV" tvg-country="BR" tvg-language="Português" group-title="Televendas",Mega TV
 https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="8b89ca77d6b7" tvg-name="Band News" tvg-country="BR" tvg-language="Português" group-title="Tempo",Band News
-https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/1080p-cc/index.m3u8
 #EXTINF:-1 tvg-id="9635f71c84ad" tvg-name="Bem Mais Tv" tvg-country="BR" tvg-language="Português" group-title="Tempo",Bem Mais Tv
 https://video09.logicahost.com.br/bemmaistv01/bemmaistv01/playlist.m3u8
+#EXTINF:-1 tvg-id="034047969916" tvg-name="Mega TV" tvg-country="BR" tvg-language="Português" group-title="Tempo",Mega TV
+https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
+#EXTINF:-1 tvg-id="6e4fef8d668e" tvg-name="Oriundi Tv" tvg-country="BR" tvg-language="Português" group-title="Tempo",Oriundi Tv
+https://stmv5.samcast.com.br/oriunditv/oriunditv/playlist.m3u8
 #EXTINF:-1 tvg-id="d05dccc6fc02" tvg-name="Premier TV" tvg-country="BR" tvg-language="Português" group-title="Tempo",Premier TV
 https://www.cxtv.com.br/proxy.php?url=http://177.74.174.57:8080/hls/primertv.m3u8
 #EXTINF:-1 tvg-id="d3041a3cca1f" tvg-name="Record News" tvg-country="BR" tvg-language="Português" group-title="Tempo",Record News
 https://run-rnw-rn.otteravision.com/rnw/rn/rnw_rn_720p_high.m3u8
-#EXTINF:-1 tvg-id="f02d14ded39a" tvg-name="Rede Meio Norte" tvg-country="BR" tvg-language="Português" group-title="Tempo",Rede Meio Norte
-https://isaocorp.cloudecast.com/redemeio/index.m3u8
 #EXTINF:-1 tvg-id="31a88fade121" tvg-name="1001 Noites" tvg-country="BR" tvg-language="Português" group-title="Variedades",1001 Noites
 https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
+#EXTINF:-1 tvg-id="d56db20cda79" tvg-name="Adesso Tv" tvg-country="BR" tvg-language="Português" group-title="Variedades",Adesso Tv
+https://cdn.jmvstream.com/w/LVW-9715/LVW9715_12B26T62tm/playlist.m3u8
 #EXTINF:-1 tvg-id="452cd39b0f27" tvg-name="Alternativa Web Tv Ivaí" tvg-country="BR" tvg-language="Português" group-title="Variedades",Alternativa Web Tv Ivaí
 https://stmv2.samcast.com.br/alternativatvivainova/alternativatvivainova/playlist.m3u8
 #EXTINF:-1 tvg-id="d6c6e3f56089" tvg-name="Amazon Sat" tvg-country="BR" tvg-language="Português" group-title="Variedades",Amazon Sat
@@ -2251,14 +2011,10 @@ https://stmv1.srvif.com/loadingtv/loadingtv/playlist.m3u8
 https://video05.logicahost.com.br/ararunatv/ararunatv/playlist.m3u8
 #EXTINF:-1 tvg-id="fe1b778df81c" tvg-name="AWTV" tvg-country="BR" tvg-language="Português" group-title="Variedades",AWTV
 https://awtv.nuvemplay.live/hls/stream.m3u8
-#EXTINF:-1 tvg-id="a21df3710884" tvg-name="Baiana TV" tvg-country="BR" tvg-language="Português" group-title="Variedades",Baiana TV
-https://stmv1.srvstm.com/radio9815/radio9815/playlist.m3u8
 #EXTINF:-1 tvg-id="8a1c9862f363" tvg-name="Band Bahia" tvg-country="BR" tvg-language="Português" group-title="Variedades",Band Bahia
-https://hqf6tcxuhk.singularcdn.net.br/live/0196ff1e-8bbc-76d9-bcda-cfe58c2b0be6/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIwMywibmJmIjoxNzk4NzgyMjAzLCJleHAiOjE4MDEzNzQyMDMsInVyaV9zdWIiOiIvMDE5NmZmMWUtOGJiYy03NmQ5LWJjZGEtY2ZlNThjMmIwYmU2LyIsInVpZCI6Ijc0NzE1MzY3LTdiOWYtNGFhNS1hN2MyLTNmZTFmMGM2MDkxNyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.RGlZZloags0eVJsjXnwLjECTxn1t_i0mq6nlwhhQb78&uid=74715367-7b9f-4aa5-a7c2-3fe1f0c60917
-#EXTINF:-1 tvg-id="8b89ca77d6b7" tvg-name="Band News" tvg-country="BR" tvg-language="Português" group-title="Variedades",Band News
-https://amg29547-amg29547c2-amgplt0728.playout.now3.amagi.tv/bndnws-std-cc/1080p-cc/index.m3u8
+https://hqf6tcxuhk.singularcdn.net.br/live/0196ff1e-8bbc-76d9-bcda-cfe58c2b0be6/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjRiODM0NDVjLTIwNjQtNDZjNi1iZWRmLTE4MDhiYmQ2Mjg3MiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODgxNDc5OCwibmJmIjoxNzk4ODE0Nzk4LCJleHAiOjE4MDE0MDY3OTgsInVyaV9zdWIiOiIvMDE5NmZmMWUtOGJiYy03NmQ5LWJjZGEtY2ZlNThjMmIwYmU2LyIsInVpZCI6IjRiODM0NDVjLTIwNjQtNDZjNi1iZWRmLTE4MDhiYmQ2Mjg3MiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.fOXfwBXDP25wbUqA6ZyeftHQtuRfOApzepCC6DyGH5M&uid=4b83445c-2064-46c6-bedf-1808bbd62872
 #EXTINF:-1 tvg-id="e70c1244b63f" tvg-name="Band RS" tvg-country="BR" tvg-language="Português" group-title="Variedades",Band RS
-https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODc4MjIyOSwibmJmIjoxNzk4NzgyMjI5LCJleHAiOjE4MDEzNzQyMjksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImNmOGY1YTA3LTEwMjItNDQ2Zi05MTdjLWM5YjM1YTUwZjRlMyIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.3anxCYYc07RC9SVSvp3GbwWPbw3Qk2XbOz_eXa649kE&uid=cf8f5a07-1022-446f-917c-c9b35a50f4e3
+https://hqf6tcxuhk.singularcdn.net.br/live/01995331-340e-7730-9dc8-ddcbf32b45a1/s1/playlist_nova-a.m3u8?sjwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImlzcyI6IlNwYWxsYSIsImlhdCI6MTc5ODgxNDc5OSwibmJmIjoxNzk4ODE0Nzk5LCJleHAiOjE4MDE0MDY3OTksInVyaV9zdWIiOiIvMDE5OTUzMzEtMzQwZS03NzMwLTlkYzgtZGRjYmYzMmI0NWExLyIsInVpZCI6ImRlZjMyNjI0LWI1ZTMtNGZmMS1hMGQ3LTQ0ZWI1ZGZhNWY5NiIsImJleSI6ZmFsc2UsImlpcCI6ZmFsc2UsImRwciI6ZmFsc2V9.ZhXpEHCoZ9r6Et5rayA6juyyAusFj5rHLgWwUWsTLuY&uid=def32624-b5e3-4ff1-a0d7-44eb5dfa5f96
 #EXTINF:-1 tvg-id="37af6c65c041" tvg-name="BDC TV (TV Á Crítica)" tvg-country="BR" tvg-language="Português" group-title="Variedades",BDC TV (TV Á Crítica)
 https://video01.brascast.com/bdctv/bdctv/playlist.m3u8
 #EXTINF:-1 tvg-id="9635f71c84ad" tvg-name="Bem Mais Tv" tvg-country="BR" tvg-language="Português" group-title="Variedades",Bem Mais Tv
@@ -2331,12 +2087,16 @@ https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
 https://stmv1.samcast.com.br/migueljunior2043/migueljunior2043/playlist.m3u8
 #EXTINF:-1 tvg-id="b2d3ddb06a5c" tvg-name="Nativa Tv" tvg-country="BR" tvg-language="Português" group-title="Variedades",Nativa Tv
 https://stmv1.samcast.com.br/nativatv/nativatv/playlist.m3u8
+#EXTINF:-1 tvg-id="3fd9bb40143e" tvg-name="Natureza Fm" tvg-country="BR" tvg-language="Português" group-title="Variedades",Natureza Fm
+https://tv02.zas.media:1936/natureza/natureza/playlist.m3u8
 #EXTINF:-1 tvg-id="6031b8a519bb" tvg-name="Nossa Tv (TV Cultura RN)" tvg-country="BR" tvg-language="Português" group-title="Variedades",Nossa Tv (TV Cultura RN)
 https://cdn.livespanel.com/nossatv/nossatv/playlist.m3u8
 #EXTINF:-1 tvg-id="566733bafc33" tvg-name="Nova Era TV" tvg-country="BR" tvg-language="Português" group-title="Variedades",Nova Era TV
 https://5a2b083e9f360.streamlock.net/novaeratv/novaeratv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="fa5b6670cd03" tvg-name="O Dia Tv" tvg-country="BR" tvg-language="Português" group-title="Variedades",O Dia Tv
 https://6836041ea1117.streamlock.net/tvodia/tvodia/playlist.m3u8
+#EXTINF:-1 tvg-id="6e4fef8d668e" tvg-name="Oriundi Tv" tvg-country="BR" tvg-language="Português" group-title="Variedades",Oriundi Tv
+https://stmv5.samcast.com.br/oriunditv/oriunditv/playlist.m3u8
 #EXTINF:-1 tvg-id="c4c50bf7bc17" tvg-name="ORTV Filmes e Variedades" tvg-country="BR" tvg-language="Português" group-title="Variedades",ORTV Filmes e Variedades
 https://stmv5.voxtvhd.com.br/orlando8704/orlando8704/playlist.m3u8
 #EXTINF:-1 tvg-id="898de4a6c022" tvg-name="ORTVWEB" tvg-country="BR" tvg-language="Português" group-title="Variedades",ORTVWEB
@@ -2367,16 +2127,8 @@ https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8
 https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="4c1a4a70305d" tvg-name="Rede Clouding TV" tvg-country="BR" tvg-language="Português" group-title="Variedades",Rede Clouding TV
 https://video04.logicahost.com.br/cloudingtv/cloudingtv/playlist.m3u8
-#EXTINF:-1 tvg-id="22578a37a485" tvg-name="Rede CNT Belo Horizonte" tvg-country="BR" tvg-language="Português" group-title="Variedades",Rede CNT Belo Horizonte
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(zwg6Mtv3d_4yUwDyl_kWZhHJ75ZP1KdcbXXEefHSyG4KplTPTv31eMirssZjYXLVJ64ajSxE_bnk_UCey1jyaZLED5NGR3fKCtr4u7HZIwwpArBP0G3q_pQ1PIImxMhUOJaDSlb6nTwrcRUntBJ1x_rNtpL2MU0buyHzg482SDv314OWRQK-2M9voLLerxqkOptj2EP1NdBqUTiJBnY4QA)/cloud/001/3/x9zen32/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A14%2B0000
-#EXTINF:-1 tvg-id="bd518cd57147" tvg-name="Rede CNT Belém" tvg-country="BR" tvg-language="Português" group-title="Variedades",Rede CNT Belém
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(Howj1xvMIoyyZoooJjM0dCWwiN7V-w9p1aNccjopgbxtJq7bk3SVyjbPleTdp2oFXW1UdjRiLE5RXSWDDKkvkDz9tYSkiJvubd4wFF8j0l8aj4JbY5AlXqngQLoGfpXVBw9ER86vIjaVQEqqdE0D-8lRSMJv0X1-Jwpg8St7IPFdhi6NMOwlYuX4bt2_hHAO1ujXuh-inXrMXaOZIHTFvw)/cloud/008/3/x9zdt9s/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A23%2B0000
-#EXTINF:-1 tvg-id="0d35c858f736" tvg-name="Rede CNT Manaus" tvg-country="BR" tvg-language="Português" group-title="Variedades",Rede CNT Manaus
-https://live2.eu-north-1a.cf.dmcdn.net/sec2(iIf6XE4YvZTTm9DrqqCw6IIWRHd6KQKxnkRtQFTlnUqjOqEJl6iN9mcw-xs5LKiqoa3LpvffvzpJ5qyjpHGPnOspyH9hCc7eqc6vXuG2-YS9BnhIt4K2R3OXlF4kWqRNOafqy71g3PzMyPK-a5z5VKlHHC47cVRlpKLpePK_r82NqVm1Sww6REUiIK1GU5UZbosvZzas3NlA4KROgxFweA)/cloud/010/3/x9zenpk/s/live-h264-480.m3u8?startdate=2026-06-15T16%3A41%3A12%2B0000
-#EXTINF:-1 tvg-id="3f36cf97505e" tvg-name="Rede CNT Rio" tvg-country="BR" tvg-language="Português" group-title="Variedades",Rede CNT Rio
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(nUpvWybRWf9E8LQ-b-L2_DeqWs7HkihbA4SP4K4BPY8nOBizOEP__AonQhow13DMdIEwjYQdAJAa-NMB4ekIQ9ZJzu2vx7p-uu_JhrKftS2Px9vZNV5dz83pEQJIcwbitIGV5FI7phHfJutGDh9bI7W_1SaO02o4YgGtT4CMDrB14gRIPZCj2U0xWfxMPEEqBFni_3oJdafeRwG710j7xg)/cloud/005/3/x9zentk/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A18%2B0000
-#EXTINF:-1 tvg-id="651eab3fff1f" tvg-name="Rede CNT Salvador" tvg-country="BR" tvg-language="Português" group-title="Variedades",Rede CNT Salvador
-https://live2.eu-north-1b.cf.dmcdn.net/sec2(FaYIHr4HQ7AdT8MEw532UTAL6CyUKmYIb9MPUeajJmxQFM_DBFFnlt9RBiSnTGxCDB14IafqMKu9SpYX4mC6UvWJKbYbPxvoww72LipIJq_KcmikkQmPAHIrvn48WA_AwCPC8oYzVbZamjpH1k5AsXB-zksgn9YalD7IfdD7qwOy2T6VT3WsdnO4RI3qlEH1QOdeOdYu_-F_aCcAxFfX4w)/cloud/004/3/x9zeo48/s/live-aac-128.m3u8?startdate=2026-06-15T16%3A41%3A04%2B0000
+#EXTINF:-1 tvg-id="94b11e1a759c" tvg-name="Rede Mais Família" tvg-country="BR" tvg-language="Português" group-title="Variedades",Rede Mais Família
+https://video09.logicahost.com.br/redefamilia/redefamilia/playlist.m3u8
 #EXTINF:-1 tvg-id="138a23d5beeb" tvg-name="Rede Manchete" tvg-country="BR" tvg-language="Português" group-title="Variedades",Rede Manchete
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 tvg-id="f02d14ded39a" tvg-name="Rede Meio Norte" tvg-country="BR" tvg-language="Português" group-title="Variedades",Rede Meio Norte
@@ -2395,6 +2147,8 @@ https://stmv2.samcast.com.br/redesempretv1616/redesempretv1616/playlist.m3u8
 https://tv01.zas.media:1936/redesuper/redesuper/playlist.m3u8
 #EXTINF:-1 tvg-id="520708b4dac6" tvg-name="REDE TV ES" tvg-country="BR" tvg-language="Português" group-title="Variedades",REDE TV ES
 https://stream.esemrede.com.br/live/redetves.m3u8
+#EXTINF:-1 tvg-id="14ea0152ffa2" tvg-name="Rede Tv Mais" tvg-country="BR" tvg-language="Português" group-title="Variedades",Rede Tv Mais
+https://video09.logicahost.com.br/redetvmais/redetvmais/playlist.m3u8
 #EXTINF:-1 tvg-id="e1b05c9bb021" tvg-name="Rede Universo Tv" tvg-country="BR" tvg-language="Português" group-title="Variedades",Rede Universo Tv
 https://srv5.zcast.com.br/universotv/universotv/playlist.m3u8
 #EXTINF:-1 tvg-id="a40519d2cf90" tvg-name="Rede Web Tv" tvg-country="BR" tvg-language="Português" group-title="Variedades",Rede Web Tv
@@ -2411,16 +2165,10 @@ https://stream.esemrede.com.br/live/redetves.m3u8
 https://srv3.zcast.com.br/vidacaxias/vidacaxias/playlist.m3u8
 #EXTINF:-1 tvg-id="e07461ef766b" tvg-name="RIT TV" tvg-country="BR" tvg-language="Português" group-title="Variedades",RIT TV
 https://stream.ecast.com.br/rit-tv/index.m3u8
-#EXTINF:-1 tvg-id="77a892c26ccb" tvg-name="RS News Sports 2" tvg-country="BR" tvg-language="Português" group-title="Variedades",RS News Sports 2
-https://video03.logicahost.com.br/rssports2/rssports2/playlist.m3u8
-#EXTINF:-1 tvg-id="e2e451e21e75" tvg-name="RS News Sports 3" tvg-country="BR" tvg-language="Português" group-title="Variedades",RS News Sports 3
-https://video03.logicahost.com.br/rssports3/rssports3/playlist.m3u8
 #EXTINF:-1 tvg-id="af5b079d0211" tvg-name="RS News Sports 4" tvg-country="BR" tvg-language="Português" group-title="Variedades",RS News Sports 4
 https://video03.logicahost.com.br/rssports4/rssports4/playlist.m3u8
 #EXTINF:-1 tvg-id="d92e115fe828" tvg-name="RS News Sports 5" tvg-country="BR" tvg-language="Português" group-title="Variedades",RS News Sports 5
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
-#EXTINF:-1 tvg-id="c14d037f1fdd" tvg-name="RS Play TV" tvg-country="BR" tvg-language="Português" group-title="Variedades",RS Play TV
-https://tv03.zas.media:1936/rsplay/rsplay/playlist.m3u8
 #EXTINF:-1 tvg-id="fc295e5a1513" tvg-name="RS SPORTS" tvg-country="BR" tvg-language="Português" group-title="Variedades",RS SPORTS
 https://video03.logicahost.com.br/rssports5/rssports5/playlist.m3u8
 #EXTINF:-1 tvg-id="8a864066f3ac" tvg-name="RS TV" tvg-country="BR" tvg-language="Português" group-title="Variedades",RS TV
@@ -2431,5 +2179,3 @@ https://virtues.live:1936/redentor2/redentor2/playlist.m3u8
 https://video01.brascast.com/gente8322/gente8322/playlist.m3u8
 #EXTINF:-1 tvg-id="af1b14bbe7ea" tvg-name="TV Petrópolis" tvg-country="BR" tvg-language="Português" group-title="Variedades",TV Petrópolis
 https://video02.logicahost.com.br/tvpetropolis/tvpetropolis/playlist.m3u8
-#EXTINF:-1 tvg-id="3f53060b5564" tvg-name="TV Universal" tvg-country="BR" tvg-language="Português" group-title="Variedades",TV Universal
-https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
