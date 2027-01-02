@@ -185,7 +185,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/sc",
       "status": 200,
-      "bytes": 117749,
+      "bytes": 117799,
       "fonte": "http",
       "descobertos": 24,
       "esperados_no_site": 39
@@ -407,7 +407,6 @@
     "https://www.cxtv.com.br/tv-ao-vivo/portal-jaguaruna",
     "https://www.cxtv.com.br/tv-ao-vivo/positiva-fm-goiania",
     "https://www.cxtv.com.br/tv-ao-vivo/premier-tv",
-    "https://www.cxtv.com.br/tv-ao-vivo/primer-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/puc-tv-goias",
     "https://www.cxtv.com.br/tv-ao-vivo/radio-esportes-brasilia",
     "https://www.cxtv.com.br/tv-ao-vivo/radio-redentor-df",
@@ -441,7 +440,6 @@
     "https://www.cxtv.com.br/tv-ao-vivo/rede-tv-es",
     "https://www.cxtv.com.br/tv-ao-vivo/rede-tv-mais",
     "https://www.cxtv.com.br/tv-ao-vivo/rede-universo-tv",
-    "https://www.cxtv.com.br/tv-ao-vivo/rede-web-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/rede-web-tv-rwtv",
     "https://www.cxtv.com.br/tv-ao-vivo/redetv-mais",
     "https://www.cxtv.com.br/tv-ao-vivo/redetv-parana",
@@ -501,6 +499,7 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tv-assembleia-piaui",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-assembleia-porto-alegre",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-assembleia-rn",
+    "https://www.cxtv.com.br/tv-ao-vivo/tv-assembleia-sc",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-assembleia-sp-tv-alesp",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-assu",
     "https://www.cxtv.com.br/tv-ao-vivo/tv-atividade",
@@ -708,6 +707,7 @@
     "https://www.cxtv.com.br/tv-ao-vivo/tvg-tv-varzea-grande",
     "https://www.cxtv.com.br/tv-ao-vivo/tvi-bahia",
     "https://www.cxtv.com.br/tv-ao-vivo/tvm-para",
+    "https://www.cxtv.com.br/tv-ao-vivo/tvr-sul",
     "https://www.cxtv.com.br/tv-ao-vivo/ufg-tv",
     "https://www.cxtv.com.br/tv-ao-vivo/unbtv",
     "https://www.cxtv.com.br/tv-ao-vivo/unisul-tv",
@@ -3581,5 +3581,5 @@
       "total_estado": 16
     }
   ],
-  "atualizado_em": "2027-01-01T23:29:40Z"
+  "atualizado_em": "2027-01-02T05:09:19Z"
 }
