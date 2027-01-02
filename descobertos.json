@@ -209,7 +209,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/ce",
       "status": 200,
-      "bytes": 117606,
+      "bytes": 117625,
       "fonte": "http",
       "descobertos": 24,
       "esperados_no_site": 32
@@ -281,7 +281,7 @@
     {
       "url": "https://www.cxtv.com.br/tv/estados/go",
       "status": 200,
-      "bytes": 112532,
+      "bytes": 112553,
       "fonte": "http",
       "descobertos": 19,
       "esperados_no_site": 20
@@ -3581,5 +3581,5 @@
       "total_estado": 16
     }
   ],
-  "atualizado_em": "2027-01-02T05:09:19Z"
+  "atualizado_em": "2027-01-02T13:16:10Z"
 }
